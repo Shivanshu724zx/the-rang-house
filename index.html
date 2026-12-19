@@ -219,6 +219,73 @@
     /* ---- Share button ---- */
     .share-btn { position: absolute; right: 10px; bottom: 10px; z-index: 5; width: 38px; height: 38px; border-radius: 9999px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.95); color: #57534e; box-shadow: 0 4px 12px rgba(0,0,0,.18); }
     .share-btn:hover { color: #be123c; }
+  
+    /* ---- Micro-interactions v2 ---- */
+    #festivalCountdownBadge { font-variant-numeric: tabular-nums; }
+    #festivalCountdownBadge.urgent { background: rgba(252,211,77,.22); color: #fde68a; }
+    #bagTotalAmount { display: inline-block; transform-origin: right center; }
+    #bagUndo { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 20px; padding: 0 14px; max-height: 0; overflow: hidden; opacity: 0; border-radius: 12px; background: #1c1917; color: #fff; font-size: 12px; font-weight: 500; transition: max-height .25s ease, opacity .25s ease, margin .25s ease, padding .25s ease; }
+    #bagUndo.show { max-height: 48px; opacity: 1; margin: 0 20px 12px; padding: 10px 14px; }
+    #bagUndo button { color: #fcd34d; font-weight: 700; }
+    .added-ok { background: #059669 !important; color: #fff !important; border-color: #059669 !important; }
+    #copyInquiryBtn.copied { background: #059669; color: #fff; border-color: #059669; }
+    #inquiryForm input[type=text]:not(:placeholder-shown):valid { border-color: #059669; padding-right: 2.25rem; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23059669' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") no-repeat right .8rem center; }
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes totalTick { 50% { transform: scale(1.12); color: #be123c; } }
+      @keyframes bagNew { from { opacity: 0; transform: translateX(24px); background: #fef3c7; } to { opacity: 1; transform: none; } }
+      @keyframes bagOut { from { max-height: 120px; } to { opacity: 0; transform: translateX(40px); max-height: 0; margin: 0; padding-top: 0; padding-bottom: 0; } }
+      @keyframes shake { 20%, 60% { transform: translateX(-5px); } 40%, 80% { transform: translateX(5px); } }
+      @keyframes ringFlash { from { box-shadow: 0 0 0 4px rgba(159,18,57,.25); } to { box-shadow: 0 0 0 0 rgba(159,18,57,0); } }
+      #bagTotalAmount.tick { animation: totalTick .4s ease-out; }
+      #bagItemsContainer > .bag-new { animation: bagNew .5s cubic-bezier(.2,.7,.2,1); }
+      #bagItemsContainer > .bag-out { animation: bagOut .22s ease-in forwards; overflow: hidden; }
+      #bagItemsContainer.stagger > div { animation: viewIn .35s cubic-bezier(.2,.7,.2,1) backwards; animation-delay: calc(var(--n, 0) * 50ms + 150ms); }
+      .shake { animation: shake .35s ease; }
+      .flash { animation: ringFlash .8s ease-out; }
+    }
+  
+    /* ---- Christmas: dark forest-green glass ---- */
+    #festivalSpecialSection { background: linear-gradient(135deg, #06150e 0%, #0a2217 50%, #081a13 100%); border-color: rgba(252,211,77,.18); }
+    #festivalSpecialSection::before {
+      content: ""; position: absolute; inset: -25%; z-index: 0; pointer-events: none;
+      background:
+        radial-gradient(40% 45% at 20% 30%, rgba(34,120,80,.55), transparent 70%),
+        radial-gradient(35% 40% at 80% 25%, rgba(16,90,70,.50), transparent 70%),
+        radial-gradient(40% 45% at 65% 85%, rgba(190,40,60,.26), transparent 70%),
+        radial-gradient(30% 35% at 30% 80%, rgba(252,211,77,.14), transparent 70%);
+    }
+    #festivalHomeGrid .xmas-home-card {
+      position: relative;
+      background: rgba(16, 52, 36, .42);
+      -webkit-backdrop-filter: blur(16px) saturate(150%);
+      backdrop-filter: blur(16px) saturate(150%);
+      border: 1px solid rgba(255,255,255,.22);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.28), 0 14px 34px rgba(0,0,0,.32);
+    }
+    #festivalHomeGrid .xmas-home-card:hover {
+      background: rgba(20, 64, 44, .5);
+      border-color: rgba(252,211,77,.42);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.34), 0 18px 40px rgba(0,0,0,.4);
+    }
+    #festivalCountdownBadge { -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+    /* Fallback: browsers without backdrop-filter get near-solid green so text stays readable */
+    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+      #festivalHomeGrid .xmas-home-card { background: rgba(14, 46, 32, .9); }
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      #festivalHomeGrid .xmas-home-card { background: rgba(14, 46, 32, .95); -webkit-backdrop-filter: none; backdrop-filter: none; }
+    }
+    /* Phones: lighter blur, background stays still to save battery */
+    @media (max-width: 640px) {
+      #festivalHomeGrid .xmas-home-card { -webkit-backdrop-filter: blur(10px) saturate(140%); backdrop-filter: blur(10px) saturate(140%); }
+    }
+    @media (prefers-reduced-motion: no-preference) and (min-width: 641px) {
+      @keyframes forestDrift {
+        from { transform: translate3d(-3%, -2%, 0) rotate(0deg) scale(1); }
+        to   { transform: translate3d(3%, 2%, 0) rotate(6deg) scale(1.08); }
+      }
+      #festivalSpecialSection::before { animation: forestDrift 26s ease-in-out infinite alternate; will-change: transform; }
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-rose-200 selection:text-stone-900">
@@ -3075,6 +3142,132 @@
   }, true);
 
   decorate();
+})();
+</script>
+
+<script>
+/* Micro-interactions v2: fly-to-bag, Added state, bag drawer polish with undo, live Christmas countdown, form feedback */
+(function () {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const $ = (id) => document.getElementById(id);
+  const buzz = (n) => { try { navigator.vibrate && navigator.vibrate(n); } catch (e) {} };
+  const ADD = "[data-sr-add],[data-cc-add],[data-lum-add],[data-pm-add],[data-stl-add],[data-tr-add],[data-xm-add],[data-other-add]";
+
+  // 1. Add to bag: photo flies into the bag button, button says "Added"
+  function makeGhost(btn) {
+    const art = btn.closest("article"), img = art && art.querySelector("img"), tgt = $("openBagBtn");
+    if (!img || !tgt) return null;
+    const a = img.getBoundingClientRect(), t = tgt.getBoundingClientRect();
+    if (a.width < 20 || a.bottom < 0 || a.top > innerHeight) return null;
+    const g = img.cloneNode(false);
+    g.removeAttribute("loading"); g.removeAttribute("class"); g.alt = "";
+    g.style.cssText = "position:fixed;left:" + a.left + "px;top:" + a.top + "px;width:" + a.width + "px;height:" + a.height + "px;object-fit:cover;border-radius:16px;z-index:80;pointer-events:none;box-shadow:0 12px 30px rgba(0,0,0,.25);visibility:hidden";
+    document.body.appendChild(g);
+    g._d = { dx: t.left + t.width / 2 - (a.left + a.width / 2), dy: t.top + t.height / 2 - (a.top + a.height / 2), s: 28 / Math.max(a.width, a.height) };
+    return g;
+  }
+  function fly(g) {
+    const d = g._d; g.style.visibility = "visible";
+    g.animate([
+      { transform: "translate(0,0) scale(1)", opacity: 1 },
+      { transform: "translate(" + d.dx * 0.45 + "px," + (d.dy * 0.3 - 50) + "px) scale(.45)", opacity: 0.95, offset: 0.45 },
+      { transform: "translate(" + d.dx + "px," + d.dy + "px) scale(" + d.s + ")", opacity: 0.25 }
+    ], { duration: 720, easing: "cubic-bezier(.5,0,.75,.4)" }).onfinish = () => g.remove();
+  }
+  function confirmBtn(btn) {
+    if (!btn.isConnected || btn.dataset.busy) return;
+    const html = btn.innerHTML; btn.dataset.busy = "1";
+    btn.classList.add("added-ok"); btn.innerHTML = "<span>Added \u2713</span>";
+    setTimeout(() => { if (!btn.isConnected) return; btn.innerHTML = html; btn.classList.remove("added-ok"); delete btn.dataset.busy; }, 1400);
+  }
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(ADD);
+    if (!btn || btn.disabled) return;
+    const before = bag.length, g = reduce ? null : makeGhost(btn);
+    setTimeout(() => {
+      if (bag.length <= before) { g && g.remove(); return; }
+      buzz(12); g && fly(g); confirmBtn(btn);
+    }, 0);
+  }, true);
+
+  // 2. Bag drawer: new row highlight, rolling subtotal, slide-out remove with Undo, stagger on open
+  const drawer = $("bagDrawer"), list = $("bagItemsContainer"), totalEl = $("bagTotalAmount");
+  let shown = Number((totalEl.textContent || "").replace(/\D/g, "")) || 0, raf, lastLen = bag.length, pendingIdx = null;
+  const _rb = renderBag;
+  renderBag = function () {
+    _rb();
+    Array.from(list.children).forEach((r, i) => r.style.setProperty("--n", i));
+    if (bag.length > lastLen) { const k = pendingIdx != null ? pendingIdx : bag.length - 1; if (list.children[k]) list.children[k].classList.add("bag-new"); }
+    lastLen = bag.length; pendingIdx = null;
+    const to = Number((totalEl.textContent || "").replace(/\D/g, "")) || 0;
+    if (reduce || to === shown) { shown = to; return; }
+    const from = shown, t0 = performance.now(); shown = to; cancelAnimationFrame(raf);
+    totalEl.classList.remove("tick"); void totalEl.offsetWidth; totalEl.classList.add("tick");
+    const step = (now) => { const p = Math.min(1, (now - t0) / 450); totalEl.textContent = formatINR(Math.round(from + (to - from) * (1 - Math.pow(1 - p, 3)))); if (p < 1) raf = requestAnimationFrame(step); };
+    raf = requestAnimationFrame(step);
+  };
+  const snack = document.createElement("div");
+  snack.id = "bagUndo"; snack.setAttribute("role", "status");
+  snack.innerHTML = '<span>Item removed</span><button type="button">Undo</button>';
+  drawer.insertBefore(snack, drawer.lastElementChild);
+  let undo = null, snackTimer;
+  const hideSnack = () => { snack.classList.remove("show"); undo = null; };
+  snack.querySelector("button").addEventListener("click", () => {
+    if (!undo) return;
+    const i = Math.min(undo.idx, bag.length); bag.splice(i, 0, undo.item); pendingIdx = i;
+    hideSnack(); renderBag();
+  });
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest(".remove-bag-btn");
+    if (!b) return;
+    if (!reduce && !b.dataset.go) {
+      e.stopPropagation();
+      if (b.dataset.leaving) return;
+      b.dataset.leaving = "1";
+      const row = b.closest("#bagItemsContainer > div"); if (row) row.classList.add("bag-out");
+      setTimeout(() => { b.dataset.go = "1"; b.click(); }, 210);
+      return;
+    }
+    const idx = Number(b.getAttribute("data-remove-idx"));
+    undo = { idx, item: bag[idx] };
+    clearTimeout(snackTimer); snack.classList.add("show"); snackTimer = setTimeout(hideSnack, 5000);
+  }, true);
+  $("clearBagBtn").addEventListener("click", hideSnack);
+  $("openBagBtn").addEventListener("click", () => { list.classList.add("stagger"); setTimeout(() => list.classList.remove("stagger"), 900); });
+
+  // 3. Christmas: live countdown (days, hours, minutes, seconds)
+  const badge = $("festivalCountdownBadge"), pad = (n) => String(n).padStart(2, "0");
+  function tick() {
+    try {
+      if (!badge || !isFestivalActive()) return;
+      const ms = new Date(FESTIVAL_CONFIG.endDateISO) - new Date(); if (ms <= 0) return;
+      const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4), s = Math.floor(ms % 6e4 / 1e3);
+      badge.textContent = d + "d " + pad(h) + "h " + pad(m) + "m " + pad(s) + "s left \u2022 Ends " + FESTIVAL_CONFIG.endDateLabel;
+      badge.classList.toggle("urgent", ms < 864e5);
+    } catch (e) {}
+  }
+  tick(); setInterval(tick, 1000);
+
+  // 4. Enquiry form: shake on invalid, hint changes with order type, "Copied" feedback
+  const form = $("inquiryForm");
+  if (form) {
+    if (!reduce) form.addEventListener("invalid", (e) => { const el = e.target; el.classList.remove("shake"); void el.offsetWidth; el.classList.add("shake"); }, true);
+    const ty = $("inqType"), ms = $("inqMessage");
+    const hints = {
+      W: "e.g. TRH-SRE-02 \u2013 40 meters, TRH-CC16-10 \u2013 100 pcs. Mention your shop and delivery city.",
+      R: "e.g. TRH-SRE-01 in 3 seater and 2 seater, or 2 cushion covers 16x16.",
+      I: "e.g. 2 sofa runners and 6 cushion covers for a mustard and olive living room."
+    };
+    if (ty && ms) ty.addEventListener("change", () => {
+      ms.placeholder = hints[ty.value.charAt(0)] || ms.placeholder;
+      if (reduce) return; ms.classList.remove("flash"); void ms.offsetWidth; ms.classList.add("flash");
+    });
+  }
+  const cp = $("copyInquiryBtn");
+  if (cp) { const label = cp.textContent; cp.addEventListener("click", () => {
+    cp.textContent = "Copied \u2713"; cp.classList.add("copied"); clearTimeout(cp._t);
+    cp._t = setTimeout(() => { cp.textContent = label; cp.classList.remove("copied"); }, 1600);
+  }); }
 })();
 </script>
 </body>
