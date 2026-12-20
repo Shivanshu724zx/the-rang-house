@@ -760,7 +760,7 @@
   <div id="toastContainer" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none"></div>
 
   <script>
-    const IMG_ASSETS = {"LOGO": "logo.jpg", "CAT_HERO": "cat_hero.jpg", "CAT_CUSHION": "cat_cushion.jpg", "CAT_LUMBAR": "cat_lumbar.jpg", "CAT_TABLE": "cat_table.jpg", "CAT_STOOLS": "cat_stools.jpg", "XMAS_SKIRT": "xmas_skirt.jpg", "REAL_PM_01": "real_pm_01.jpg", "REAL_PM_02": "real_pm_02.jpg", "REAL_PM_03": "real_pm_03.jpg", "REAL_PM_04": "real_pm_04.jpg", "REAL_PM_05": "real_pm_05.jpg", "REAL_PM_06": "real_pm_06.jpg", "REAL_PM_07": "real_pm_07.jpg", "REAL_PM_08": "real_pm_08.jpg", "REAL_PM_09": "real_pm_09.jpg", "REAL_PM_10": "real_pm_10.jpg", "REAL_XMS_01": "real_xms_01.jpg", "REAL_XMS_02": "real_xms_02.jpg", "REAL_XMS_03": "real_xms_03.jpg", "REAL_XMS_04": "real_xms_04.jpg", "NEW_SRE_01": "new_sre_01.jpg", "NEW_SRE_02": "new_sre_02.jpg", "NEW_SRE_03": "new_sre_03.jpg", "NEW_SRE_04": "new_sre_04.jpg", "NEW_SRE_05": "new_sre_05.jpg", "NEW_SRE_06": "new_sre_06.jpg", "NEW_SRE_07": "new_sre_07.jpg", "NEW_SRE_08": "new_sre_08.jpg", "NEW_SRE_09": "new_sre_09.jpg", "NEW_SRE_10": "new_sre_10.jpg", "NEW_SRE_11": "new_sre_11.jpg", "NEW_SRE_12": "new_sre_12.jpg", "NEW_SRE_13": "new_sre_13.jpg", "NEW_SRE_14": "new_sre_14.jpg", "NEW_SRE_15": "new_sre_15.jpg", "NEW_SRE_16": "new_sre_16.jpg", "NEW_SRE_17": "new_sre_17.jpg", "NEW_SRE_18": "new_sre_18.jpg", "NEW_SRE_19": "new_sre_19.jpg", "NEW_SRP_01": "new_srp_01.jpg", "NEW_SRP_02": "new_srp_02.jpg", "NEW_SRP_03": "new_srp_03.jpg", "NEW_SRP_04": "new_srp_04.jpg", "NEW_SRP_05": "new_srp_05.jpg", "NEW_SRP_06": "new_srp_06.jpg", "NEW_SRP_07": "new_srp_07.jpg", "NEW_SRP_08": "new_srp_08.jpg", "NEW_SRP_09": "new_srp_09.jpg", "NEW_SRP_10": "new_srp_10.jpg", "NEW_SRP_11": "new_srp_11.jpg", "CC16_01": "cc16_01.jpg", "CC16_02": "cc16_02.jpg", "CC16_03": "cc16_03.jpg", "CC16_04": "cc16_04.jpg", "CC16_05": "cc16_05.jpg", "CC16_06": "cc16_06.jpg", "CC16_07": "cc16_07.jpg", "CC16_08": "cc16_08.jpg", "CC16_09": "cc16_09.jpg", "CC16_10": "cc16_10.jpg", "CC16_11": "cc16_11.jpg", "CC16_12": "cc16_12.jpg", "CC16_13": "cc16_13.jpg", "CC16_14": "cc16_14.jpg", "CC16_15": "cc16_15.jpg", "CC16_16": "cc16_16.jpg", "CC16_17": "cc16_17.jpg", "CC16_18": "cc16_18.jpg", "CC16_19": "cc16_19.jpg", "CC16_20": "cc16_20.jpg", "CC16_21": "cc16_21.jpg", "CC16_22": "cc16_22.jpg", "CC16_23": "cc16_23.jpg", "CC16_24": "cc16_24.jpg", "CC16_25": "cc16_25.jpg", "CC16_26": "cc16_26.jpg", "CC16_27": "cc16_27.jpg", "CC16_28": "cc16_28.jpg", "CC16_29": "cc16_29.jpg", "CC16_30": "cc16_30.jpg", "CC16_31": "cc16_31.jpg", "CC16_32": "cc16_32.jpg", "CC16_33": "cc16_33.jpg", "CC16_34": "cc16_34.jpg", "CC16_35": "cc16_35.jpg", "CC16_36": "cc16_36.jpg", "CC16_37": "cc16_37.jpg", "CC16_38": "cc16_38.jpg", "CC16_39": "cc16_39.jpg", "CC16_40": "cc16_40.jpg", "CC16_41": "cc16_41.jpg", "CC16_42": "cc16_42.jpg", "CC16_43": "cc16_43.jpg", "CC16_44": "cc16_44.jpg", "CC16_45": "cc16_45.jpg", "CC16_46": "cc16_46.jpg", "CC16_47": "cc16_47.jpg", "CC16_48": "cc16_48.jpg", "CC16_49": "cc16_49.jpg", "CC16_50": "cc16_50.jpg", "CC16_51": "cc16_51.jpg", "CC16_52": "cc16_52.jpg", "CC16_53": "cc16_53.jpg", "CC16_54": "cc16_54.jpg", "CC16_55": "cc16_55.jpg", "CC16_56": "cc16_56.jpg", "CC16_57": "cc16_57.jpg", "CC16_58": "cc16_58.jpg", "CC16_59": "cc16_59.jpg", "LUM_12_01": "lum_12_01.jpg", "LUM_12_02": "lum_12_02.jpg", "LUM_12_03": "lum_12_03.jpg", "LUM_12_04": "lum_12_04.jpg", "LUM_12_05": "lum_12_05.jpg", "LUM_12_06": "lum_12_06.jpg", "LUM_12_07": "lum_12_07.jpg", "LUM_12_08": "lum_12_08.jpg", "LUM_12_09": "lum_12_09.jpg", "LUM_12_10": "lum_12_10.jpg", "LUM_12_11": "lum_12_11.jpg", "LUM_12_12": "lum_12_12.jpg", "LUM_12_13": "lum_12_13.jpg", "LUM_12_14": "lum_12_14.jpg", "LUM_12_15": "lum_12_15.jpg", "LUM_12_16": "lum_12_16.jpg", "LUM_12_17": "lum_12_17.jpg", "LUM_12_18": "lum_12_18.jpg", "LUM_12_19": "lum_12_19.jpg", "LUM_12_20": "lum_12_20.jpg", "LUM_12_21": "lum_12_21.jpg", "LUM_12_22": "lum_12_22.jpg", "LUM_12_23": "lum_12_23.jpg", "LUM_12_24": "lum_12_24.jpg", "LUM_12_25": "lum_12_25.jpg", "LUM_12_26": "lum_12_26.jpg", "LUM_12_27": "lum_12_27.jpg", "LUM_12_28": "lum_12_28.jpg", "LUM_12_29": "lum_12_29.jpg", "LUM_12_30": "lum_12_30.jpg", "LUM_14_01": "lum_14_01.jpg", "LUM_14_02": "lum_14_02.jpg", "LUM_14_03": "lum_14_03.jpg", "LUM_14_04": "lum_14_04.jpg", "LUM_14_05": "lum_14_05.jpg", "LUM_14_06": "lum_14_06.jpg", "LUM_14_07": "lum_14_07.jpg", "LUM_14_08": "lum_14_08.jpg", "LUM_14_09": "lum_14_09.jpg", "LUM_14_10": "lum_14_10.jpg", "LUM_14_11": "lum_14_11.jpg", "LUM_14_12": "lum_14_12.jpg", "LUM_14_13": "lum_14_13.jpg", "LUM_14_14": "lum_14_14.jpg", "LUM_14_15": "lum_14_15.jpg", "LUM_14_16": "lum_14_16.jpg", "LUM_14_17": "lum_14_17.jpg", "LUM_14_18": "lum_14_18.jpg", "LUM_14_19": "lum_14_19.jpg", "LUM_14_20": "lum_14_20.jpg", "LUM_14_21": "lum_14_21.jpg", "LUM_14_22": "lum_14_22.jpg", "LUM_14_23": "lum_14_23.jpg", "LUM_14_24": "lum_14_24.jpg", "LUM_14_25": "lum_14_25.jpg", "LUM_14_26": "lum_14_26.jpg", "LUM_14_27": "lum_14_27.jpg", "LUM_14_28": "lum_14_28.jpg", "LUM_14_29": "lum_14_29.jpg", "LUM_14_30": "lum_14_30.jpg", "LUM_14_31": "lum_14_31.jpg", "LUM_14_32": "lum_14_32.jpg", "LUM_14_33": "lum_14_33.jpg", "LUM_14_34": "lum_14_34.jpg", "LUM_14_35": "lum_14_35.jpg", "LUM_14_36": "lum_14_36.jpg", "LUM_14_37": "lum_14_37.jpg", "LUM_14_38": "lum_14_38.jpg", "LUM_14_39": "lum_14_39.jpg", "LUM_14_40": "lum_14_40.jpg", "LUM_14_41": "lum_14_41.jpg", "TR_EMB_01": "tr_emb_01.jpg", "TR_EMB_02": "tr_emb_02.jpg", "TR_EMB_03": "tr_emb_03.jpg", "TR_EMB_04": "tr_emb_04.jpg", "TR_EMB_05": "tr_emb_05.jpg", "TR_EMB_06": "tr_emb_06.jpg", "TR_EMB_07": "tr_emb_07.jpg", "TR_EMB_08": "tr_emb_08.jpg", "TR_PRT_01": "tr_prt_01.jpg", "TR_PRT_02": "tr_prt_02.jpg", "TR_PRT_03": "tr_prt_03.jpg", "TR_PRT_04": "tr_prt_04.jpg", "TR_PRT_05": "tr_prt_05.jpg", "REAL_XMC_01": "real_xmc_01.jpg", "REAL_XMC_02": "real_xmc_02.jpg", "REAL_XMC_03": "real_xmc_03.jpg", "REAL_XMC_04": "real_xmc_04.jpg", "REAL_XMC_05": "real_xmc_05.jpg", "REAL_XMC_06": "real_xmc_06.jpg", "REAL_XMC_07": "real_xmc_07.jpg", "REAL_XMC_08": "real_xmc_08.jpg", "REAL_XMP_01": "real_xmp_01.jpg", "REAL_XMP_02": "real_xmp_02.jpg", "REAL_XMP_03": "real_xmp_03.jpg", "REAL_XMP_04": "real_xmp_04.jpg", "REAL_XMP_05": "real_xmp_05.jpg", "REAL_XMP_06": "real_xmp_06.jpg", "REAL_XMP_07": "real_xmp_07.jpg", "REAL_XMP_08": "real_xmp_08.jpg", "REAL_XMP_09": "real_xmp_09.jpg", "REAL_XMP_10": "real_xmp_10.jpg", "REAL_XMP_11": "real_xmp_11.jpg", "REAL_XMP_12": "real_xmp_12.jpg", "REAL_XMP_13": "real_xmp_13.jpg", "REAL_XMP_14": "real_xmp_14.jpg", "NEW_STL_01": "new_stl_01.jpg", "NEW_STL_02": "new_stl_02.jpg", "NEW_STL_03": "new_stl_03.jpg", "NEW_STL_04": "new_stl_04.jpg", "NEW_STL_05": "new_stl_05.jpg", "NEW_STL_06": "new_stl_06.jpg", "NEW_STL_07": "new_stl_07.jpg", "NEW_STL_08": "new_stl_08.jpg", "NEW_STL_09": "new_stl_09.jpg", "NEW_STL_10": "new_stl_10.jpg", "NEW_STL_11": "new_stl_11.jpg", "NEW_STL_12": "new_stl_12.jpg"};
+    const IMG_ASSETS = {"LOGO": "logo.jpg", "CAT_HERO": "cat_hero.jpg", "CAT_CUSHION": "cat_cushion.jpg", "CAT_LUMBAR": "cat_lumbar.jpg", "CAT_TABLE": "cat_table.jpg", "CAT_STOOLS": "cat_stools.jpg", "XMAS_SKIRT": "xmas_skirt.jpg", "REAL_XMS_01": "real_xms_01.jpg", "REAL_XMS_02": "real_xms_02.jpg", "REAL_XMS_03": "real_xms_03.jpg", "REAL_XMS_04": "real_xms_04.jpg", "NEW_SRE_01": "new_sre_01.jpg", "NEW_SRE_02": "new_sre_02.jpg", "NEW_SRE_03": "new_sre_03.jpg", "NEW_SRE_04": "new_sre_04.jpg", "NEW_SRE_05": "new_sre_05.jpg", "NEW_SRE_06": "new_sre_06.jpg", "NEW_SRE_07": "new_sre_07.jpg", "NEW_SRE_08": "new_sre_08.jpg", "NEW_SRE_09": "new_sre_09.jpg", "NEW_SRE_10": "new_sre_10.jpg", "NEW_SRE_11": "new_sre_11.jpg", "NEW_SRE_12": "new_sre_12.jpg", "NEW_SRE_13": "new_sre_13.jpg", "NEW_SRE_14": "new_sre_14.jpg", "NEW_SRE_15": "new_sre_15.jpg", "NEW_SRE_16": "new_sre_16.jpg", "NEW_SRE_17": "new_sre_17.jpg", "NEW_SRE_18": "new_sre_18.jpg", "NEW_SRE_19": "new_sre_19.jpg", "NEW_SRP_01": "new_srp_01.jpg", "NEW_SRP_02": "new_srp_02.jpg", "NEW_SRP_03": "new_srp_03.jpg", "NEW_SRP_04": "new_srp_04.jpg", "NEW_SRP_05": "new_srp_05.jpg", "NEW_SRP_06": "new_srp_06.jpg", "NEW_SRP_07": "new_srp_07.jpg", "NEW_SRP_08": "new_srp_08.jpg", "NEW_SRP_09": "new_srp_09.jpg", "NEW_SRP_10": "new_srp_10.jpg", "NEW_SRP_11": "new_srp_11.jpg", "LUM_12_01": "lum_12_01.jpg", "LUM_12_02": "lum_12_02.jpg", "LUM_12_03": "lum_12_03.jpg", "LUM_12_04": "lum_12_04.jpg", "LUM_12_05": "lum_12_05.jpg", "LUM_12_06": "lum_12_06.jpg", "LUM_12_07": "lum_12_07.jpg", "LUM_12_08": "lum_12_08.jpg", "LUM_12_09": "lum_12_09.jpg", "LUM_12_10": "lum_12_10.jpg", "LUM_12_11": "lum_12_11.jpg", "LUM_12_12": "lum_12_12.jpg", "LUM_12_13": "lum_12_13.jpg", "LUM_12_14": "lum_12_14.jpg", "LUM_12_15": "lum_12_15.jpg", "LUM_12_16": "lum_12_16.jpg", "LUM_12_17": "lum_12_17.jpg", "LUM_12_18": "lum_12_18.jpg", "LUM_12_19": "lum_12_19.jpg", "LUM_12_20": "lum_12_20.jpg", "LUM_12_21": "lum_12_21.jpg", "LUM_12_22": "lum_12_22.jpg", "LUM_12_23": "lum_12_23.jpg", "LUM_12_24": "lum_12_24.jpg", "LUM_12_25": "lum_12_25.jpg", "LUM_12_26": "lum_12_26.jpg", "LUM_12_27": "lum_12_27.jpg", "LUM_12_28": "lum_12_28.jpg", "LUM_12_29": "lum_12_29.jpg", "LUM_12_30": "lum_12_30.jpg", "LUM_14_01": "lum_14_01.jpg", "LUM_14_02": "lum_14_02.jpg", "LUM_14_03": "lum_14_03.jpg", "LUM_14_04": "lum_14_04.jpg", "LUM_14_05": "lum_14_05.jpg", "LUM_14_06": "lum_14_06.jpg", "LUM_14_07": "lum_14_07.jpg", "LUM_14_08": "lum_14_08.jpg", "LUM_14_09": "lum_14_09.jpg", "LUM_14_10": "lum_14_10.jpg", "LUM_14_11": "lum_14_11.jpg", "LUM_14_12": "lum_14_12.jpg", "LUM_14_13": "lum_14_13.jpg", "LUM_14_14": "lum_14_14.jpg", "LUM_14_15": "lum_14_15.jpg", "LUM_14_16": "lum_14_16.jpg", "LUM_14_17": "lum_14_17.jpg", "LUM_14_18": "lum_14_18.jpg", "LUM_14_19": "lum_14_19.jpg", "LUM_14_20": "lum_14_20.jpg", "LUM_14_21": "lum_14_21.jpg", "LUM_14_22": "lum_14_22.jpg", "LUM_14_23": "lum_14_23.jpg", "LUM_14_24": "lum_14_24.jpg", "LUM_14_25": "lum_14_25.jpg", "LUM_14_26": "lum_14_26.jpg", "LUM_14_27": "lum_14_27.jpg", "LUM_14_28": "lum_14_28.jpg", "LUM_14_29": "lum_14_29.jpg", "LUM_14_30": "lum_14_30.jpg", "LUM_14_31": "lum_14_31.jpg", "LUM_14_32": "lum_14_32.jpg", "LUM_14_33": "lum_14_33.jpg", "LUM_14_34": "lum_14_34.jpg", "LUM_14_35": "lum_14_35.jpg", "LUM_14_36": "lum_14_36.jpg", "LUM_14_37": "lum_14_37.jpg", "LUM_14_38": "lum_14_38.jpg", "LUM_14_39": "lum_14_39.jpg", "LUM_14_40": "lum_14_40.jpg", "LUM_14_41": "lum_14_41.jpg", "TR_EMB_01": "tr_emb_01.jpg", "TR_EMB_02": "tr_emb_02.jpg", "TR_EMB_03": "tr_emb_03.jpg", "TR_EMB_04": "tr_emb_04.jpg", "TR_EMB_05": "tr_emb_05.jpg", "TR_EMB_06": "tr_emb_06.jpg", "TR_EMB_07": "tr_emb_07.jpg", "TR_EMB_08": "tr_emb_08.jpg", "TR_PRT_01": "tr_prt_01.jpg", "TR_PRT_02": "tr_prt_02.jpg", "TR_PRT_03": "tr_prt_03.jpg", "TR_PRT_04": "tr_prt_04.jpg", "TR_PRT_05": "tr_prt_05.jpg", "REAL_XMC_01": "real_xmc_01.jpg", "REAL_XMC_02": "real_xmc_02.jpg", "REAL_XMC_03": "real_xmc_03.jpg", "REAL_XMC_04": "real_xmc_04.jpg", "REAL_XMC_05": "real_xmc_05.jpg", "REAL_XMC_06": "real_xmc_06.jpg", "REAL_XMC_07": "real_xmc_07.jpg", "REAL_XMC_08": "real_xmc_08.jpg", "REAL_XMP_01": "real_xmp_01.jpg", "REAL_XMP_02": "real_xmp_02.jpg", "REAL_XMP_03": "real_xmp_03.jpg", "REAL_XMP_04": "real_xmp_04.jpg", "REAL_XMP_05": "real_xmp_05.jpg", "REAL_XMP_06": "real_xmp_06.jpg", "REAL_XMP_07": "real_xmp_07.jpg", "REAL_XMP_08": "real_xmp_08.jpg", "REAL_XMP_09": "real_xmp_09.jpg", "REAL_XMP_10": "real_xmp_10.jpg", "REAL_XMP_11": "real_xmp_11.jpg", "REAL_XMP_12": "real_xmp_12.jpg", "REAL_XMP_13": "real_xmp_13.jpg", "REAL_XMP_14": "real_xmp_14.jpg", "NEW_STL_01": "new_stl_01.jpg", "NEW_STL_02": "new_stl_02.jpg", "NEW_STL_03": "new_stl_03.jpg", "NEW_STL_04": "new_stl_04.jpg", "NEW_STL_05": "new_stl_05.jpg", "NEW_STL_06": "new_stl_06.jpg", "NEW_STL_07": "new_stl_07.jpg", "NEW_STL_08": "new_stl_08.jpg", "NEW_STL_09": "new_stl_09.jpg", "NEW_STL_10": "new_stl_10.jpg", "NEW_STL_11": "new_stl_11.jpg", "NEW_STL_12": "new_stl_12.jpg", "NEW_CCE_01": "new_cce_01.jpg", "NEW_CCE_02": "new_cce_02.jpg", "NEW_CCE_03": "new_cce_03.jpg", "NEW_CCE_04": "new_cce_04.jpg", "NEW_CCE_05": "new_cce_05.jpg", "NEW_CCE_06": "new_cce_06.jpg", "NEW_CCE_07": "new_cce_07.jpg", "NEW_CCE_08": "new_cce_08.jpg", "NEW_CCE_09": "new_cce_09.jpg", "NEW_CCE_10": "new_cce_10.jpg", "NEW_CCE_11": "new_cce_11.jpg", "NEW_CCE_12": "new_cce_12.jpg", "NEW_CCE_13": "new_cce_13.jpg", "NEW_CCE_14": "new_cce_14.jpg", "NEW_CCE_15": "new_cce_15.jpg", "NEW_CCE_16": "new_cce_16.jpg", "NEW_CCE_17": "new_cce_17.jpg", "NEW_CCE_18": "new_cce_18.jpg", "NEW_CCE_19": "new_cce_19.jpg", "NEW_CCE_20": "new_cce_20.jpg", "NEW_CCE_21": "new_cce_21.jpg", "NEW_CCE_22": "new_cce_22.jpg", "NEW_CCE_23": "new_cce_23.jpg", "NEW_CCE_24": "new_cce_24.jpg", "NEW_CCE_25": "new_cce_25.jpg", "NEW_CCE_26": "new_cce_26.jpg", "NEW_CCE_27": "new_cce_27.jpg", "NEW_CCE_28": "new_cce_28.jpg", "NEW_CCE_29": "new_cce_29.jpg", "NEW_CCE_30": "new_cce_30.jpg", "NEW_CCE_31": "new_cce_31.jpg", "NEW_CCE_32": "new_cce_32.jpg", "NEW_CCE_33": "new_cce_33.jpg", "NEW_CCE_34": "new_cce_34.jpg", "NEW_CCE_35": "new_cce_35.jpg", "NEW_CCE_36": "new_cce_36.jpg", "NEW_CCE_37": "new_cce_37.jpg", "NEW_CCE_38": "new_cce_38.jpg", "NEW_CCE_39": "new_cce_39.jpg", "NEW_CCE_40": "new_cce_40.jpg", "NEW_CCE_41": "new_cce_41.jpg", "NEW_CCE_42": "new_cce_42.jpg", "NEW_CCE_43": "new_cce_43.jpg", "NEW_CCE_44": "new_cce_44.jpg", "NEW_CCE_45": "new_cce_45.jpg", "NEW_CCE_46": "new_cce_46.jpg", "NEW_CCE_47": "new_cce_47.jpg", "NEW_CCE_48": "new_cce_48.jpg", "NEW_CCE_49": "new_cce_49.jpg", "NEW_CCE_50": "new_cce_50.jpg", "NEW_CCE_51": "new_cce_51.jpg", "NEW_CCE_52": "new_cce_52.jpg", "NEW_CCE_53": "new_cce_53.jpg", "NEW_CCE_54": "new_cce_54.jpg", "NEW_CCP_01": "new_ccp_01.jpg", "NEW_CCP_02": "new_ccp_02.jpg", "NEW_CCP_03": "new_ccp_03.jpg", "NEW_CCP_04": "new_ccp_04.jpg", "NEW_CCP_05": "new_ccp_05.jpg", "NEW_CCP_06": "new_ccp_06.jpg", "NEW_CCP_07": "new_ccp_07.jpg", "NEW_CCP_08": "new_ccp_08.jpg", "NEW_PM_01": "new_pm_01.jpg", "NEW_PM_02": "new_pm_02.jpg", "NEW_PM_03": "new_pm_03.jpg", "NEW_PM_04": "new_pm_04.jpg", "NEW_PM_05": "new_pm_05.jpg", "NEW_PM_06": "new_pm_06.jpg", "NEW_PM_07": "new_pm_07.jpg", "NEW_PM_08": "new_pm_08.jpg", "NEW_PM_09": "new_pm_09.jpg", "NEW_PM_10": "new_pm_10.jpg", "NEW_PM_11": "new_pm_11.jpg", "NEW_PM_12": "new_pm_12.jpg", "NEW_PM_13": "new_pm_13.jpg", "NEW_PM_14": "new_pm_14.jpg", "NEW_PM_15": "new_pm_15.jpg", "NEW_PM_16": "new_pm_16.jpg", "NEW_PM_17": "new_pm_17.jpg", "NEW_PM_18": "new_pm_18.jpg", "NEW_PM_19": "new_pm_19.jpg", "NEW_PM_20": "new_pm_20.jpg", "NEW_PM_21": "new_pm_21.jpg"};
     const SHOP_CONFIG = {
       brandName: "THE RANG HOUSE",
       whatsappPrimary: "918882530787",
@@ -790,12 +790,12 @@
       {
         id: "cushion-covers",
         name: "Cushion Covers",
-        subtitle: '16"×16" (59 Designs • ₹250 each) • 12×12 • 20×20 • 24×24',
-        badge: "59 Real 16×16 Designs",
-        priceTagRetail: "16×16: ₹250 each",
-        priceTagWholesale: "16×16: ₹250 each",
-        description: 'Browse 59 real handcrafted embroidered & tufted 16"×16" cushion covers at ₹250 each. 12"×12", 20"×20" & 24"×24" sizes available on WhatsApp.',
-        image: IMG_ASSETS["CC16_01"],
+        subtitle: '16"×16" (54 Embroidered + 8 Printed) • 12×12 • 20×20 • 24×24',
+        badge: "62 Real 16×16 Designs",
+        priceTagRetail: "16×16 Emb.: ₹250 each",
+        priceTagWholesale: "16×16 Emb.: ₹250 each",
+        description: 'Browse 54 handcrafted embroidered & tufted 16"×16" cushion covers (₹250 each) plus 8 printed designs. 12"×12", 20"×20" & 24"×24" sizes available on WhatsApp.',
+        image: IMG_ASSETS["NEW_CCE_01"],
         variants: ['16" × 16"', '12" × 12"', '20" × 20"', '24" × 24"']
       },
       {
@@ -822,11 +822,11 @@
         id: "placemats",
         name: "Placemats",
         subtitle: "Print Round Mats • Set of 6 Pcs",
-        badge: "10 Real Designs Live",
+        badge: "21 Real Designs Live",
         priceTagRetail: "Set of 6 Pcs • Enquire",
         priceTagWholesale: "Set of 6 Pcs • Enquire",
-        description: "10 authentic braided round printed placemats (Set of 6 Pcs) featuring tropical, bird, floral, and mandala motifs.",
-        image: IMG_ASSETS["REAL_PM_01"]
+        description: "21 authentic braided round printed placemats (Set of 6 Pcs) featuring tropical, bird, floral, mandala, and festive motifs.",
+        image: IMG_ASSETS["NEW_PM_01"]
       },
       {
         id: "stools",
@@ -877,68 +877,72 @@
       { id: "srp-11", code: "TRH-SRP-11", type: "Printed", title: "Powder Blue & Ivory Daisy Garden", fabric: "Printed Cotton • Macramé Tassel Border", img: IMG_ASSETS["NEW_SRP_11"] }
     ];
 
-    // Real Uploaded 16"x16" Cushion Covers Catalog (59 Authentic Designs from Cushion cover.pdf)
+    // 16"x16" Cushion Covers Catalog: 54 Embroidered + 8 Printed
     const CUSHION_16_PRICE = 250;
+    const CUSHION_16_PRINTED_PRICE = null; // set a number (e.g. 200) to show a fixed price on Printed 16x16 covers; null = "Price on enquiry"
     const CUSHION_16_DESIGNS = [
-      { id: "cc16-01", code: "TRH-CC16-01", size: '16"×16"', style: "Birds & Butterflies", title: "Blue & Olive Songbird on Branch", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_01"] },
-      { id: "cc16-02", code: "TRH-CC16-02", size: '16"×16"', style: "Birds & Butterflies", title: "Forest Green & Mustard Butterflies on Vine", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_02"] },
-      { id: "cc16-03", code: "TRH-CC16-03", size: '16"×16"', style: "Floral", title: "Vertical Terracotta Leaves & Pink-Mustard Dots", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_03"] },
-      { id: "cc16-04", code: "TRH-CC16-04", size: '16"×16"', style: "Floral", title: "Mustard & Rust Pom-Pom Meadow Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_04"] },
-      { id: "cc16-05", code: "TRH-CC16-05", size: '16"×16"', style: "Floral", title: "Sky Blue Blooms & Pink Berry Sprigs", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_05"] },
-      { id: "cc16-06", code: "TRH-CC16-06", size: '16"×16"', style: "Special", title: "Smiling Sun, Rainbow & Daisy Garden", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_06"] },
-      { id: "cc16-07", code: "TRH-CC16-07", size: '16"×16"', style: "Floral", title: "White Daisies, Honeybee & Emerald Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_07"] },
-      { id: "cc16-08", code: "TRH-CC16-08", size: '16"×16"', style: "Birds & Butterflies", title: "Lavender Swan & Vibrant Floral Bouquet", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_08"] },
-      { id: "cc16-09", code: "TRH-CC16-09", size: '16"×16"', style: "Floral", title: "Tufted Earthy Wildflowers on Dark Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_09"] },
-      { id: "cc16-10", code: "TRH-CC16-10", size: '16"×16"', style: "Floral", title: "Mustard Leaf Stripes & Blush Pom-Poms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_10"] },
-      { id: "cc16-11", code: "TRH-CC16-11", size: '16"×16"', style: "Floral", title: "Oversized Blush Pink & Gold Burst Daisy", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_11"] },
-      { id: "cc16-12", code: "TRH-CC16-12", size: '16"×16"', style: "Floral", title: "Burgundy Bloom, Blush Daisy & Green Vines", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_12"] },
-      { id: "cc16-13", code: "TRH-CC16-13", size: '16"×16"', style: "Birds & Butterflies", title: "Pastel Floral Butterfly Wings", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_13"] },
-      { id: "cc16-14", code: "TRH-CC16-14", size: '16"×16"', style: "Floral", title: "Magenta & Lime Wildflower Sprigs", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_14"] },
-      { id: "cc16-15", code: "TRH-CC16-15", size: '16"×16"', style: "Floral", title: "Golden Marigold Stems & Green Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_15"] },
-      { id: "cc16-16", code: "TRH-CC16-16", size: '16"×16"', style: "Floral", title: "Crimson Floral Bouquet with Mustard Bow", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_16"] },
-      { id: "cc16-17", code: "TRH-CC16-17", size: '16"×16"', style: "Floral", title: "Mustard & Maroon Ring Blooms with Forest Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_17"] },
-      { id: "cc16-18", code: "TRH-CC16-18", size: '16"×16"', style: "Floral", title: "Cream Tufted Daisies with Golden Centers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_18"] },
-      { id: "cc16-19", code: "TRH-CC16-19", size: '16"×16"', style: "Floral", title: "Pastel Pom-Pom Wildflower Garden", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_19"] },
-      { id: "cc16-20", code: "TRH-CC16-20", size: '16"×16"', style: "Floral", title: "Ochre, Dusty Blue & Blush Florals with Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_20"] },
-      { id: "cc16-21", code: "TRH-CC16-21", size: '16"×16"', style: "Floral", title: "Coral Red Star Flowers & Sage Leaf Vines", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_21"] },
-      { id: "cc16-22", code: "TRH-CC16-22", size: '16"×16"', style: "Floral", title: "Mustard Sunflowers & Magenta Leaf Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_22"] },
-      { id: "cc16-23", code: "TRH-CC16-23", size: '16"×16"', style: "Floral", title: "Navy & Ivory Petaled Daisies with Gold Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_23"] },
-      { id: "cc16-24", code: "TRH-CC16-24", size: '16"×16"', style: "Floral", title: "Burnt Orange Tufted Tulips & Striped Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_24"] },
-      { id: "cc16-25", code: "TRH-CC16-25", size: '16"×16"', style: "Floral", title: "Chocolate Branch with Blush & Terracotta Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_25"] },
-      { id: "cc16-26", code: "TRH-CC16-26", size: '16"×16"', style: "Boho & Abstract", title: "Boho Coral Fan, Plum Seedpod & Peach Flower", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_26"] },
-      { id: "cc16-27", code: "TRH-CC16-27", size: '16"×16"', style: "Floral", title: "Mustard Yellow Base with Crimson & Navy Florals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_27"] },
-      { id: "cc16-28", code: "TRH-CC16-28", size: '16"×16"', style: "Floral", title: "Peach & Mustard Tulips with Polka Dots", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_28"] },
-      { id: "cc16-29", code: "TRH-CC16-29", size: '16"×16"', style: "Floral", title: "Turquoise & Sand Florals with Swirling Vines", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_29"] },
-      { id: "cc16-30", code: "TRH-CC16-30", size: '16"×16"', style: "Floral", title: "Retro Mustard, Rust & Berry Cluster Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_30"] },
-      { id: "cc16-31", code: "TRH-CC16-31", size: '16"×16"', style: "Floral", title: "Tall Mustard & Burnt Orange Marigold Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_31"] },
-      { id: "cc16-32", code: "TRH-CC16-32", size: '16"×16"', style: "Floral", title: "Pink Daisies, Strawberries & Teal Foliage", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_32"] },
-      { id: "cc16-33", code: "TRH-CC16-33", size: '16"×16"', style: "Birds & Butterflies", title: "Songbird Over Mustard & Teal Wildflowers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_33"] },
-      { id: "cc16-34", code: "TRH-CC16-34", size: '16"×16"', style: "Floral", title: "Bright Mustard Blooms with Yellow Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_34"] },
-      { id: "cc16-35", code: "TRH-CC16-35", size: '16"×16"', style: "Birds & Butterflies", title: "Deep Crimson Flower & Golden Butterfly", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_35"] },
-      { id: "cc16-36", code: "TRH-CC16-36", size: '16"×16"', style: "Floral", title: "Sunflowers & Purple Lavender with Green Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_36"] },
-      { id: "cc16-37", code: "TRH-CC16-37", size: '16"×16"', style: "Floral", title: "Multicolor Tufted Tulips (Gold, Navy & Maroon)", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_37"] },
-      { id: "cc16-38", code: "TRH-CC16-38", size: '16"×16"', style: "Boho & Abstract", title: "Split Gold Mandala Pair with Beige Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_38"] },
-      { id: "cc16-39", code: "TRH-CC16-39", size: '16"×16"', style: "Floral", title: "Deep Wine Maroon Daisies with Mustard Centers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_39"] },
-      { id: "cc16-40", code: "TRH-CC16-40", size: '16"×16"', style: "Floral", title: "Magenta & Burgundy Bold Striped-Leaf Tulips", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_40"] },
-      { id: "cc16-41", code: "TRH-CC16-41", size: '16"×16"', style: "Boho & Abstract", title: "Bold Mustard Tufted Rings & Charcoal Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_41"] },
-      { id: "cc16-42", code: "TRH-CC16-42", size: '16"×16"', style: "Boho & Abstract", title: "Mustard Yellow Boho Medallion with White Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_42"] },
-      { id: "cc16-43", code: "TRH-CC16-43", size: '16"×16"', style: "Floral", title: "Ivory, Mustard & Coral Wildflower Meadow", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_43"] },
-      { id: "cc16-44", code: "TRH-CC16-44", size: '16"×16"', style: "Special", title: "Mickey & Minnie Couple Pair with Red Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_44"] },
-      { id: "cc16-45", code: "TRH-CC16-45", size: '16"×16"', style: "Special", title: "Purple Vintage Bicycle with Flower Baskets", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_45"] },
-      { id: "cc16-46", code: "TRH-CC16-46", size: '16"×16"', style: "Floral", title: "Yellow Daisies & Fresh Green Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_46"] },
-      { id: "cc16-47", code: "TRH-CC16-47", size: '16"×16"', style: "Floral", title: "Four Golden Sunflowers with Emerald Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_47"] },
-      { id: "cc16-48", code: "TRH-CC16-48", size: '16"×16"', style: "Floral", title: "Tufted Golden Sunflower Garden on Cream", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_48"] },
-      { id: "cc16-49", code: "TRH-CC16-49", size: '16"×16"', style: "Boho & Abstract", title: "Boho Coral Fan, Purple Pod & Blush Florals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_49"] },
-      { id: "cc16-50", code: "TRH-CC16-50", size: '16"×16"', style: "Floral", title: "Crimson & Coral Folk Florals with Red Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_50"] },
-      { id: "cc16-51", code: "TRH-CC16-51", size: '16"×16"', style: "Birds & Butterflies", title: "Turquoise Hummingbird & Citrus Blossom", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_51"] },
-      { id: "cc16-52", code: "TRH-CC16-52", size: '16"×16"', style: "Boho & Abstract", title: "Evil Eye with Golden Rays & Coral Flowers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_52"] },
-      { id: "cc16-53", code: "TRH-CC16-53", size: '16"×16"', style: "Floral", title: "Magenta, Pink & Mustard Meadow with Butterfly", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_53"] },
-      { id: "cc16-54", code: "TRH-CC16-54", size: '16"×16"', style: "Floral", title: "Mustard Yellow Garden with Pink Flower & Butterflies", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_54"] },
-      { id: "cc16-55", code: "TRH-CC16-55", size: '16"×16"', style: "Birds & Butterflies", title: "Blue & Gold Hummingbird Over Navy-Mustard Florals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_55"] },
-      { id: "cc16-56", code: "TRH-CC16-56", size: '16"×16"', style: "Boho & Abstract", title: "Autumn Maple Leaves (Ochre, Crimson & Navy)", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_56"] },
-      { id: "cc16-57", code: "TRH-CC16-57", size: '16"×16"', style: "Birds & Butterflies", title: "Olive & Lilac Butterfly with Cream Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_57"] },
-      { id: "cc16-58", code: "TRH-CC16-58", size: '16"×16"', style: "Boho & Abstract", title: "Boho Rising Sun, Rainbow Arches & Olive Branch", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_58"] },
-      { id: "cc16-59", code: "TRH-CC16-59", size: '16"×16"', style: "Floral", title: "Cobalt Blue, Peach & Mustard Florals with Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_59"] },
+      { id: "cce-01", code: "TRH-CCE-01", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Burgundy, Orange & Mustard Tufted Daisies", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_01"] },
+      { id: "cce-02", code: "TRH-CCE-02", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Mustard Vine Garden with Coral & Powder Blue Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_02"] },
+      { id: "cce-03", code: "TRH-CCE-03", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Colorful Pom-Pom Allium Sprays", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_03"] },
+      { id: "cce-04", code: "TRH-CCE-04", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Peach & Ivory Daisy Meadow Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_04"] },
+      { id: "cce-05", code: "TRH-CCE-05", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Navy & Ochre Songbirds on Floral Vine", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_05"] },
+      { id: "cce-06", code: "TRH-CCE-06", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Wildflower Garden in Cream, Mustard, Rust & Pink", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_06"] },
+      { id: "cce-07", code: "TRH-CCE-07", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Modern Teal Pom-Pom & Rust Botanicals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_07"] },
+      { id: "cce-08", code: "TRH-CCE-08", type: "Embroidered", size: '16"×16"', style: "Special", title: "Bicycle with Flower Baskets Under Autumn Tree", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_08"] },
+      { id: "cce-09", code: "TRH-CCE-09", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Tufted Ring Blooms in Blue, Rust & Olive", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_09"] },
+      { id: "cce-10", code: "TRH-CCE-10", type: "Embroidered", size: '16"×16"', style: "Special", title: "It's So Good To Be Home Mustard Script", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_10"] },
+      { id: "cce-11", code: "TRH-CCE-11", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Navy & Ivory Daisies on Gold Vine", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_11"] },
+      { id: "cce-12", code: "TRH-CCE-12", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Mustard Rings & Slate Leaf Vines", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_12"] },
+      { id: "cce-13", code: "TRH-CCE-13", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Magenta & Lime Bud Fern Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_13"] },
+      { id: "cce-14", code: "TRH-CCE-14", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Blush, Sky Blue & Burgundy Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_14"] },
+      { id: "cce-15", code: "TRH-CCE-15", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Crimson & Ivory Blooms with Mustard Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_15"] },
+      { id: "cce-16", code: "TRH-CCE-16", type: "Embroidered", size: '16"×16"', style: "Special", title: "Cream Vase & Tulips on Mustard", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_16"] },
+      { id: "cce-17", code: "TRH-CCE-17", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Rust, Ivory & Ochre Trailing Vine Florals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_17"] },
+      { id: "cce-18", code: "TRH-CCE-18", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Magenta Tulips & Blue-Green Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_18"] },
+      { id: "cce-19", code: "TRH-CCE-19", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Terracotta Pom-Pom Blooms & Green Foliage", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_19"] },
+      { id: "cce-20", code: "TRH-CCE-20", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Burgundy & Pink Wildflower Meadow", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_20"] },
+      { id: "cce-21", code: "TRH-CCE-21", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Olive & Rust Folk Flowers with Leaf Sprigs", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_21"] },
+      { id: "cce-22", code: "TRH-CCE-22", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Ivory Daisies & Dark Green Vines", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_22"] },
+      { id: "cce-23", code: "TRH-CCE-23", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Bold Mustard & Rust Tufted Petals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_23"] },
+      { id: "cce-24", code: "TRH-CCE-24", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Ivory Daisies, Bee & Olive Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_24"] },
+      { id: "cce-25", code: "TRH-CCE-25", type: "Embroidered", size: '16"×16"', style: "Special", title: "Smiling Sun, Rainbow & Flowers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_25"] },
+      { id: "cce-26", code: "TRH-CCE-26", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Crimson, Coral & Olive Folk Florals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_26"] },
+      { id: "cce-27", code: "TRH-CCE-27", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Triple Mustard Ring Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_27"] },
+      { id: "cce-28", code: "TRH-CCE-28", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Green & Mustard Butterflies on Branch", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_28"] },
+      { id: "cce-29", code: "TRH-CCE-29", type: "Embroidered", size: '16"×16"', style: "Special", title: "Evil Eye Hamsa Hand with Stars", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_29"] },
+      { id: "cce-30", code: "TRH-CCE-30", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Navy Leaf Columns & Pink-Mustard Dots", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_30"] },
+      { id: "cce-31", code: "TRH-CCE-31", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Mustard Daisy with Dark Green Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_31"] },
+      { id: "cce-32", code: "TRH-CCE-32", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Yellow, Pink & Magenta Wildflowers with Butterfly", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_32"] },
+      { id: "cce-33", code: "TRH-CCE-33", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Mustard Sunflower Bouquet with Bow", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_33"] },
+      { id: "cce-34", code: "TRH-CCE-34", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Teal & Orange Bird with Peach Blossoms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_34"] },
+      { id: "cce-35", code: "TRH-CCE-35", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Olive & Lilac Butterfly with Ivory Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_35"] },
+      { id: "cce-36", code: "TRH-CCE-36", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Forest Leaf Columns & Mustard Dots", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_36"] },
+      { id: "cce-37", code: "TRH-CCE-37", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Ivory-Centered Mustard Daisies", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_37"] },
+      { id: "cce-38", code: "TRH-CCE-38", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Pink Flamingos & Burgundy Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_38"] },
+      { id: "cce-39", code: "TRH-CCE-39", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Blue, Peach & Brown Daisy Quartet", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_39"] },
+      { id: "cce-40", code: "TRH-CCE-40", type: "Embroidered", size: '16"×16"', style: "Special", title: "Cozy Cottage, Sun & Moon with Flower Wreath", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_40"] },
+      { id: "cce-41", code: "TRH-CCE-41", type: "Embroidered", size: '16"×16"', style: "Special", title: "Rust Vase with Pink, Mustard & Blue Flowers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_41"] },
+      { id: "cce-42", code: "TRH-CCE-42", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Blue Hummingbird, Lemons & Blossoms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_42"] },
+      { id: "cce-43", code: "TRH-CCE-43", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Mustard Sunflower Field", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_43"] },
+      { id: "cce-44", code: "TRH-CCE-44", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Burgundy & Mustard Rings with Green Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_44"] },
+      { id: "cce-45", code: "TRH-CCE-45", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Four Sunflowers on Olive Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_45"] },
+      { id: "cce-46", code: "TRH-CCE-46", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Ivory Daisy & Rust Blooms on Curling Vine", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_46"] },
+      { id: "cce-47", code: "TRH-CCE-47", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Burgundy, Mustard & Blush Stem Meadow", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_47"] },
+      { id: "cce-48", code: "TRH-CCE-48", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Boho Rising Sun, Rainbow Arches & Olive Branch", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_48"] },
+      { id: "cce-49", code: "TRH-CCE-49", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Burgundy, Pink & Mustard Wildflowers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_49"] },
+      { id: "cce-50", code: "TRH-CCE-50", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Mustard Framed Florals with Multicolor Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_50"] },
+      { id: "cce-51", code: "TRH-CCE-51", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Ivory Daisies & Mustard Cattails", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_51"] },
+      { id: "cce-52", code: "TRH-CCE-52", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Yellow & Peach Bird in Mimosa Tree", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_52"] },
+      { id: "cce-53", code: "TRH-CCE-53", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Mustard Marigold & Rust Bud Vine", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_53"] },
+      { id: "cce-54", code: "TRH-CCE-54", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Forest Green Bird on Leafy Branch", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_54"] },
+      { id: "ccp-01", code: "TRH-CCP-01", type: "Printed", size: '16"×16"', style: "Floral", title: "Rose Pink & Sage Wavy Vine Paisley", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_01"] },
+      { id: "ccp-02", code: "TRH-CCP-02", type: "Printed", size: '16"×16"', style: "Floral", title: "Powder Blue & Sage Jacobean Vine", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_02"] },
+      { id: "ccp-03", code: "TRH-CCP-03", type: "Printed", size: '16"×16"', style: "Floral", title: "Slate Blue Leafy Branches", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_03"] },
+      { id: "ccp-04", code: "TRH-CCP-04", type: "Printed", size: '16"×16"', style: "Floral", title: "Rust, Teal & Cream Garden Floral", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_04"] },
+      { id: "ccp-05", code: "TRH-CCP-05", type: "Printed", size: '16"×16"', style: "Floral", title: "Navy Berry Sprigs on Trellis Vine", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_05"] },
+      { id: "ccp-06", code: "TRH-CCP-06", type: "Printed", size: '16"×16"', style: "Floral", title: "Peach, Teal & Rose Paisley Chintz", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_06"] },
+      { id: "ccp-07", code: "TRH-CCP-07", type: "Printed", size: '16"×16"', style: "Floral", title: "Painterly Rust, Sage & Ochre Blooms", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_07"] },
+      { id: "ccp-08", code: "TRH-CCP-08", type: "Printed", size: '16"×16"', style: "Floral", title: "Delicate Sage Vine with Mini Wildflowers", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_08"] },
     ];
 
     const LUMBAR_PRICING = {
@@ -1071,16 +1075,27 @@
 
     // Real Uploaded Placemats Catalog (10 Authentic Client Photos — Set of 6 Pcs)
     const PLACEMAT_DESIGNS = [
-      { id: "pm-01", code: "TRH-PM-01", style: "Geometric", title: "Blue & Terracotta Mandala Round Mat", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_01"] },
-      { id: "pm-02", code: "TRH-PM-02", style: "Birds & Nature", title: "Vintage Wood & Red Cardinal Birds", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_02"] },
-      { id: "pm-03", code: "TRH-PM-03", style: "Tropical", title: "Tropical Monstera & Pink Hibiscus", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_03"] },
-      { id: "pm-04", code: "TRH-PM-04", style: "Birds & Nature", title: "Royal Peacocks & Hibiscus Garden", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_04"] },
-      { id: "pm-05", code: "TRH-PM-05", style: "Floral", title: "Pink Lilies & Tropical Palm Foliage", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_05"] },
-      { id: "pm-06", code: "TRH-PM-06", style: "Birds & Nature", title: "Mustard Yellow Songbirds & Roses", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_06"] },
-      { id: "pm-07", code: "TRH-PM-07", style: "Tropical", title: "Fresh Sicilian Lemons & Leaves", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_07"] },
-      { id: "pm-08", code: "TRH-PM-08", style: "Tropical", title: "Lush Monstera & Palm Leaves", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_08"] },
-      { id: "pm-09", code: "TRH-PM-09", style: "Festive", title: "Festive Red & Ivory Poinsettia", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_09"] },
-      { id: "pm-10", code: "TRH-PM-10", style: "Geometric", title: "Modern Boho Black & Rust Botanicals", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_10"] }
+      { id: "pmr-01", code: "TRH-PMR-01", style: "Birds & Nature", title: "Red Cardinals on Blossom Branch", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_01"] },
+      { id: "pmr-02", code: "TRH-PMR-02", style: "Tropical", title: "Pink Hibiscus & Monstera Leaves", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_02"] },
+      { id: "pmr-03", code: "TRH-PMR-03", style: "Floral", title: "Pink Lilies & Tropical Palm Foliage", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_03"] },
+      { id: "pmr-04", code: "TRH-PMR-04", style: "Birds & Nature", title: "Mustard Yellow Songbirds & Peonies", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_04"] },
+      { id: "pmr-05", code: "TRH-PMR-05", style: "Geometric", title: "Navy & Terracotta Tribal Mandala", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_05"] },
+      { id: "pmr-06", code: "TRH-PMR-06", style: "Birds & Nature", title: "Royal Peacocks & Tropical Hibiscus", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_06"] },
+      { id: "pmr-07", code: "TRH-PMR-07", style: "Tropical", title: "Fresh Lemons & Limes on Branch", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_07"] },
+      { id: "pmr-08", code: "TRH-PMR-08", style: "Tropical", title: "Blue & Green Monstera Jungle", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_08"] },
+      { id: "pmr-09", code: "TRH-PMR-09", style: "Festive", title: "Festive Red & Ivory Poinsettia", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_09"] },
+      { id: "pmr-10", code: "TRH-PMR-10", style: "Geometric", title: "Modern Abstract Black, Rust & Ochre", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_10"] },
+      { id: "pmr-11", code: "TRH-PMR-11", style: "Geometric", title: "Navy, Blush & Sage Floral Mandala", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_11"] },
+      { id: "pmr-12", code: "TRH-PMR-12", style: "Floral", title: "Tree of Life with Berries & Tulips", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_12"] },
+      { id: "pmr-13", code: "TRH-PMR-13", style: "Floral", title: "Midnight Moon & Ivory Peonies on Black", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_13"] },
+      { id: "pmr-14", code: "TRH-PMR-14", style: "Birds & Nature", title: "Folk Art Puffin & Wildflowers on Black", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_14"] },
+      { id: "pmr-15", code: "TRH-PMR-15", style: "Floral", title: "Blue Butterflies & Peach-Blue Bouquet", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_15"] },
+      { id: "pmr-16", code: "TRH-PMR-16", style: "Floral", title: "Ochre Magnolia & Taupe Leaves", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_16"] },
+      { id: "pmr-17", code: "TRH-PMR-17", style: "Floral", title: "Cobalt Blue Peonies", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_17"] },
+      { id: "pmr-18", code: "TRH-PMR-18", style: "Floral", title: "Navy Blue Blooms & Sage Leaves", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_18"] },
+      { id: "pmr-19", code: "TRH-PMR-19", style: "Birds & Nature", title: "Monarch Butterfly Shine on Natural Jute", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_19"] },
+      { id: "pmr-20", code: "TRH-PMR-20", style: "Geometric", title: "Golden Yellow & Blue Mandala", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_20"] },
+      { id: "pmr-21", code: "TRH-PMR-21", style: "Tropical", title: "Green Philodendron & Tan Palm Leaves", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_21"] }
     ];
 
     // Auto-Expiring Festival Special Config (Auto-hides automatically after 25 Dec 2026)
@@ -1207,6 +1222,7 @@
 
     let cushionSizeTab = "16x16"; // "16x16" | "12x12" | "20x20" | "24x24"
     let cushionStyleFilter = "All";
+    let cushionTypeFilter = "All";
     let cushionSearch = "";
     let cushionQty = {};
     CUSHION_16_DESIGNS.forEach(c => { cushionQty[c.id] = 1; });
@@ -1759,7 +1775,7 @@
                 ${isW ? 'Wholesale Mode • Bulk Sets (6 Pcs / Set)' : 'Retail Mode • Print Round Mats (6 Pcs / Set)'}
               </span>
               <h1 class="font-serif-display text-2xl sm:text-3xl font-bold text-stone-950">Placemats Catalog</h1>
-              <p class="text-sm text-stone-600 mt-1">10 authentic real-photo braided printed round placemats (6 Pcs per set). Select your sets and add to Order Bag or enquire directly on WhatsApp.</p>
+              <p class="text-sm text-stone-600 mt-1">21 authentic real-photo braided printed round placemats (6 Pcs per set). Select your sets and add to Order Bag or enquire directly on WhatsApp.</p>
             </div>
             <div class="shrink-0 bg-[#FBF9F6] border border-stone-200 rounded-2xl px-4 py-3 text-xs text-stone-700">
               <div class="font-bold text-stone-950">Pack Format</div>
@@ -1805,7 +1821,7 @@
 
     function renderCushionCoversCatalog(container) {
       const sizeTabs = [
-        { id: "16x16", label: '16" × 16"', sub: `${CUSHION_16_DESIGNS.length} Designs • ₹250 each`, hasCatalog: true },
+        { id: "16x16", label: '16" × 16"', sub: `${CUSHION_16_DESIGNS.length} Designs • Embroidered & Printed`, hasCatalog: true },
         { id: "12x12", label: '12" × 12"', sub: "WhatsApp Enquiry", hasCatalog: false },
         { id: "20x20", label: '20" × 20"', sub: "WhatsApp Enquiry", hasCatalog: false },
         { id: "24x24", label: '24" × 24"', sub: "WhatsApp Enquiry", hasCatalog: false }
@@ -1818,18 +1834,19 @@
         const styles = ["All", "Floral", "Birds & Butterflies", "Boho & Abstract", "Special"];
         const filtered = CUSHION_16_DESIGNS.filter(c => {
           const matchStyle = cushionStyleFilter === "All" || c.style === cushionStyleFilter;
-          const matchQ = !q || c.title.toLowerCase().includes(q) || c.code.toLowerCase().includes(q) || c.style.toLowerCase().includes(q);
-          return matchStyle && matchQ;
+          const matchType = cushionTypeFilter === "All" || c.type === cushionTypeFilter;
+          const matchQ = !q || c.title.toLowerCase().includes(q) || c.code.toLowerCase().includes(q) || c.style.toLowerCase().includes(q) || c.type.toLowerCase().includes(q); return matchStyle && matchQ && matchType;
         });
 
         const cardsHtml = filtered.map(c => {
           const qty = cushionQty[c.id] || 1;
-          const total = qty * CUSHION_16_PRICE;
+          const price = c.type === "Printed" ? CUSHION_16_PRINTED_PRICE : CUSHION_16_PRICE;
+          const total = price == null ? null : qty * price;
           const oos = isOutOfStock(c.id);
           const waMsg = encodeURIComponent(
             oos
               ? `Hi ${SHOP_CONFIG.brandName}, 16"×16" Cushion Cover ${c.code} (${c.title}) is Out of Stock. Please notify me when restocked.`
-              : `Hi ${SHOP_CONFIG.brandName}, I want to order 16"×16" Cushion Cover ${c.code} (${c.title}).\nQuantity: ${qty} Pc${qty > 1 ? 's' : ''} @ ${formatINR(CUSHION_16_PRICE)} each\nEstimated Price: ${formatINR(total)}\nPlease confirm availability.`
+              : `Hi ${SHOP_CONFIG.brandName}, I want to order 16"×16" ${c.type} Cushion Cover ${c.code} (${c.title}).\nQuantity: ${qty} Pc${qty > 1 ? 's' : ''} ${price == null ? '' : ` @ ${formatINR(price)} each\nEstimated Price: ${formatINR(total)}`}\nPlease confirm availability${price == null ? ' and share the rate' : ''}.`
           );
           const waUrl = `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
 
@@ -1838,7 +1855,7 @@
               <div class="relative aspect-square bg-stone-100 overflow-hidden">
                 <img loading="lazy" src="${c.img}" alt="${c.code} ${c.title}" class="w-full h-full object-cover ${oos ? 'grayscale opacity-70' : ''}" />
                 <span class="absolute top-2.5 left-2.5 bg-stone-950/90 text-amber-300 text-[11px] font-bold px-2.5 py-1 rounded-md">${c.code}</span>
-                <span class="absolute top-2.5 right-2.5 bg-amber-800/95 text-white text-[11px] font-semibold px-2.5 py-1 rounded-full">16&quot;&times;16&quot;</span>
+                <span class="absolute top-2.5 right-2.5 ${c.type === 'Printed' ? 'bg-teal-800/95' : 'bg-amber-800/95'} text-white text-[11px] font-semibold px-2.5 py-1 rounded-full">${c.type}</span>
                 ${oos ? '<div class="absolute inset-0 bg-stone-950/45 flex items-center justify-center"><span class="bg-rose-700 text-white text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-lg">Out of Stock</span></div>' : ''}
               </div>
 
@@ -1849,8 +1866,7 @@
 
                 <div class="mt-3 p-2.5 rounded-xl bg-stone-50 border border-stone-200 space-y-2">
                   <div class="flex items-center justify-between text-[11px] font-bold text-amber-900">
-                    <span>16&quot;&times;16&quot; Cover</span>
-                    <span>&#8377;250 / piece</span>
+                    <span>16&quot;&times;16&quot; ${c.type} Cover</span> <span>${price == null ? 'Price on enquiry' : formatINR(price) + ' / piece'}</span>
                   </div>
                   <div class="flex items-center justify-between gap-2">
                     <span class="text-xs text-stone-700 font-medium">Quantity:</span>
@@ -1864,8 +1880,7 @@
 
                 <div class="mt-auto pt-3 flex items-baseline justify-between">
                   <div>
-                    <div class="text-lg font-bold text-stone-950">${formatINR(total)}</div>
-                    <div class="text-[11px] text-stone-500">${qty} Pc${qty > 1 ? 's' : ''} &times; &#8377;250</div>
+                    <div class="text-lg font-bold text-stone-950">${total == null ? 'Enquire for rate' : formatINR(total)}</div> <div class="text-[11px] text-stone-500">${qty} Pc${qty > 1 ? 's' : ''}${price == null ? ' • rate on WhatsApp' : ' &times; ' + formatINR(price)}</div>
                   </div>
                 </div>
 
@@ -1886,11 +1901,19 @@
 
         bodyHtml = `
           <div class="bg-white rounded-2xl border border-stone-200 p-4 sm:p-5 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div class="flex flex-wrap gap-2">
+            <div class="flex flex-col gap-2.5">
+              <div class="flex flex-wrap gap-2">
+                ${["All", "Embroidered", "Printed"].map(t => {
+                  const tc = t === "All" ? CUSHION_16_DESIGNS.length : CUSHION_16_DESIGNS.filter(x => x.type === t).length;
+                  return `<button type="button" data-cc-type="${t}" class="cc-type-tab px-3.5 py-1.5 rounded-full text-xs font-bold border transition-colors ${cushionTypeFilter === t ? 'bg-amber-800 border-amber-800 text-white' : 'bg-white border-stone-300 text-stone-700 hover:bg-stone-100'}">${t === "All" ? "All Types" : t} (${tc})</button>`;
+                }).join("")}
+              </div>
+              <div class="flex flex-wrap gap-2">
               ${styles.map(s => {
                 const cnt = s === "All" ? CUSHION_16_DESIGNS.length : CUSHION_16_DESIGNS.filter(x => x.style === s).length;
                 return `<button type="button" data-cc-style="${s}" class="cc-style-tab px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors ${cushionStyleFilter === s ? 'bg-stone-950 text-white' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'}">${s} (${cnt})</button>`;
               }).join("")}
+              </div>
             </div>
             <div class="relative w-full sm:w-64">
               <i data-lucide="search" class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
@@ -1943,7 +1966,7 @@
                 Retail Catalog &bull; Cushion Covers Collection
               </span>
               <h1 class="font-serif-display text-2xl sm:text-3xl font-bold text-stone-950">Cushion Covers Catalog</h1>
-              <p class="text-sm text-stone-600 mt-1">Browse all <strong>59 real handcrafted 16&quot;&times;16&quot;</strong> cushion covers at <strong>&#8377;250 each</strong> below. Looking for Lumbar Cushions (12&quot;&times;20&quot; / 14&quot;&times;36&quot;)? Switch to the separate Lumbar Cushions section anytime.</p>
+              <p class="text-sm text-stone-600 mt-1">Browse all <strong>62 real 16&quot;&times;16&quot;</strong> cushion covers below: <strong>54 Embroidered (&#8377;250 each)</strong> and <strong>8 Printed</strong>. Looking for Lumbar Cushions (12&quot;&times;20&quot; / 14&quot;&times;36&quot;)? Switch to the separate Lumbar Cushions section anytime.</p>
             </div>
             <button type="button" data-switch-cat="lumbar-cushions" class="switch-cat-btn shrink-0 self-start lg:self-center inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-stone-100 hover:bg-stone-200 text-stone-900 text-xs font-bold border border-stone-300 transition-colors">
               Open Lumbar Cushions &rarr;
@@ -1971,11 +1994,12 @@
       const c = CUSHION_16_DESIGNS.find(x => x.id === ccId);
       if (!c || isOutOfStock(ccId)) return;
       const qty = cushionQty[ccId] || 1;
-      const total = qty * CUSHION_16_PRICE;
+      const price = c.type === "Printed" ? CUSHION_16_PRINTED_PRICE : CUSHION_16_PRICE;
+      const total = price == null ? null : qty * price;
       bag.push({
         key: Date.now() + "_" + ccId,
         title: `${c.code} — ${c.title}`,
-        subtitle: `16"×16" Cushion Cover • ${qty} Pc${qty > 1 ? 's' : ''} @ ${formatINR(CUSHION_16_PRICE)}`,
+        subtitle: `16"×16" ${c.type} Cushion Cover • ${qty} Pc${qty > 1 ? 's' : ''}${price == null ? ' • Rate on enquiry' : ' @ ' + formatINR(price)}`,
         amount: total,
         img: c.img
       });
@@ -2664,6 +2688,12 @@
         const ccSize = e.target.closest(".cc-size-tab");
         if (ccSize) {
           cushionSizeTab = ccSize.getAttribute("data-cc-size");
+          renderCategoryDetail("cushion-covers");
+          return;
+        }
+        const ccType = e.target.closest(".cc-type-tab");
+        if (ccType) {
+          cushionTypeFilter = ccType.getAttribute("data-cc-type");
           renderCategoryDetail("cushion-covers");
           return;
         }
