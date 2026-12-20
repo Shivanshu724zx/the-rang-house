@@ -8,8 +8,22 @@
   <link rel="preload" as="image" href="hero_poster.jpg" fetchpriority="high" />
   <meta name="theme-color" content="#9f1239" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="THE RANG HOUSE — Home Textiles &amp; Decor" />
-  <meta property="og:description" content="Wholesale &amp; retail home textiles from Rohini, Delhi. All-India delivery." />
+  <meta property="og:title" content="THE RANG HOUSE — Embroidered &amp; Printed Home Textiles" />
+  <meta property="og:description" content="Sofa runners, cushion covers, lumbar cushions, table runners, placemats &amp; stools. Wholesale &amp; retail from Rohini, Delhi. All-India delivery." />
+  <meta property="og:url" content="https://the-rang-house.shivanshukumar110.workers.dev/" />
+  <meta property="og:site_name" content="THE RANG HOUSE" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:image" content="https://the-rang-house.shivanshukumar110.workers.dev/og_image.jpg" />
+  <meta property="og:image:secure_url" content="https://the-rang-house.shivanshukumar110.workers.dev/og_image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="THE RANG HOUSE embroidered sofa runner, cushions, table runner and stools" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="THE RANG HOUSE — Embroidered &amp; Printed Home Textiles" />
+  <meta name="twitter:description" content="Wholesale &amp; retail home textiles from Rohini, Delhi. All-India delivery." />
+  <meta name="twitter:image" content="https://the-rang-house.shivanshukumar110.workers.dev/og_image.jpg" />
+  <link rel="canonical" href="https://the-rang-house.shivanshukumar110.workers.dev/" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeGoodsStore","name":"THE RANG HOUSE","description":"Embroidered and printed home textiles, wholesale and retail, with all-India delivery.","address":{"@type":"PostalAddress","streetAddress":"F-22/7, Sector-3, Rohini","addressLocality":"Delhi","addressCountry":"IN"},"telephone":"+918882530787","sameAs":["https://www.instagram.com/theranghouse.in/"],"areaServed":"IN"}</script>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
@@ -288,7 +302,7 @@
     }
   
     /* ---- Hero video: show the poster photo until the first real frame is on screen (no black flash) ---- */
-    .hero-video { background: #1C1917 url("hero_poster.jpg") center / cover no-repeat; }
+    .hero-video { background: url("hero_poster.jpg") center / cover no-repeat, url("data:image/jpeg;base64,/9j//gAQTGF2YzYwLjMxLjEwMgD/2wBDAAgUFBcUFxsbGxsbGyAeICEhISAgICAhISEkJCQqKiokJCQhISQkKCgqKi4vLisrKisvLzIyMjw8OTlGRkhWVmf/xABlAAEBAQEAAAAAAAAAAAAAAAAHBQYDAQEBAQEAAAAAAAAAAAAAAAACBAADEAACAQMDBAIDAQEAAAAAAAABAhEAIQNRMRIiQXEEMmGB8KEUBREBAQEAAAAAAAAAAAAAAAAAAAER/8AAEQgAEgAgAwEiAAIRAAMRAP/aAAwDAQACEQMRAD8Arekx2mLzII/o3q1hzu5eWcQ3GLdtPqjnB7Yx9aldDPax3H1VVv8AsQSBkJ0CJNtQfFSbVraZUdmEI2RSG5ErcTsJsdtqx+RD6jtkRXQWHEg3mBIM/muP+72cp6MWUjVm4jbSuBc5VILAGJ6ZW47S2pm8UdbB+oHPYVv8KqBYAeBWDX5ikDFtXOnFej1mJVASSBtfzSDR0fin7rRhP//Z") center / cover no-repeat, #3b2a24; }
     .hero-video video { opacity: 0; transition: opacity .25s ease; }
     .hero-video video.is-ready { opacity: 1; }
   </style>
@@ -3306,16 +3320,16 @@
 </script>
 
 <script>
-/* Hero video: fade in only after the first frame is actually painted */
+/* Hero video: poster stays visible until the first frame is really painted */
 (function () {
   var v = document.getElementById("heroBgVideo");
-  if (!v) return;
+  if (!v || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   var done = false;
   function show() { if (done) return; done = true; v.classList.add("is-ready"); }
-  if (v.readyState >= 3 && !v.paused) { show(); return; }
+  if (!v.paused && v.readyState >= 3) { show(); return; }
   if ("requestVideoFrameCallback" in v) v.requestVideoFrameCallback(show);
-  v.addEventListener("playing", function () { setTimeout(show, 120); }, { once: true });
-  var p = v.play && v.play(); if (p && p.catch) p.catch(function () {});
+  v.addEventListener("playing", function () { setTimeout(show, 150); }, { once: true });
+  var p = v.play(); if (p && p.catch) p.catch(function () {});
 })();
 </script>
 </body>
