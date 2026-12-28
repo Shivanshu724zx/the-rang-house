@@ -5,25 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>THE RANG HOUSE — Home Textiles &amp; Decor | Rohini, Delhi</title>
   <meta name="description" content="Embroidered &amp; printed sofa runners, cushion covers, lumbar cushions, table runners, placemats and stools. Wholesale &amp; retail from Rohini, Delhi with all-India delivery. Order on WhatsApp." />
-  <link rel="preload" as="image" href="hero_poster.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" href="cat_hero.jpg" />
   <meta name="theme-color" content="#9f1239" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="THE RANG HOUSE — Embroidered &amp; Printed Home Textiles" />
-  <meta property="og:description" content="Sofa runners, cushion covers, lumbar cushions, table runners, placemats &amp; stools. Wholesale &amp; retail from Rohini, Delhi. All-India delivery." />
+  <meta property="og:title" content="THE RANG HOUSE — Home Textiles &amp; Decor" />
+  <meta property="og:description" content="Wholesale &amp; retail home textiles from Rohini, Delhi. All-India delivery." />
   <meta property="og:url" content="https://the-rang-house.shivanshukumar110.workers.dev/" />
-  <meta property="og:site_name" content="THE RANG HOUSE" />
-  <meta property="og:locale" content="en_IN" />
-  <meta property="og:image" content="https://the-rang-house.shivanshukumar110.workers.dev/og_image.jpg" />
-  <meta property="og:image:secure_url" content="https://the-rang-house.shivanshukumar110.workers.dev/og_image.jpg" />
-  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image" content="https://the-rang-house.shivanshukumar110.workers.dev/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="THE RANG HOUSE embroidered sofa runner, cushions, table runner and stools" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="THE RANG HOUSE — Embroidered &amp; Printed Home Textiles" />
-  <meta name="twitter:description" content="Wholesale &amp; retail home textiles from Rohini, Delhi. All-India delivery." />
-  <meta name="twitter:image" content="https://the-rang-house.shivanshukumar110.workers.dev/og_image.jpg" />
-  <link rel="canonical" href="https://the-rang-house.shivanshukumar110.workers.dev/" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeGoodsStore","name":"THE RANG HOUSE","description":"Embroidered and printed home textiles, wholesale and retail, with all-India delivery.","address":{"@type":"PostalAddress","streetAddress":"F-22/7, Sector-3, Rohini","addressLocality":"Delhi","addressCountry":"IN"},"telephone":"+918882530787","sameAs":["https://www.instagram.com/theranghouse.in/"],"areaServed":"IN"}</script>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
@@ -164,15 +155,9 @@
     /* ---- Fixes ---- */
     html { scroll-padding-top: 76px; }
     a:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid #be123c; outline-offset: 2px; }
-    #scrollBar { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 60; background: linear-gradient(90deg, #be123c, #fcd34d); transform: scaleX(0); transform-origin: left; pointer-events: none; }
-    header nav .nav-jump:not(#navFestivalBtn), header nav > a { position: relative; }
-    header nav .nav-jump:not(#navFestivalBtn)::after, header nav > a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -5px; height: 2px; background: #9f1239; transform: scaleX(0); transform-origin: left; transition: transform .3s ease; }
-    header nav .nav-jump:not(#navFestivalBtn):hover::after, header nav > a:hover::after { transform: scaleX(1); }
-    #festivalSpecialSection { position: relative; overflow: hidden; }
-    #festivalSpecialSection > .max-w-7xl { position: relative; z-index: 1; }
-    .snow { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
-    .snow span { position: absolute; top: -24px; color: #fff; animation: snowfall linear infinite; }
-    #openSofaRunnerHeroBtn { position: relative; overflow: hidden; }
+    header nav .nav-jump, header nav > a { position: relative; }
+    header nav .nav-jump::after, header nav > a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -5px; height: 2px; background: #9f1239; transform: scaleX(0); transform-origin: left; transition: transform .3s ease; }
+    header nav .nav-jump:hover::after, header nav > a:hover::after { transform: scaleX(1); }
 
     /* ---- Motion ---- */
     @media (prefers-reduced-motion: no-preference) {
@@ -180,15 +165,12 @@
       @keyframes viewIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
       @keyframes kenburns { to { transform: scale(1.08); } }
       @keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-      @keyframes sheen { 0% { transform: translateX(-150%) skewX(-20deg); } 55%, 100% { transform: translateX(450%) skewX(-20deg); } }
       @keyframes bump { 0% { transform: scale(1); } 40% { transform: scale(1.55); } 100% { transform: scale(1); } }
       @keyframes wiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-8deg); } 50% { transform: rotate(7deg); } 75% { transform: rotate(-4deg); } }
-      @keyframes snowfall { 0% { transform: translate3d(0, -24px, 0) rotate(0); } 100% { transform: translate3d(36px, 110vh, 0) rotate(200deg); } }
 
       .hero-video video { animation: kenburns 26s ease-in-out infinite alternate; }
       .hero-overlay .hero-in { animation: rise .8s cubic-bezier(.2,.7,.2,1) backwards; animation-delay: calc(var(--i, 0) * 110ms + 150ms); }
       .hero-overlay .hero-float { animation: floaty 6s ease-in-out infinite; }
-      #openSofaRunnerHeroBtn::after { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 35%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.4), transparent); animation: sheen 3.8s ease-in-out 2s infinite; pointer-events: none; }
       .view-enter { animation: viewIn .45s cubic-bezier(.2,.7,.2,1) backwards; }
       #bagBackdrop:not(.hidden) { animation: fadeIn .3s ease-out; }
       #inquirySuccessBox:not(.hidden) { animation: rise .5s cubic-bezier(.2,.7,.2,1); }
@@ -197,7 +179,6 @@
       .wiggle { animation: wiggle .6s ease-in-out; }
       button:active:not(:disabled) { transform: scale(.97); }
     }
-    @media (prefers-reduced-motion: reduce) { .snow, #scrollBar { display: none; } }
 
     /* ---- Premium polish ---- */
     html { scrollbar-width: thin; scrollbar-color: #d6d3d1 #FBF9F6; }
@@ -221,22 +202,14 @@
       #lightbox.open img { animation: zoomIn .3s cubic-bezier(.2,.7,.2,1); }
     }
 
-    /* ---- Wishlist, lightbox, back-to-top ---- */
-    ::-webkit-scrollbar { width: 10px; height: 10px; }
-    ::-webkit-scrollbar-thumb { background: #d6d3d1; border-radius: 9999px; border: 2px solid #FBF9F6; }
     ::-webkit-scrollbar-thumb:hover { background: #a8a29e; }
     @media (max-width: 400px) { #brandHomeBtn .font-serif-display { font-size: 13px; } }
-    #catalogDetailContent article img { cursor: zoom-in; }
-    @media (prefers-reduced-motion: no-preference) {
-    }
 
     /* ---- Share button ---- */
     .share-btn { position: absolute; right: 10px; bottom: 10px; z-index: 5; width: 38px; height: 38px; border-radius: 9999px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.95); color: #57534e; box-shadow: 0 4px 12px rgba(0,0,0,.18); }
     .share-btn:hover { color: #be123c; }
   
     /* ---- Micro-interactions v2 ---- */
-    #festivalCountdownBadge { font-variant-numeric: tabular-nums; }
-    #festivalCountdownBadge.urgent { background: rgba(252,211,77,.22); color: #fde68a; }
     #bagTotalAmount { display: inline-block; transform-origin: right center; }
     #bagUndo { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 20px; padding: 0 14px; max-height: 0; overflow: hidden; opacity: 0; border-radius: 12px; background: #1c1917; color: #fff; font-size: 12px; font-weight: 500; transition: max-height .25s ease, opacity .25s ease, margin .25s ease, padding .25s ease; }
     #bagUndo.show { max-height: 48px; opacity: 1; margin: 0 20px 12px; padding: 10px 14px; }
@@ -258,53 +231,10 @@
       .flash { animation: ringFlash .8s ease-out; }
     }
   
-    /* ---- Christmas: dark forest-green glass ---- */
-    #festivalSpecialSection { background: linear-gradient(135deg, #06150e 0%, #0a2217 50%, #081a13 100%); border-color: rgba(252,211,77,.18); }
-    #festivalSpecialSection::before {
-      content: ""; position: absolute; inset: -25%; z-index: 0; pointer-events: none;
-      background:
-        radial-gradient(40% 45% at 20% 30%, rgba(34,120,80,.55), transparent 70%),
-        radial-gradient(35% 40% at 80% 25%, rgba(16,90,70,.50), transparent 70%),
-        radial-gradient(40% 45% at 65% 85%, rgba(190,40,60,.26), transparent 70%),
-        radial-gradient(30% 35% at 30% 80%, rgba(252,211,77,.14), transparent 70%);
-    }
-    #festivalHomeGrid .xmas-home-card {
-      position: relative;
-      background: rgba(16, 52, 36, .42);
-      -webkit-backdrop-filter: blur(16px) saturate(150%);
-      backdrop-filter: blur(16px) saturate(150%);
-      border: 1px solid rgba(255,255,255,.22);
-      box-shadow: inset 0 1px 0 rgba(255,255,255,.28), 0 14px 34px rgba(0,0,0,.32);
-    }
-    #festivalHomeGrid .xmas-home-card:hover {
-      background: rgba(20, 64, 44, .5);
-      border-color: rgba(252,211,77,.42);
-      box-shadow: inset 0 1px 0 rgba(255,255,255,.34), 0 18px 40px rgba(0,0,0,.4);
-    }
-    #festivalCountdownBadge { -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
-    /* Fallback: browsers without backdrop-filter get near-solid green so text stays readable */
-    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-      #festivalHomeGrid .xmas-home-card { background: rgba(14, 46, 32, .9); }
-    }
-    @media (prefers-reduced-transparency: reduce) {
-      #festivalHomeGrid .xmas-home-card { background: rgba(14, 46, 32, .95); -webkit-backdrop-filter: none; backdrop-filter: none; }
-    }
-    /* Phones: lighter blur, background stays still to save battery */
-    @media (max-width: 640px) {
-      #festivalHomeGrid .xmas-home-card { -webkit-backdrop-filter: blur(10px) saturate(140%); backdrop-filter: blur(10px) saturate(140%); }
-    }
-    @media (prefers-reduced-motion: no-preference) and (min-width: 641px) {
-      @keyframes forestDrift {
-        from { transform: translate3d(-3%, -2%, 0) rotate(0deg) scale(1); }
-        to   { transform: translate3d(3%, 2%, 0) rotate(6deg) scale(1.08); }
-      }
-      #festivalSpecialSection::before { animation: forestDrift 26s ease-in-out infinite alternate; will-change: transform; }
-    }
-  
-    /* ---- Hero video: show the poster photo until the first real frame is on screen (no black flash) ---- */
-    .hero-video { background: url("hero_poster.jpg") center / cover no-repeat, url("data:image/jpeg;base64,/9j//gAQTGF2YzYwLjMxLjEwMgD/2wBDAAgUFBcUFxsbGxsbGyAeICEhISAgICAhISEkJCQqKiokJCQhISQkKCgqKi4vLisrKisvLzIyMjw8OTlGRkhWVmf/xABlAAEBAQEAAAAAAAAAAAAAAAAHBQYDAQEBAQEAAAAAAAAAAAAAAAACBAADEAACAQMDBAIDAQEAAAAAAAABAhEAIQNRMRIiQXEEMmGB8KEUBREBAQEAAAAAAAAAAAAAAAAAAAER/8AAEQgAEgAgAwEiAAIRAAMRAP/aAAwDAQACEQMRAD8Arekx2mLzII/o3q1hzu5eWcQ3GLdtPqjnB7Yx9aldDPax3H1VVv8AsQSBkJ0CJNtQfFSbVraZUdmEI2RSG5ErcTsJsdtqx+RD6jtkRXQWHEg3mBIM/muP+72cp6MWUjVm4jbSuBc5VILAGJ6ZW47S2pm8UdbB+oHPYVv8KqBYAeBWDX5ikDFtXOnFej1mJVASSBtfzSDR0fin7rRhP//Z") center / cover no-repeat, #3b2a24; }
-    .hero-video video { opacity: 0; transition: opacity .25s ease; }
-    .hero-video video.is-ready { opacity: 1; }
+    /* ---- Retail / Wholesale ---- */
+    body.wholesale .retail-only { display: none !important; }
+    body:not(.wholesale) .ws-only { display: none !important; }
+    html { scroll-padding-top: 124px; }
   </style>
 </head>
 <body class="antialiased selection:bg-rose-200 selection:text-stone-900">
@@ -331,14 +261,15 @@
       </button>
 
       <!-- Desktop Nav -->
-      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-stone-700">
+      <nav class="hidden xl:flex items-center gap-5 text-sm font-medium text-stone-700">
         <button type="button" data-nav-cat="home" class="nav-jump hover:text-rose-800 transition-colors">All Categories</button>
-        <button type="button" data-nav-cat="sofa-runners" class="nav-jump hover:text-rose-800 transition-colors font-semibold text-rose-800">Sofa Runners</button>
-        <button type="button" data-nav-cat="cushion-covers" class="nav-jump hover:text-rose-800 transition-colors font-semibold text-amber-800">Cushion Covers</button>
+        <button type="button" data-nav-cat="sofa-runners" class="nav-jump hover:text-rose-800 transition-colors">Sofa Runners</button>
+        <button type="button" data-nav-cat="cushion-covers" class="nav-jump hover:text-rose-800 transition-colors">Cushion Covers</button>
         <button type="button" data-nav-cat="lumbar-cushions" class="nav-jump hover:text-rose-800 transition-colors">Lumbar</button>
-        <button type="button" data-nav-cat="placemats" class="nav-jump hover:text-rose-800 transition-colors font-semibold text-teal-800">Placemats</button>
-        <button id="navFestivalBtn" type="button" data-nav-cat="christmas-special" class="nav-jump inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-red-50 text-red-800 border border-red-200 hover:bg-red-100 text-xs font-bold transition-colors">&#10052; Christmas Special</button>
-        <a href="#wholesale" class="hover:text-rose-800 transition-colors">Wholesale &amp; Delivery</a>
+        <button type="button" data-nav-cat="table-runners" class="nav-jump hover:text-rose-800 transition-colors">Table Runners</button>
+        <button type="button" data-nav-cat="placemats" class="nav-jump hover:text-rose-800 transition-colors">Placemats</button>
+        <button type="button" data-nav-cat="stools" class="nav-jump hover:text-rose-800 transition-colors">Stools</button>
+        <a href="#wholesale" class="hover:text-rose-800 transition-colors">Delivery</a>
         <a href="#contact" class="hover:text-rose-800 transition-colors">Contact Us</a>
       </nav>
 
@@ -346,7 +277,7 @@
       <div class="flex items-center gap-2 sm:gap-3">
 
 
-        <button id="menuBtn" type="button" class="lg:hidden p-2 rounded-lg text-stone-800 hover:bg-stone-100" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <button id="menuBtn" type="button" class="xl:hidden p-2 rounded-lg text-stone-800 hover:bg-stone-100" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
           <i data-lucide="menu" class="menu-ic w-5 h-5"></i><i data-lucide="x" class="x-ic hidden w-5 h-5"></i>
         </button>
         <button id="openBagBtn" type="button" class="relative inline-flex items-center gap-1.5 bg-rose-800 hover:bg-rose-900 text-white text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-full transition-colors shadow-sm">
@@ -356,7 +287,13 @@
         </button>
       </div>
     </div>
-  <div id="mobileMenu" class="hidden lg:hidden border-t border-stone-200 bg-[#FBF9F6] px-4 py-2 text-sm font-medium text-stone-800">
+  <div class="border-t border-stone-200/80 px-4 py-2 flex justify-center">
+      <div role="group" aria-label="Order type" class="flex w-full max-w-xs bg-stone-200/70 p-1 rounded-full text-xs font-semibold">
+        <button id="modeRetailBtn" type="button">Retail</button>
+        <button id="modeWholesaleBtn" type="button">Wholesale (Bulk)</button>
+      </div>
+    </div>
+  <div id="mobileMenu" class="hidden xl:hidden border-t border-stone-200 bg-[#FBF9F6] px-4 py-2 text-sm font-medium text-stone-800">
       <div class="max-w-7xl mx-auto grid grid-cols-2 gap-x-3">
         <button type="button" data-nav-cat="home" class="nav-jump text-left py-2.5 px-2 rounded-lg hover:bg-stone-100">All Categories</button>
         <button type="button" data-nav-cat="sofa-runners" class="nav-jump text-left py-2.5 px-2 rounded-lg hover:bg-stone-100">Sofa Runners</button>
@@ -364,7 +301,7 @@
         <button type="button" data-nav-cat="lumbar-cushions" class="nav-jump text-left py-2.5 px-2 rounded-lg hover:bg-stone-100">Lumbar Cushions</button>
         <button type="button" data-nav-cat="table-runners" class="nav-jump text-left py-2.5 px-2 rounded-lg hover:bg-stone-100">Table Runners</button>
         <button type="button" data-nav-cat="placemats" class="nav-jump text-left py-2.5 px-2 rounded-lg hover:bg-stone-100">Placemats</button>
-        <button type="button" data-nav-cat="embroidered-stools" class="nav-jump text-left py-2.5 px-2 rounded-lg hover:bg-stone-100">Stools</button>
+        <button type="button" data-nav-cat="stools" class="nav-jump text-left py-2.5 px-2 rounded-lg hover:bg-stone-100">Stools</button>
         <a href="#wholesale" class="py-2.5 px-2 rounded-lg hover:bg-stone-100">Wholesale &amp; Delivery</a>
         <a href="#contact" class="py-2.5 px-2 rounded-lg hover:bg-stone-100 col-span-2 font-semibold text-rose-800">Contact Us</a>
       </div>
@@ -374,7 +311,7 @@
   <div id="homeView">
     <!-- Hero Video Section (Autoplay muted loop hero.mp4 with high-res poster fallback) -->
     <section id="home" class="hero-video">
-      <video id="heroBgVideo" autoplay muted loop playsinline preload="auto" poster="hero_poster.jpg" aria-hidden="true">
+      <video id="heroBgVideo" autoplay muted loop playsinline preload="metadata" poster="cat_hero.jpg" aria-hidden="true">
         <source src="hero.mp4" type="video/mp4" />
       </video>
 
@@ -426,10 +363,11 @@
                 <img id="brandLogoHero" src="logo.jpg" alt="The Rang House" class="w-12 h-12 rounded-full object-cover border border-stone-200 shrink-0 bg-white" />
                 <div class="min-w-0">
                   <div class="text-[11px] font-bold text-rose-800 uppercase tracking-wider">Direct From Rohini, Delhi</div>
-                  <div class="font-serif-display text-lg font-bold text-stone-950 truncate">Sofa Runners Starting &#8377;350</div>
+                  <div class="font-serif-display text-lg font-bold text-stone-950"><span class="retail-only">Sofa Runners Starting &#8377;350</span><span class="ws-only">Wholesale Bulk Orders</span></div>
                 </div>
               </div>
-              <div class="grid grid-cols-3 gap-2 text-center">
+              <p class="ws-only text-sm text-stone-600">Wholesale rates are shared on WhatsApp.</p>
+              <div class="retail-only grid grid-cols-3 gap-2 text-center">
                 <div class="p-2.5 rounded-xl bg-stone-100">
                   <div class="text-[10px] font-semibold text-stone-500 uppercase">Emb. Seat</div>
                   <div class="font-bold text-sm text-stone-950">&#8377;350</div>
@@ -443,9 +381,6 @@
                   <div class="font-bold text-sm text-teal-900">&#8377;300/m</div>
                 </div>
               </div>
-              <button id="heroCardOpenRunners" type="button" class="w-full bg-stone-950 hover:bg-stone-800 text-white text-xs sm:text-sm font-semibold py-3 px-4 rounded-xl transition-colors">
-                View Real Embroidered &amp; Printed Catalog &rarr;
-              </button>
             </div>
           </div>
         </div>
@@ -458,36 +393,6 @@
         <div class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-3"><div class="font-serif-display text-3xl font-bold text-rose-800 tabular-nums" data-count="categories">&mdash;</div><div class="text-xs text-stone-600 leading-snug">Home decor<br class="hidden lg:block" /> categories</div></div>
         <div class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-3"><div class="font-serif-display text-2xl font-bold text-rose-800">All-India</div><div class="text-xs text-stone-600 leading-snug">Courier &amp; bulk<br class="hidden lg:block" /> transport</div></div>
         <div class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-3"><div class="font-serif-display text-2xl font-bold text-rose-800">Wholesale + Retail</div><div class="text-xs text-stone-600 leading-snug">Bulk lots &amp;<br class="hidden lg:block" /> single pieces</div></div>
-      </div>
-    </section>
-
-    <!-- AUTO-EXPIRING FESTIVAL SPECIAL SECTION (Auto-hides after 25 Dec 2026) -->
-    <section id="festivalSpecialSection" class="py-10 sm:py-12 bg-gradient-to-br from-[#2B0A12] via-[#3F111A] to-[#12261E] text-white border-y border-amber-300/20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-7">
-          <div>
-            <div class="flex flex-wrap items-center gap-2 mb-2">
-              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider bg-amber-300 text-stone-950 px-3 py-1 rounded-full">
-                &#10052; Festival Special &bull; Limited Edition
-              </span>
-              <span id="festivalCountdownBadge" class="inline-flex items-center gap-1 text-[11px] font-semibold bg-white/15 text-amber-200 border border-amber-300/30 px-3 py-1 rounded-full">
-                Ends 25 Dec 2026
-              </span>
-            </div>
-            <h2 class="font-serif-display text-2xl sm:text-3xl font-bold text-white">Christmas Special Collection</h2>
-            <p class="text-xs sm:text-sm text-stone-200/90 mt-1 max-w-2xl">
-              Festive Cushion Covers, Stockings, Tree Skirts &amp; Christmas Placemats — Retail &amp; Wholesale orders open till 25 Dec 2026.
-            </p>
-          </div>
-          <button id="openFestivalCatalogBtn" type="button" class="shrink-0 inline-flex items-center gap-2 bg-amber-300 hover:bg-amber-200 text-stone-950 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl transition-colors shadow-md">
-            <span>Open Christmas Catalog</span>
-            <i data-lucide="arrow-right" class="w-4 h-4"></i>
-          </button>
-        </div>
-
-        <div id="festivalHomeGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <!-- Populated by JS -->
-        </div>
       </div>
     </section>
 
@@ -576,7 +481,7 @@
             <i data-lucide="ruler" class="w-5 h-5"></i>
           </div>
           <h3 class="font-semibold text-stone-950 mb-1.5">Seat &amp; Meter Options</h3>
-          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">Embroidered Sofa Runners in 1, 2, 3 &amp; 4 seats (&#8377;350/seat) or custom meters (&#8377;450/m), and Printed Runners at &#8377;300/meter.</p>
+          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed"><span class="retail-only">Embroidered Sofa Runners in 1, 2, 3 &amp; 4 seats (&#8377;350/seat) or custom meters (&#8377;450/m), and Printed Runners at &#8377;300/meter.</span><span class="ws-only">Embroidered and Printed Sofa Runners by the meter in bulk.</span></p>
         </div>
 
         <div class="p-6 rounded-2xl bg-[#FBF9F6] border border-stone-200/80">
@@ -628,7 +533,8 @@
               <i data-lucide="map-pin" class="w-4 h-4 text-amber-400 mt-0.5 shrink-0"></i>
               <div>
                 <div class="text-xs text-stone-400 uppercase tracking-wider">Store Address</div>
-                <div class="text-stone-100 font-medium">F-22/7, Sector-3, Rohini, Delhi</div>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=F-22%2F7%2C+Sector-3%2C+Rohini%2C+Delhi" target="_blank" rel="noopener noreferrer" class="text-stone-100 font-medium underline decoration-amber-300/60 underline-offset-2">F-22/7, Sector-3, Rohini, Delhi</a>
+                <div class="text-amber-300 text-xs font-semibold mt-1">Timing: 11 AM &ndash; 8 PM</div>
               </div>
             </div>
 
@@ -687,7 +593,6 @@
                   <option value="Embroidered & Printed Table Runners">Embroidered &amp; Printed Table Runners</option>
                   <option value="Printed Round Placemats (Set of 6 Pcs)">Placemats (Set of 6 Pcs)</option>
                   <option value="Embroidered Stools (For Pair)">Embroidered Stools (For Pair)</option>
-                  <option value="Christmas Special (Cushions / Stockings / Tree Skirts / Placemats)">Christmas Special Collection</option>
                 </select>
               </div>
             </div>
@@ -737,7 +642,8 @@
         <p class="text-xs text-stone-500">Wholesale &amp; Retail Home Decor &bull; Rohini, Delhi &bull; All-India Delivery</p>
       </div>
       <div class="space-y-1.5 text-xs sm:text-right">
-        <div>F-22/7, Sector-3, Rohini, Delhi</div>
+        <div><a href="https://www.google.com/maps/search/?api=1&amp;query=F-22%2F7%2C+Sector-3%2C+Rohini%2C+Delhi" target="_blank" rel="noopener noreferrer" class="hover:text-white underline underline-offset-2">F-22/7, Sector-3, Rohini, Delhi</a></div>
+        <div>Timing: 11 AM &ndash; 8 PM</div>
         <div><a href="tel:+918882530787" class="hover:text-white">+91 88825 30787</a> &nbsp;/&nbsp; <a href="tel:+918826630355" class="hover:text-white">+91 88266 30355</a></div>
         <div><a href="https://www.instagram.com/theranghouse.in/" target="_blank" rel="noopener noreferrer" class="hover:text-white">@theranghouse.in</a></div>
       </div>
@@ -761,11 +667,12 @@
     <div id="bagItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-3.5"></div>
 
     <div class="p-5 border-t border-stone-200 bg-stone-50 space-y-3">
-      <div class="flex items-center justify-between text-sm">
+      <div class="retail-only flex items-center justify-between text-sm">
         <span class="text-stone-600 font-medium">Estimated Subtotal</span>
         <span id="bagTotalAmount" class="font-bold text-lg text-stone-950">&#8377;0</span>
       </div>
-      <p class="text-[11px] text-stone-500">Items marked "Quote on WhatsApp" will be priced directly by our team along with All-India shipping.</p>
+      <p class="ws-only text-[11px] text-stone-500">Wholesale rates are shared by our team on WhatsApp.</p>
+      <p class="retail-only text-[11px] text-stone-500">Items marked "Quote on WhatsApp" will be priced directly by our team along with All-India shipping.</p>
       <div class="grid grid-cols-2 gap-2.5">
         <button id="clearBagBtn" type="button" class="py-2.5 px-4 rounded-xl border border-stone-300 text-stone-700 font-semibold text-xs sm:text-sm hover:bg-stone-100">Clear Bag</button>
         <button id="checkoutWaBtn" type="button" class="py-2.5 px-4 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-xs sm:text-sm inline-flex items-center justify-center gap-1.5">
@@ -779,7 +686,7 @@
   <div id="toastContainer" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none"></div>
 
   <script>
-    const IMG_ASSETS = {"LOGO": "logo.jpg", "CAT_HERO": "cat_hero.jpg", "CAT_CUSHION": "cat_cushion.jpg", "CAT_LUMBAR": "cat_lumbar.jpg", "CAT_TABLE": "cat_table.jpg", "CAT_STOOLS": "cat_stools.jpg", "XMAS_SKIRT": "xmas_skirt.jpg", "REAL_XMS_01": "real_xms_01.jpg", "REAL_XMS_02": "real_xms_02.jpg", "REAL_XMS_03": "real_xms_03.jpg", "REAL_XMS_04": "real_xms_04.jpg", "NEW_SRE_01": "new_sre_01.jpg", "NEW_SRE_02": "new_sre_02.jpg", "NEW_SRE_03": "new_sre_03.jpg", "NEW_SRE_04": "new_sre_04.jpg", "NEW_SRE_05": "new_sre_05.jpg", "NEW_SRE_06": "new_sre_06.jpg", "NEW_SRE_07": "new_sre_07.jpg", "NEW_SRE_08": "new_sre_08.jpg", "NEW_SRE_09": "new_sre_09.jpg", "NEW_SRE_10": "new_sre_10.jpg", "NEW_SRE_11": "new_sre_11.jpg", "NEW_SRE_12": "new_sre_12.jpg", "NEW_SRE_13": "new_sre_13.jpg", "NEW_SRE_14": "new_sre_14.jpg", "NEW_SRE_15": "new_sre_15.jpg", "NEW_SRE_16": "new_sre_16.jpg", "NEW_SRE_17": "new_sre_17.jpg", "NEW_SRE_18": "new_sre_18.jpg", "NEW_SRE_19": "new_sre_19.jpg", "NEW_SRP_01": "new_srp_01.jpg", "NEW_SRP_02": "new_srp_02.jpg", "NEW_SRP_03": "new_srp_03.jpg", "NEW_SRP_04": "new_srp_04.jpg", "NEW_SRP_05": "new_srp_05.jpg", "NEW_SRP_06": "new_srp_06.jpg", "NEW_SRP_07": "new_srp_07.jpg", "NEW_SRP_08": "new_srp_08.jpg", "NEW_SRP_09": "new_srp_09.jpg", "NEW_SRP_10": "new_srp_10.jpg", "NEW_SRP_11": "new_srp_11.jpg", "LUM_12_01": "lum_12_01.jpg", "LUM_12_02": "lum_12_02.jpg", "LUM_12_03": "lum_12_03.jpg", "LUM_12_04": "lum_12_04.jpg", "LUM_12_05": "lum_12_05.jpg", "LUM_12_06": "lum_12_06.jpg", "LUM_12_07": "lum_12_07.jpg", "LUM_12_08": "lum_12_08.jpg", "LUM_12_09": "lum_12_09.jpg", "LUM_12_10": "lum_12_10.jpg", "LUM_12_11": "lum_12_11.jpg", "LUM_12_12": "lum_12_12.jpg", "LUM_12_13": "lum_12_13.jpg", "LUM_12_14": "lum_12_14.jpg", "LUM_12_15": "lum_12_15.jpg", "LUM_12_16": "lum_12_16.jpg", "LUM_12_17": "lum_12_17.jpg", "LUM_12_18": "lum_12_18.jpg", "LUM_12_19": "lum_12_19.jpg", "LUM_12_20": "lum_12_20.jpg", "LUM_12_21": "lum_12_21.jpg", "LUM_12_22": "lum_12_22.jpg", "LUM_12_23": "lum_12_23.jpg", "LUM_12_24": "lum_12_24.jpg", "LUM_12_25": "lum_12_25.jpg", "LUM_12_26": "lum_12_26.jpg", "LUM_12_27": "lum_12_27.jpg", "LUM_12_28": "lum_12_28.jpg", "LUM_12_29": "lum_12_29.jpg", "LUM_12_30": "lum_12_30.jpg", "LUM_14_01": "lum_14_01.jpg", "LUM_14_02": "lum_14_02.jpg", "LUM_14_03": "lum_14_03.jpg", "LUM_14_04": "lum_14_04.jpg", "LUM_14_05": "lum_14_05.jpg", "LUM_14_06": "lum_14_06.jpg", "LUM_14_07": "lum_14_07.jpg", "LUM_14_08": "lum_14_08.jpg", "LUM_14_09": "lum_14_09.jpg", "LUM_14_10": "lum_14_10.jpg", "LUM_14_11": "lum_14_11.jpg", "LUM_14_12": "lum_14_12.jpg", "LUM_14_13": "lum_14_13.jpg", "LUM_14_14": "lum_14_14.jpg", "LUM_14_15": "lum_14_15.jpg", "LUM_14_16": "lum_14_16.jpg", "LUM_14_17": "lum_14_17.jpg", "LUM_14_18": "lum_14_18.jpg", "LUM_14_19": "lum_14_19.jpg", "LUM_14_20": "lum_14_20.jpg", "LUM_14_21": "lum_14_21.jpg", "LUM_14_22": "lum_14_22.jpg", "LUM_14_23": "lum_14_23.jpg", "LUM_14_24": "lum_14_24.jpg", "LUM_14_25": "lum_14_25.jpg", "LUM_14_26": "lum_14_26.jpg", "LUM_14_27": "lum_14_27.jpg", "LUM_14_28": "lum_14_28.jpg", "LUM_14_29": "lum_14_29.jpg", "LUM_14_30": "lum_14_30.jpg", "LUM_14_31": "lum_14_31.jpg", "LUM_14_32": "lum_14_32.jpg", "LUM_14_33": "lum_14_33.jpg", "LUM_14_34": "lum_14_34.jpg", "LUM_14_35": "lum_14_35.jpg", "LUM_14_36": "lum_14_36.jpg", "LUM_14_37": "lum_14_37.jpg", "LUM_14_38": "lum_14_38.jpg", "LUM_14_39": "lum_14_39.jpg", "LUM_14_40": "lum_14_40.jpg", "LUM_14_41": "lum_14_41.jpg", "TR_EMB_01": "tr_emb_01.jpg", "TR_EMB_02": "tr_emb_02.jpg", "TR_EMB_03": "tr_emb_03.jpg", "TR_EMB_04": "tr_emb_04.jpg", "TR_EMB_05": "tr_emb_05.jpg", "TR_EMB_06": "tr_emb_06.jpg", "TR_EMB_07": "tr_emb_07.jpg", "TR_EMB_08": "tr_emb_08.jpg", "TR_PRT_01": "tr_prt_01.jpg", "TR_PRT_02": "tr_prt_02.jpg", "TR_PRT_03": "tr_prt_03.jpg", "TR_PRT_04": "tr_prt_04.jpg", "TR_PRT_05": "tr_prt_05.jpg", "REAL_XMC_01": "real_xmc_01.jpg", "REAL_XMC_02": "real_xmc_02.jpg", "REAL_XMC_03": "real_xmc_03.jpg", "REAL_XMC_04": "real_xmc_04.jpg", "REAL_XMC_05": "real_xmc_05.jpg", "REAL_XMC_06": "real_xmc_06.jpg", "REAL_XMC_07": "real_xmc_07.jpg", "REAL_XMC_08": "real_xmc_08.jpg", "REAL_XMP_01": "real_xmp_01.jpg", "REAL_XMP_02": "real_xmp_02.jpg", "REAL_XMP_03": "real_xmp_03.jpg", "REAL_XMP_04": "real_xmp_04.jpg", "REAL_XMP_05": "real_xmp_05.jpg", "REAL_XMP_06": "real_xmp_06.jpg", "REAL_XMP_07": "real_xmp_07.jpg", "REAL_XMP_08": "real_xmp_08.jpg", "REAL_XMP_09": "real_xmp_09.jpg", "REAL_XMP_10": "real_xmp_10.jpg", "REAL_XMP_11": "real_xmp_11.jpg", "REAL_XMP_12": "real_xmp_12.jpg", "REAL_XMP_13": "real_xmp_13.jpg", "REAL_XMP_14": "real_xmp_14.jpg", "NEW_STL_01": "new_stl_01.jpg", "NEW_STL_02": "new_stl_02.jpg", "NEW_STL_03": "new_stl_03.jpg", "NEW_STL_04": "new_stl_04.jpg", "NEW_STL_05": "new_stl_05.jpg", "NEW_STL_06": "new_stl_06.jpg", "NEW_STL_07": "new_stl_07.jpg", "NEW_STL_08": "new_stl_08.jpg", "NEW_STL_09": "new_stl_09.jpg", "NEW_STL_10": "new_stl_10.jpg", "NEW_STL_11": "new_stl_11.jpg", "NEW_STL_12": "new_stl_12.jpg", "NEW_CCE_01": "new_cce_01.jpg", "NEW_CCE_02": "new_cce_02.jpg", "NEW_CCE_03": "new_cce_03.jpg", "NEW_CCE_04": "new_cce_04.jpg", "NEW_CCE_05": "new_cce_05.jpg", "NEW_CCE_06": "new_cce_06.jpg", "NEW_CCE_07": "new_cce_07.jpg", "NEW_CCE_08": "new_cce_08.jpg", "NEW_CCE_09": "new_cce_09.jpg", "NEW_CCE_10": "new_cce_10.jpg", "NEW_CCE_11": "new_cce_11.jpg", "NEW_CCE_12": "new_cce_12.jpg", "NEW_CCE_13": "new_cce_13.jpg", "NEW_CCE_14": "new_cce_14.jpg", "NEW_CCE_15": "new_cce_15.jpg", "NEW_CCE_16": "new_cce_16.jpg", "NEW_CCE_17": "new_cce_17.jpg", "NEW_CCE_18": "new_cce_18.jpg", "NEW_CCE_19": "new_cce_19.jpg", "NEW_CCE_20": "new_cce_20.jpg", "NEW_CCE_21": "new_cce_21.jpg", "NEW_CCE_22": "new_cce_22.jpg", "NEW_CCE_23": "new_cce_23.jpg", "NEW_CCE_24": "new_cce_24.jpg", "NEW_CCE_25": "new_cce_25.jpg", "NEW_CCE_26": "new_cce_26.jpg", "NEW_CCE_27": "new_cce_27.jpg", "NEW_CCE_28": "new_cce_28.jpg", "NEW_CCE_29": "new_cce_29.jpg", "NEW_CCE_30": "new_cce_30.jpg", "NEW_CCE_31": "new_cce_31.jpg", "NEW_CCE_32": "new_cce_32.jpg", "NEW_CCE_33": "new_cce_33.jpg", "NEW_CCE_34": "new_cce_34.jpg", "NEW_CCE_35": "new_cce_35.jpg", "NEW_CCE_36": "new_cce_36.jpg", "NEW_CCE_37": "new_cce_37.jpg", "NEW_CCE_38": "new_cce_38.jpg", "NEW_CCE_39": "new_cce_39.jpg", "NEW_CCE_40": "new_cce_40.jpg", "NEW_CCE_41": "new_cce_41.jpg", "NEW_CCE_42": "new_cce_42.jpg", "NEW_CCE_43": "new_cce_43.jpg", "NEW_CCE_44": "new_cce_44.jpg", "NEW_CCE_45": "new_cce_45.jpg", "NEW_CCE_46": "new_cce_46.jpg", "NEW_CCE_47": "new_cce_47.jpg", "NEW_CCE_48": "new_cce_48.jpg", "NEW_CCE_49": "new_cce_49.jpg", "NEW_CCE_50": "new_cce_50.jpg", "NEW_CCE_51": "new_cce_51.jpg", "NEW_CCE_52": "new_cce_52.jpg", "NEW_CCE_53": "new_cce_53.jpg", "NEW_CCE_54": "new_cce_54.jpg", "NEW_CCP_01": "new_ccp_01.jpg", "NEW_CCP_02": "new_ccp_02.jpg", "NEW_CCP_03": "new_ccp_03.jpg", "NEW_CCP_04": "new_ccp_04.jpg", "NEW_CCP_05": "new_ccp_05.jpg", "NEW_CCP_06": "new_ccp_06.jpg", "NEW_CCP_07": "new_ccp_07.jpg", "NEW_CCP_08": "new_ccp_08.jpg", "NEW_PM_01": "new_pm_01.jpg", "NEW_PM_02": "new_pm_02.jpg", "NEW_PM_03": "new_pm_03.jpg", "NEW_PM_04": "new_pm_04.jpg", "NEW_PM_05": "new_pm_05.jpg", "NEW_PM_06": "new_pm_06.jpg", "NEW_PM_07": "new_pm_07.jpg", "NEW_PM_08": "new_pm_08.jpg", "NEW_PM_09": "new_pm_09.jpg", "NEW_PM_10": "new_pm_10.jpg", "NEW_PM_11": "new_pm_11.jpg", "NEW_PM_12": "new_pm_12.jpg", "NEW_PM_13": "new_pm_13.jpg", "NEW_PM_14": "new_pm_14.jpg", "NEW_PM_15": "new_pm_15.jpg", "NEW_PM_16": "new_pm_16.jpg", "NEW_PM_17": "new_pm_17.jpg", "NEW_PM_18": "new_pm_18.jpg", "NEW_PM_19": "new_pm_19.jpg", "NEW_PM_20": "new_pm_20.jpg", "NEW_PM_21": "new_pm_21.jpg"};
+    const IMG_ASSETS = {"LOGO": "logo.jpg", "CAT_HERO": "cat_hero.jpg", "CAT_CUSHION": "cat_cushion.jpg", "CAT_LUMBAR": "cat_lumbar.jpg", "CAT_TABLE": "cat_table.jpg", "CAT_STOOLS": "cat_stools.jpg", "REAL_PM_01": "real_pm_01.jpg", "REAL_PM_02": "real_pm_02.jpg", "REAL_PM_03": "real_pm_03.jpg", "REAL_PM_04": "real_pm_04.jpg", "REAL_PM_05": "real_pm_05.jpg", "REAL_PM_06": "real_pm_06.jpg", "REAL_PM_07": "real_pm_07.jpg", "REAL_PM_08": "real_pm_08.jpg", "REAL_PM_09": "real_pm_09.jpg", "REAL_PM_10": "real_pm_10.jpg", "NEW_SRE_01": "new_sre_01.jpg", "NEW_SRE_02": "new_sre_02.jpg", "NEW_SRE_03": "new_sre_03.jpg", "NEW_SRE_04": "new_sre_04.jpg", "NEW_SRE_05": "new_sre_05.jpg", "NEW_SRE_06": "new_sre_06.jpg", "NEW_SRE_07": "new_sre_07.jpg", "NEW_SRE_08": "new_sre_08.jpg", "NEW_SRE_09": "new_sre_09.jpg", "NEW_SRE_10": "new_sre_10.jpg", "NEW_SRE_11": "new_sre_11.jpg", "NEW_SRE_12": "new_sre_12.jpg", "NEW_SRE_13": "new_sre_13.jpg", "NEW_SRE_14": "new_sre_14.jpg", "NEW_SRE_15": "new_sre_15.jpg", "NEW_SRE_16": "new_sre_16.jpg", "NEW_SRE_17": "new_sre_17.jpg", "NEW_SRE_18": "new_sre_18.jpg", "NEW_SRE_19": "new_sre_19.jpg", "NEW_SRP_01": "new_srp_01.jpg", "NEW_SRP_02": "new_srp_02.jpg", "NEW_SRP_03": "new_srp_03.jpg", "NEW_SRP_04": "new_srp_04.jpg", "NEW_SRP_05": "new_srp_05.jpg", "NEW_SRP_06": "new_srp_06.jpg", "NEW_SRP_07": "new_srp_07.jpg", "NEW_SRP_08": "new_srp_08.jpg", "NEW_SRP_09": "new_srp_09.jpg", "NEW_SRP_10": "new_srp_10.jpg", "NEW_SRP_11": "new_srp_11.jpg", "CC16_01": "cc16_01.jpg", "CC16_02": "cc16_02.jpg", "CC16_03": "cc16_03.jpg", "CC16_04": "cc16_04.jpg", "CC16_05": "cc16_05.jpg", "CC16_06": "cc16_06.jpg", "CC16_07": "cc16_07.jpg", "CC16_08": "cc16_08.jpg", "CC16_09": "cc16_09.jpg", "CC16_10": "cc16_10.jpg", "CC16_11": "cc16_11.jpg", "CC16_12": "cc16_12.jpg", "CC16_13": "cc16_13.jpg", "CC16_14": "cc16_14.jpg", "CC16_15": "cc16_15.jpg", "CC16_16": "cc16_16.jpg", "CC16_17": "cc16_17.jpg", "CC16_18": "cc16_18.jpg", "CC16_19": "cc16_19.jpg", "CC16_20": "cc16_20.jpg", "CC16_21": "cc16_21.jpg", "CC16_22": "cc16_22.jpg", "CC16_23": "cc16_23.jpg", "CC16_24": "cc16_24.jpg", "CC16_25": "cc16_25.jpg", "CC16_26": "cc16_26.jpg", "CC16_27": "cc16_27.jpg", "CC16_28": "cc16_28.jpg", "CC16_29": "cc16_29.jpg", "CC16_30": "cc16_30.jpg", "CC16_31": "cc16_31.jpg", "CC16_32": "cc16_32.jpg", "CC16_33": "cc16_33.jpg", "CC16_34": "cc16_34.jpg", "CC16_35": "cc16_35.jpg", "CC16_36": "cc16_36.jpg", "CC16_37": "cc16_37.jpg", "CC16_38": "cc16_38.jpg", "CC16_39": "cc16_39.jpg", "CC16_40": "cc16_40.jpg", "CC16_41": "cc16_41.jpg", "CC16_42": "cc16_42.jpg", "CC16_43": "cc16_43.jpg", "CC16_44": "cc16_44.jpg", "CC16_45": "cc16_45.jpg", "CC16_46": "cc16_46.jpg", "CC16_47": "cc16_47.jpg", "CC16_48": "cc16_48.jpg", "CC16_49": "cc16_49.jpg", "CC16_50": "cc16_50.jpg", "CC16_51": "cc16_51.jpg", "CC16_52": "cc16_52.jpg", "CC16_53": "cc16_53.jpg", "CC16_54": "cc16_54.jpg", "CC16_55": "cc16_55.jpg", "CC16_56": "cc16_56.jpg", "CC16_57": "cc16_57.jpg", "CC16_58": "cc16_58.jpg", "CC16_59": "cc16_59.jpg", "LUM_12_01": "lum_12_01.jpg", "LUM_12_02": "lum_12_02.jpg", "LUM_12_03": "lum_12_03.jpg", "LUM_12_04": "lum_12_04.jpg", "LUM_12_05": "lum_12_05.jpg", "LUM_12_06": "lum_12_06.jpg", "LUM_12_07": "lum_12_07.jpg", "LUM_12_08": "lum_12_08.jpg", "LUM_12_09": "lum_12_09.jpg", "LUM_12_10": "lum_12_10.jpg", "LUM_12_11": "lum_12_11.jpg", "LUM_12_12": "lum_12_12.jpg", "LUM_12_13": "lum_12_13.jpg", "LUM_12_14": "lum_12_14.jpg", "LUM_12_15": "lum_12_15.jpg", "LUM_12_16": "lum_12_16.jpg", "LUM_12_17": "lum_12_17.jpg", "LUM_12_18": "lum_12_18.jpg", "LUM_12_19": "lum_12_19.jpg", "LUM_12_20": "lum_12_20.jpg", "LUM_12_21": "lum_12_21.jpg", "LUM_12_22": "lum_12_22.jpg", "LUM_12_23": "lum_12_23.jpg", "LUM_12_24": "lum_12_24.jpg", "LUM_12_25": "lum_12_25.jpg", "LUM_12_26": "lum_12_26.jpg", "LUM_12_27": "lum_12_27.jpg", "LUM_12_28": "lum_12_28.jpg", "LUM_12_29": "lum_12_29.jpg", "LUM_12_30": "lum_12_30.jpg", "LUM_14_01": "lum_14_01.jpg", "LUM_14_02": "lum_14_02.jpg", "LUM_14_03": "lum_14_03.jpg", "LUM_14_04": "lum_14_04.jpg", "LUM_14_05": "lum_14_05.jpg", "LUM_14_06": "lum_14_06.jpg", "LUM_14_07": "lum_14_07.jpg", "LUM_14_08": "lum_14_08.jpg", "LUM_14_09": "lum_14_09.jpg", "LUM_14_10": "lum_14_10.jpg", "LUM_14_11": "lum_14_11.jpg", "LUM_14_12": "lum_14_12.jpg", "LUM_14_13": "lum_14_13.jpg", "LUM_14_14": "lum_14_14.jpg", "LUM_14_15": "lum_14_15.jpg", "LUM_14_16": "lum_14_16.jpg", "LUM_14_17": "lum_14_17.jpg", "LUM_14_18": "lum_14_18.jpg", "LUM_14_19": "lum_14_19.jpg", "LUM_14_20": "lum_14_20.jpg", "LUM_14_21": "lum_14_21.jpg", "LUM_14_22": "lum_14_22.jpg", "LUM_14_23": "lum_14_23.jpg", "LUM_14_24": "lum_14_24.jpg", "LUM_14_25": "lum_14_25.jpg", "LUM_14_26": "lum_14_26.jpg", "LUM_14_27": "lum_14_27.jpg", "LUM_14_28": "lum_14_28.jpg", "LUM_14_29": "lum_14_29.jpg", "LUM_14_30": "lum_14_30.jpg", "LUM_14_31": "lum_14_31.jpg", "LUM_14_32": "lum_14_32.jpg", "LUM_14_33": "lum_14_33.jpg", "LUM_14_34": "lum_14_34.jpg", "LUM_14_35": "lum_14_35.jpg", "LUM_14_36": "lum_14_36.jpg", "LUM_14_37": "lum_14_37.jpg", "LUM_14_38": "lum_14_38.jpg", "LUM_14_39": "lum_14_39.jpg", "LUM_14_40": "lum_14_40.jpg", "LUM_14_41": "lum_14_41.jpg", "TR_EMB_01": "tr_emb_01.jpg", "TR_EMB_02": "tr_emb_02.jpg", "TR_EMB_03": "tr_emb_03.jpg", "TR_EMB_04": "tr_emb_04.jpg", "TR_EMB_05": "tr_emb_05.jpg", "TR_EMB_06": "tr_emb_06.jpg", "TR_EMB_07": "tr_emb_07.jpg", "TR_EMB_08": "tr_emb_08.jpg", "TR_PRT_01": "tr_prt_01.jpg", "TR_PRT_02": "tr_prt_02.jpg", "TR_PRT_03": "tr_prt_03.jpg", "TR_PRT_04": "tr_prt_04.jpg", "TR_PRT_05": "tr_prt_05.jpg", "NEW_STL_01": "new_stl_01.jpg", "NEW_STL_02": "new_stl_02.jpg", "NEW_STL_03": "new_stl_03.jpg", "NEW_STL_04": "new_stl_04.jpg", "NEW_STL_05": "new_stl_05.jpg", "NEW_STL_06": "new_stl_06.jpg", "NEW_STL_07": "new_stl_07.jpg", "NEW_STL_08": "new_stl_08.jpg", "NEW_STL_09": "new_stl_09.jpg", "NEW_STL_10": "new_stl_10.jpg", "NEW_STL_11": "new_stl_11.jpg", "NEW_STL_12": "new_stl_12.jpg"};
     const SHOP_CONFIG = {
       brandName: "THE RANG HOUSE",
       whatsappPrimary: "918882530787",
@@ -798,42 +705,42 @@
     const CATEGORIES = [
       {
         id: "sofa-runners",
+        wsDescription: "19 Embroidered Slub Cotton and 11 Printed Macramé-Tassel Runners, supplied by the meter in bulk.",
         name: "Sofa Runners",
         subtitle: "19 Embroidered + 11 Printed",
         badge: "30 Real Designs Live",
         priceTagRetail: "From ₹300/m • ₹350/seat",
-        priceTagWholesale: "From ₹300/m • ₹350/seat",
         description: "Shop 19 Embroidered Slub Cotton Runners (₹350/seat or ₹450/m) and 11 Printed Macramé-Tassel Runners (₹300/m).",
         image: IMG_ASSETS["NEW_SRE_01"]
       },
       {
         id: "cushion-covers",
+        wsSubtitle: '16"×16" (59 Designs) • 12×12 • 20×20 • 24×24',
+        wsDescription: '59 handcrafted embroidered and tufted 16"×16" cushion covers for bulk orders. Other sizes on WhatsApp.',
         name: "Cushion Covers",
-        subtitle: '16"×16" (54 Embroidered + 8 Printed) • 12×12 • 20×20 • 24×24',
-        badge: "62 Real 16×16 Designs",
-        priceTagRetail: "16×16 Emb.: ₹250 each",
-        priceTagWholesale: "16×16 Emb.: ₹250 each",
-        description: 'Browse 54 handcrafted embroidered & tufted 16"×16" cushion covers (₹250 each) plus 8 printed designs. 12"×12", 20"×20" & 24"×24" sizes available on WhatsApp.',
-        image: IMG_ASSETS["NEW_CCE_01"],
-        variants: ['16" × 16"', '12" × 12"', '20" × 20"', '24" × 24"']
+        subtitle: '16"×16" (59 Designs • ₹250 each) • 12×12 • 20×20 • 24×24',
+        badge: "59 Real 16×16 Designs",
+        priceTagRetail: "16×16: ₹250 each",
+        description: 'Browse 59 real handcrafted embroidered & tufted 16"×16" cushion covers at ₹250 each. 12"×12", 20"×20" & 24"×24" sizes available on WhatsApp.',
+        image: IMG_ASSETS["CC16_01"]
       },
       {
         id: "lumbar-cushions",
+        wsDescription: '30 Small 12"×20" and 41 Large 14"×36" Lumbars, with or without filler, for bulk orders.',
         name: "Lumbar Cushions",
         subtitle: "30 Small (12×20) + 41 Large (14×36)",
         badge: "71 Real Designs Live",
         priceTagRetail: "From ₹250 • With Filler ₹800",
-        priceTagWholesale: "From ₹250 • With Filler ₹800",
         description: "30 Small 12\"×20\" Lumbars (₹250 cover / ₹800 pair with filler) & 41 Large 14\"×36\" Lumbars (₹600 cover / ₹800 with filler).",
         image: IMG_ASSETS["LUM_12_01"]
       },
       {
         id: "table-runners",
+        wsDescription: "8 Hand-Embroidered and 5 Printed Tassel Table Runners for bulk orders.",
         name: "Table Runners",
         subtitle: "8 Embroidered + 5 Printed",
         badge: "13 Real Designs Live",
         priceTagRetail: "₹600 Printed • ₹800 Emb.",
-        priceTagWholesale: "₹600 Printed • ₹800 Emb.",
         description: "8 Hand-Embroidered Table Runners (₹800) & 5 Printed Tassel Table Runners (₹600) — crafted for dining & console tables.",
         image: IMG_ASSETS["TR_EMB_01"]
       },
@@ -841,19 +748,18 @@
         id: "placemats",
         name: "Placemats",
         subtitle: "Print Round Mats • Set of 6 Pcs",
-        badge: "21 Real Designs Live",
+        badge: "10 Real Designs Live",
         priceTagRetail: "Set of 6 Pcs • Enquire",
-        priceTagWholesale: "Set of 6 Pcs • Enquire",
-        description: "21 authentic braided round printed placemats (Set of 6 Pcs) featuring tropical, bird, floral, mandala, and festive motifs.",
-        image: IMG_ASSETS["NEW_PM_01"]
+        description: "10 authentic braided round printed placemats (Set of 6 Pcs) featuring tropical, bird, floral, and mandala motifs.",
+        image: IMG_ASSETS["REAL_PM_01"]
       },
       {
         id: "stools",
+        wsDescription: "8 Embroidered and 4 Boho / Macramé stool pairs on solid-wood legs, for bulk orders.",
         name: "Stools (Pair)",
         subtitle: "8 Embroidered + 4 Boho & Macramé",
         badge: "12 Real Designs Live",
         priceTagRetail: "₹2,500 Boho • ₹3,000 Emb.",
-        priceTagWholesale: "₹2,500 Boho • ₹3,000 Emb.",
         description: "8 Hand-Embroidered Pouffe Stools (₹3,000/pair) & 4 Boho / Macramé Stools (₹2,500/pair) on sturdy solid-wood legs.",
         image: IMG_ASSETS["NEW_STL_01"]
       }
@@ -896,72 +802,68 @@
       { id: "srp-11", code: "TRH-SRP-11", type: "Printed", title: "Powder Blue & Ivory Daisy Garden", fabric: "Printed Cotton • Macramé Tassel Border", img: IMG_ASSETS["NEW_SRP_11"] }
     ];
 
-    // 16"x16" Cushion Covers Catalog: 54 Embroidered + 8 Printed
+    // Real Uploaded 16"x16" Cushion Covers Catalog (59 Authentic Designs from Cushion cover.pdf)
     const CUSHION_16_PRICE = 250;
-    const CUSHION_16_PRINTED_PRICE = null; // set a number (e.g. 200) to show a fixed price on Printed 16x16 covers; null = "Price on enquiry"
     const CUSHION_16_DESIGNS = [
-      { id: "cce-01", code: "TRH-CCE-01", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Burgundy, Orange & Mustard Tufted Daisies", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_01"] },
-      { id: "cce-02", code: "TRH-CCE-02", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Mustard Vine Garden with Coral & Powder Blue Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_02"] },
-      { id: "cce-03", code: "TRH-CCE-03", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Colorful Pom-Pom Allium Sprays", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_03"] },
-      { id: "cce-04", code: "TRH-CCE-04", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Peach & Ivory Daisy Meadow Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_04"] },
-      { id: "cce-05", code: "TRH-CCE-05", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Navy & Ochre Songbirds on Floral Vine", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_05"] },
-      { id: "cce-06", code: "TRH-CCE-06", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Wildflower Garden in Cream, Mustard, Rust & Pink", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_06"] },
-      { id: "cce-07", code: "TRH-CCE-07", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Modern Teal Pom-Pom & Rust Botanicals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_07"] },
-      { id: "cce-08", code: "TRH-CCE-08", type: "Embroidered", size: '16"×16"', style: "Special", title: "Bicycle with Flower Baskets Under Autumn Tree", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_08"] },
-      { id: "cce-09", code: "TRH-CCE-09", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Tufted Ring Blooms in Blue, Rust & Olive", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_09"] },
-      { id: "cce-10", code: "TRH-CCE-10", type: "Embroidered", size: '16"×16"', style: "Special", title: "It's So Good To Be Home Mustard Script", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_10"] },
-      { id: "cce-11", code: "TRH-CCE-11", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Navy & Ivory Daisies on Gold Vine", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_11"] },
-      { id: "cce-12", code: "TRH-CCE-12", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Mustard Rings & Slate Leaf Vines", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_12"] },
-      { id: "cce-13", code: "TRH-CCE-13", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Magenta & Lime Bud Fern Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_13"] },
-      { id: "cce-14", code: "TRH-CCE-14", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Blush, Sky Blue & Burgundy Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_14"] },
-      { id: "cce-15", code: "TRH-CCE-15", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Crimson & Ivory Blooms with Mustard Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_15"] },
-      { id: "cce-16", code: "TRH-CCE-16", type: "Embroidered", size: '16"×16"', style: "Special", title: "Cream Vase & Tulips on Mustard", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_16"] },
-      { id: "cce-17", code: "TRH-CCE-17", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Rust, Ivory & Ochre Trailing Vine Florals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_17"] },
-      { id: "cce-18", code: "TRH-CCE-18", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Magenta Tulips & Blue-Green Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_18"] },
-      { id: "cce-19", code: "TRH-CCE-19", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Terracotta Pom-Pom Blooms & Green Foliage", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_19"] },
-      { id: "cce-20", code: "TRH-CCE-20", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Burgundy & Pink Wildflower Meadow", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_20"] },
-      { id: "cce-21", code: "TRH-CCE-21", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Olive & Rust Folk Flowers with Leaf Sprigs", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_21"] },
-      { id: "cce-22", code: "TRH-CCE-22", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Ivory Daisies & Dark Green Vines", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_22"] },
-      { id: "cce-23", code: "TRH-CCE-23", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Bold Mustard & Rust Tufted Petals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_23"] },
-      { id: "cce-24", code: "TRH-CCE-24", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Ivory Daisies, Bee & Olive Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_24"] },
-      { id: "cce-25", code: "TRH-CCE-25", type: "Embroidered", size: '16"×16"', style: "Special", title: "Smiling Sun, Rainbow & Flowers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_25"] },
-      { id: "cce-26", code: "TRH-CCE-26", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Crimson, Coral & Olive Folk Florals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_26"] },
-      { id: "cce-27", code: "TRH-CCE-27", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Triple Mustard Ring Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_27"] },
-      { id: "cce-28", code: "TRH-CCE-28", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Green & Mustard Butterflies on Branch", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_28"] },
-      { id: "cce-29", code: "TRH-CCE-29", type: "Embroidered", size: '16"×16"', style: "Special", title: "Evil Eye Hamsa Hand with Stars", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_29"] },
-      { id: "cce-30", code: "TRH-CCE-30", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Navy Leaf Columns & Pink-Mustard Dots", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_30"] },
-      { id: "cce-31", code: "TRH-CCE-31", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Mustard Daisy with Dark Green Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_31"] },
-      { id: "cce-32", code: "TRH-CCE-32", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Yellow, Pink & Magenta Wildflowers with Butterfly", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_32"] },
-      { id: "cce-33", code: "TRH-CCE-33", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Mustard Sunflower Bouquet with Bow", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_33"] },
-      { id: "cce-34", code: "TRH-CCE-34", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Teal & Orange Bird with Peach Blossoms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_34"] },
-      { id: "cce-35", code: "TRH-CCE-35", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Olive & Lilac Butterfly with Ivory Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_35"] },
-      { id: "cce-36", code: "TRH-CCE-36", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Forest Leaf Columns & Mustard Dots", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_36"] },
-      { id: "cce-37", code: "TRH-CCE-37", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Ivory-Centered Mustard Daisies", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_37"] },
-      { id: "cce-38", code: "TRH-CCE-38", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Pink Flamingos & Burgundy Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_38"] },
-      { id: "cce-39", code: "TRH-CCE-39", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Blue, Peach & Brown Daisy Quartet", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_39"] },
-      { id: "cce-40", code: "TRH-CCE-40", type: "Embroidered", size: '16"×16"', style: "Special", title: "Cozy Cottage, Sun & Moon with Flower Wreath", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_40"] },
-      { id: "cce-41", code: "TRH-CCE-41", type: "Embroidered", size: '16"×16"', style: "Special", title: "Rust Vase with Pink, Mustard & Blue Flowers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_41"] },
-      { id: "cce-42", code: "TRH-CCE-42", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Blue Hummingbird, Lemons & Blossoms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_42"] },
-      { id: "cce-43", code: "TRH-CCE-43", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Mustard Sunflower Field", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_43"] },
-      { id: "cce-44", code: "TRH-CCE-44", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Burgundy & Mustard Rings with Green Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_44"] },
-      { id: "cce-45", code: "TRH-CCE-45", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Four Sunflowers on Olive Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_45"] },
-      { id: "cce-46", code: "TRH-CCE-46", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Ivory Daisy & Rust Blooms on Curling Vine", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_46"] },
-      { id: "cce-47", code: "TRH-CCE-47", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Burgundy, Mustard & Blush Stem Meadow", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_47"] },
-      { id: "cce-48", code: "TRH-CCE-48", type: "Embroidered", size: '16"×16"', style: "Boho & Abstract", title: "Boho Rising Sun, Rainbow Arches & Olive Branch", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_48"] },
-      { id: "cce-49", code: "TRH-CCE-49", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Burgundy, Pink & Mustard Wildflowers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_49"] },
-      { id: "cce-50", code: "TRH-CCE-50", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Mustard Framed Florals with Multicolor Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_50"] },
-      { id: "cce-51", code: "TRH-CCE-51", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Ivory Daisies & Mustard Cattails", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_51"] },
-      { id: "cce-52", code: "TRH-CCE-52", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Yellow & Peach Bird in Mimosa Tree", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_52"] },
-      { id: "cce-53", code: "TRH-CCE-53", type: "Embroidered", size: '16"×16"', style: "Floral", title: "Mustard Marigold & Rust Bud Vine", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_53"] },
-      { id: "cce-54", code: "TRH-CCE-54", type: "Embroidered", size: '16"×16"', style: "Birds & Butterflies", title: "Forest Green Bird on Leafy Branch", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["NEW_CCE_54"] },
-      { id: "ccp-01", code: "TRH-CCP-01", type: "Printed", size: '16"×16"', style: "Floral", title: "Rose Pink & Sage Wavy Vine Paisley", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_01"] },
-      { id: "ccp-02", code: "TRH-CCP-02", type: "Printed", size: '16"×16"', style: "Floral", title: "Powder Blue & Sage Jacobean Vine", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_02"] },
-      { id: "ccp-03", code: "TRH-CCP-03", type: "Printed", size: '16"×16"', style: "Floral", title: "Slate Blue Leafy Branches", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_03"] },
-      { id: "ccp-04", code: "TRH-CCP-04", type: "Printed", size: '16"×16"', style: "Floral", title: "Rust, Teal & Cream Garden Floral", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_04"] },
-      { id: "ccp-05", code: "TRH-CCP-05", type: "Printed", size: '16"×16"', style: "Floral", title: "Navy Berry Sprigs on Trellis Vine", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_05"] },
-      { id: "ccp-06", code: "TRH-CCP-06", type: "Printed", size: '16"×16"', style: "Floral", title: "Peach, Teal & Rose Paisley Chintz", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_06"] },
-      { id: "ccp-07", code: "TRH-CCP-07", type: "Printed", size: '16"×16"', style: "Floral", title: "Painterly Rust, Sage & Ochre Blooms", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_07"] },
-      { id: "ccp-08", code: "TRH-CCP-08", type: "Printed", size: '16"×16"', style: "Floral", title: "Delicate Sage Vine with Mini Wildflowers", spec: '16" × 16" • Printed Cotton • Tassel Corners', img: IMG_ASSETS["NEW_CCP_08"] },
+      { id: "cc16-01", code: "TRH-CC16-01", size: '16"×16"', style: "Birds & Butterflies", title: "Blue & Olive Songbird on Branch", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_01"] },
+      { id: "cc16-02", code: "TRH-CC16-02", size: '16"×16"', style: "Birds & Butterflies", title: "Forest Green & Mustard Butterflies on Vine", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_02"] },
+      { id: "cc16-03", code: "TRH-CC16-03", size: '16"×16"', style: "Floral", title: "Vertical Terracotta Leaves & Pink-Mustard Dots", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_03"] },
+      { id: "cc16-04", code: "TRH-CC16-04", size: '16"×16"', style: "Floral", title: "Mustard & Rust Pom-Pom Meadow Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_04"] },
+      { id: "cc16-05", code: "TRH-CC16-05", size: '16"×16"', style: "Floral", title: "Sky Blue Blooms & Pink Berry Sprigs", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_05"] },
+      { id: "cc16-06", code: "TRH-CC16-06", size: '16"×16"', style: "Special", title: "Smiling Sun, Rainbow & Daisy Garden", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_06"] },
+      { id: "cc16-07", code: "TRH-CC16-07", size: '16"×16"', style: "Floral", title: "White Daisies, Honeybee & Emerald Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_07"] },
+      { id: "cc16-08", code: "TRH-CC16-08", size: '16"×16"', style: "Birds & Butterflies", title: "Lavender Swan & Vibrant Floral Bouquet", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_08"] },
+      { id: "cc16-09", code: "TRH-CC16-09", size: '16"×16"', style: "Floral", title: "Tufted Earthy Wildflowers on Dark Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_09"] },
+      { id: "cc16-10", code: "TRH-CC16-10", size: '16"×16"', style: "Floral", title: "Mustard Leaf Stripes & Blush Pom-Poms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_10"] },
+      { id: "cc16-11", code: "TRH-CC16-11", size: '16"×16"', style: "Floral", title: "Oversized Blush Pink & Gold Burst Daisy", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_11"] },
+      { id: "cc16-12", code: "TRH-CC16-12", size: '16"×16"', style: "Floral", title: "Burgundy Bloom, Blush Daisy & Green Vines", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_12"] },
+      { id: "cc16-13", code: "TRH-CC16-13", size: '16"×16"', style: "Birds & Butterflies", title: "Pastel Floral Butterfly Wings", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_13"] },
+      { id: "cc16-14", code: "TRH-CC16-14", size: '16"×16"', style: "Floral", title: "Magenta & Lime Wildflower Sprigs", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_14"] },
+      { id: "cc16-15", code: "TRH-CC16-15", size: '16"×16"', style: "Floral", title: "Golden Marigold Stems & Green Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_15"] },
+      { id: "cc16-16", code: "TRH-CC16-16", size: '16"×16"', style: "Floral", title: "Crimson Floral Bouquet with Mustard Bow", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_16"] },
+      { id: "cc16-17", code: "TRH-CC16-17", size: '16"×16"', style: "Floral", title: "Mustard & Maroon Ring Blooms with Forest Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_17"] },
+      { id: "cc16-18", code: "TRH-CC16-18", size: '16"×16"', style: "Floral", title: "Cream Tufted Daisies with Golden Centers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_18"] },
+      { id: "cc16-19", code: "TRH-CC16-19", size: '16"×16"', style: "Floral", title: "Pastel Pom-Pom Wildflower Garden", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_19"] },
+      { id: "cc16-20", code: "TRH-CC16-20", size: '16"×16"', style: "Floral", title: "Ochre, Dusty Blue & Blush Florals with Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_20"] },
+      { id: "cc16-21", code: "TRH-CC16-21", size: '16"×16"', style: "Floral", title: "Coral Red Star Flowers & Sage Leaf Vines", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_21"] },
+      { id: "cc16-22", code: "TRH-CC16-22", size: '16"×16"', style: "Floral", title: "Mustard Sunflowers & Magenta Leaf Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_22"] },
+      { id: "cc16-23", code: "TRH-CC16-23", size: '16"×16"', style: "Floral", title: "Navy & Ivory Petaled Daisies with Gold Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_23"] },
+      { id: "cc16-24", code: "TRH-CC16-24", size: '16"×16"', style: "Floral", title: "Burnt Orange Tufted Tulips & Striped Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_24"] },
+      { id: "cc16-25", code: "TRH-CC16-25", size: '16"×16"', style: "Floral", title: "Chocolate Branch with Blush & Terracotta Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_25"] },
+      { id: "cc16-26", code: "TRH-CC16-26", size: '16"×16"', style: "Boho & Abstract", title: "Boho Coral Fan, Plum Seedpod & Peach Flower", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_26"] },
+      { id: "cc16-27", code: "TRH-CC16-27", size: '16"×16"', style: "Floral", title: "Mustard Yellow Base with Crimson & Navy Florals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_27"] },
+      { id: "cc16-28", code: "TRH-CC16-28", size: '16"×16"', style: "Floral", title: "Peach & Mustard Tulips with Polka Dots", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_28"] },
+      { id: "cc16-29", code: "TRH-CC16-29", size: '16"×16"', style: "Floral", title: "Turquoise & Sand Florals with Swirling Vines", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_29"] },
+      { id: "cc16-30", code: "TRH-CC16-30", size: '16"×16"', style: "Floral", title: "Retro Mustard, Rust & Berry Cluster Blooms", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_30"] },
+      { id: "cc16-31", code: "TRH-CC16-31", size: '16"×16"', style: "Floral", title: "Tall Mustard & Burnt Orange Marigold Stems", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_31"] },
+      { id: "cc16-32", code: "TRH-CC16-32", size: '16"×16"', style: "Floral", title: "Pink Daisies, Strawberries & Teal Foliage", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_32"] },
+      { id: "cc16-33", code: "TRH-CC16-33", size: '16"×16"', style: "Birds & Butterflies", title: "Songbird Over Mustard & Teal Wildflowers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_33"] },
+      { id: "cc16-34", code: "TRH-CC16-34", size: '16"×16"', style: "Floral", title: "Bright Mustard Blooms with Yellow Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_34"] },
+      { id: "cc16-35", code: "TRH-CC16-35", size: '16"×16"', style: "Birds & Butterflies", title: "Deep Crimson Flower & Golden Butterfly", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_35"] },
+      { id: "cc16-36", code: "TRH-CC16-36", size: '16"×16"', style: "Floral", title: "Sunflowers & Purple Lavender with Green Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_36"] },
+      { id: "cc16-37", code: "TRH-CC16-37", size: '16"×16"', style: "Floral", title: "Multicolor Tufted Tulips (Gold, Navy & Maroon)", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_37"] },
+      { id: "cc16-38", code: "TRH-CC16-38", size: '16"×16"', style: "Boho & Abstract", title: "Split Gold Mandala Pair with Beige Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_38"] },
+      { id: "cc16-39", code: "TRH-CC16-39", size: '16"×16"', style: "Floral", title: "Deep Wine Maroon Daisies with Mustard Centers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_39"] },
+      { id: "cc16-40", code: "TRH-CC16-40", size: '16"×16"', style: "Floral", title: "Magenta & Burgundy Bold Striped-Leaf Tulips", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_40"] },
+      { id: "cc16-41", code: "TRH-CC16-41", size: '16"×16"', style: "Boho & Abstract", title: "Bold Mustard Tufted Rings & Charcoal Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_41"] },
+      { id: "cc16-42", code: "TRH-CC16-42", size: '16"×16"', style: "Boho & Abstract", title: "Mustard Yellow Boho Medallion with White Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_42"] },
+      { id: "cc16-43", code: "TRH-CC16-43", size: '16"×16"', style: "Floral", title: "Ivory, Mustard & Coral Wildflower Meadow", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_43"] },
+      { id: "cc16-44", code: "TRH-CC16-44", size: '16"×16"', style: "Special", title: "Mickey & Minnie Couple Pair with Red Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_44"] },
+      { id: "cc16-45", code: "TRH-CC16-45", size: '16"×16"', style: "Special", title: "Purple Vintage Bicycle with Flower Baskets", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_45"] },
+      { id: "cc16-46", code: "TRH-CC16-46", size: '16"×16"', style: "Floral", title: "Yellow Daisies & Fresh Green Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_46"] },
+      { id: "cc16-47", code: "TRH-CC16-47", size: '16"×16"', style: "Floral", title: "Four Golden Sunflowers with Emerald Leaves", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_47"] },
+      { id: "cc16-48", code: "TRH-CC16-48", size: '16"×16"', style: "Floral", title: "Tufted Golden Sunflower Garden on Cream", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_48"] },
+      { id: "cc16-49", code: "TRH-CC16-49", size: '16"×16"', style: "Boho & Abstract", title: "Boho Coral Fan, Purple Pod & Blush Florals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_49"] },
+      { id: "cc16-50", code: "TRH-CC16-50", size: '16"×16"', style: "Floral", title: "Crimson & Coral Folk Florals with Red Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_50"] },
+      { id: "cc16-51", code: "TRH-CC16-51", size: '16"×16"', style: "Birds & Butterflies", title: "Turquoise Hummingbird & Citrus Blossom", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_51"] },
+      { id: "cc16-52", code: "TRH-CC16-52", size: '16"×16"', style: "Boho & Abstract", title: "Evil Eye with Golden Rays & Coral Flowers", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_52"] },
+      { id: "cc16-53", code: "TRH-CC16-53", size: '16"×16"', style: "Floral", title: "Magenta, Pink & Mustard Meadow with Butterfly", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_53"] },
+      { id: "cc16-54", code: "TRH-CC16-54", size: '16"×16"', style: "Floral", title: "Mustard Yellow Garden with Pink Flower & Butterflies", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_54"] },
+      { id: "cc16-55", code: "TRH-CC16-55", size: '16"×16"', style: "Birds & Butterflies", title: "Blue & Gold Hummingbird Over Navy-Mustard Florals", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_55"] },
+      { id: "cc16-56", code: "TRH-CC16-56", size: '16"×16"', style: "Boho & Abstract", title: "Autumn Maple Leaves (Ochre, Crimson & Navy)", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_56"] },
+      { id: "cc16-57", code: "TRH-CC16-57", size: '16"×16"', style: "Birds & Butterflies", title: "Olive & Lilac Butterfly with Cream Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_57"] },
+      { id: "cc16-58", code: "TRH-CC16-58", size: '16"×16"', style: "Boho & Abstract", title: "Boho Rising Sun, Rainbow Arches & Olive Branch", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_58"] },
+      { id: "cc16-59", code: "TRH-CC16-59", size: '16"×16"', style: "Floral", title: "Cobalt Blue, Peach & Mustard Florals with Tassels", spec: '16" × 16" • Handcrafted Embroidered / Tufted', img: IMG_ASSETS["CC16_59"] },
     ];
 
     const LUMBAR_PRICING = {
@@ -1094,77 +996,21 @@
 
     // Real Uploaded Placemats Catalog (10 Authentic Client Photos — Set of 6 Pcs)
     const PLACEMAT_DESIGNS = [
-      { id: "pmr-01", code: "TRH-PMR-01", style: "Birds & Nature", title: "Red Cardinals on Blossom Branch", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_01"] },
-      { id: "pmr-02", code: "TRH-PMR-02", style: "Tropical", title: "Pink Hibiscus & Monstera Leaves", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_02"] },
-      { id: "pmr-03", code: "TRH-PMR-03", style: "Floral", title: "Pink Lilies & Tropical Palm Foliage", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_03"] },
-      { id: "pmr-04", code: "TRH-PMR-04", style: "Birds & Nature", title: "Mustard Yellow Songbirds & Peonies", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_04"] },
-      { id: "pmr-05", code: "TRH-PMR-05", style: "Geometric", title: "Navy & Terracotta Tribal Mandala", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_05"] },
-      { id: "pmr-06", code: "TRH-PMR-06", style: "Birds & Nature", title: "Royal Peacocks & Tropical Hibiscus", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_06"] },
-      { id: "pmr-07", code: "TRH-PMR-07", style: "Tropical", title: "Fresh Lemons & Limes on Branch", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_07"] },
-      { id: "pmr-08", code: "TRH-PMR-08", style: "Tropical", title: "Blue & Green Monstera Jungle", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_08"] },
-      { id: "pmr-09", code: "TRH-PMR-09", style: "Festive", title: "Festive Red & Ivory Poinsettia", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_09"] },
-      { id: "pmr-10", code: "TRH-PMR-10", style: "Geometric", title: "Modern Abstract Black, Rust & Ochre", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_10"] },
-      { id: "pmr-11", code: "TRH-PMR-11", style: "Geometric", title: "Navy, Blush & Sage Floral Mandala", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_11"] },
-      { id: "pmr-12", code: "TRH-PMR-12", style: "Floral", title: "Tree of Life with Berries & Tulips", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_12"] },
-      { id: "pmr-13", code: "TRH-PMR-13", style: "Floral", title: "Midnight Moon & Ivory Peonies on Black", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_13"] },
-      { id: "pmr-14", code: "TRH-PMR-14", style: "Birds & Nature", title: "Folk Art Puffin & Wildflowers on Black", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_14"] },
-      { id: "pmr-15", code: "TRH-PMR-15", style: "Floral", title: "Blue Butterflies & Peach-Blue Bouquet", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_15"] },
-      { id: "pmr-16", code: "TRH-PMR-16", style: "Floral", title: "Ochre Magnolia & Taupe Leaves", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_16"] },
-      { id: "pmr-17", code: "TRH-PMR-17", style: "Floral", title: "Cobalt Blue Peonies", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_17"] },
-      { id: "pmr-18", code: "TRH-PMR-18", style: "Floral", title: "Navy Blue Blooms & Sage Leaves", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_18"] },
-      { id: "pmr-19", code: "TRH-PMR-19", style: "Birds & Nature", title: "Monarch Butterfly Shine on Natural Jute", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_19"] },
-      { id: "pmr-20", code: "TRH-PMR-20", style: "Geometric", title: "Golden Yellow & Blue Mandala", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_20"] },
-      { id: "pmr-21", code: "TRH-PMR-21", style: "Tropical", title: "Green Philodendron & Tan Palm Leaves", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["NEW_PM_21"] }
-    ];
-
-    // Auto-Expiring Festival Special Config (Auto-hides automatically after 25 Dec 2026)
-    const FESTIVAL_CONFIG = {
-      enabled: true,
-      id: "christmas-special",
-      name: "Christmas Special",
-      endDateISO: "2026-12-25T23:59:59+05:30",
-      endDateLabel: "25 Dec 2026"
-    };
-
-    const CHRISTMAS_ITEMS = [
-      // 8 Real Christmas Cushion Covers (16"x16")
-      { id: "xmc-01", code: "TRH-XMC-01", subcat: "Cushion Covers", category: 'Christmas Cushion (16"×16")', title: "Forest Green Reindeer Pair & Snowflakes", spec: '16"×16" Tufted Slub Cotton • Green Tassels', variants: ['16"×16" (1 Pc)', '16"×16" (Set of 5)', 'Wholesale Bulk'], img: IMG_ASSETS["REAL_XMC_01"] },
-      { id: "xmc-02", code: "TRH-XMC-02", subcat: "Cushion Covers", category: 'Christmas Cushion (16"×16")', title: "Festive Orange Slice & Berry Wreath", spec: '16"×16" Tufted Slub Cotton • Green Tassels', variants: ['16"×16" (1 Pc)', '16"×16" (Set of 5)', 'Wholesale Bulk'], img: IMG_ASSETS["REAL_XMC_02"] },
-      { id: "xmc-03", code: "TRH-XMC-03", subcat: "Cushion Covers", category: 'Christmas Cushion (16"×16")', title: "Red Striped Candles & Poinsettia", spec: '16"×16" Tufted Slub Cotton • Red Tassels', variants: ['16"×16" (1 Pc)', '16"×16" (Set of 5)', 'Wholesale Bulk'], img: IMG_ASSETS["REAL_XMC_03"] },
-      { id: "xmc-04", code: "TRH-XMC-04", subcat: "Cushion Covers", category: 'Christmas Cushion (16"×16")', title: "HO HO HO & Santa Hat", spec: '16"×16" Tufted Slub Cotton • Green Tassels', variants: ['16"×16" (1 Pc)', '16"×16" (Set of 5)', 'Wholesale Bulk'], img: IMG_ASSETS["REAL_XMC_04"] },
-      { id: "xmc-05", code: "TRH-XMC-05", subcat: "Cushion Covers", category: 'Christmas Cushion (16"×16")', title: "Tufted Christmas Tree & Gold Star", spec: '16"×16" Tufted Slub Cotton • Green Tassels', variants: ['16"×16" (1 Pc)', '16"×16" (Set of 5)', 'Wholesale Bulk'], img: IMG_ASSETS["REAL_XMC_05"] },
-      { id: "xmc-06", code: "TRH-XMC-06", subcat: "Cushion Covers", category: 'Christmas Cushion (16"×16")', title: "Rudolph Reindeer & Golden Stars", spec: '16"×16" Tufted Slub Cotton • Mustard Tassels', variants: ['16"×16" (1 Pc)', '16"×16" (Set of 5)', 'Wholesale Bulk'], img: IMG_ASSETS["REAL_XMC_06"] },
-      { id: "xmc-07", code: "TRH-XMC-07", subcat: "Cushion Covers", category: 'Christmas Cushion (16"×16")', title: "Season's Greetings Red Bow & Heart", spec: '16"×16" Tufted Slub Cotton • Green Tassels', variants: ['16"×16" (1 Pc)', '16"×16" (Set of 5)', 'Wholesale Bulk'], img: IMG_ASSETS["REAL_XMC_07"] },
-      { id: "xmc-08", code: "TRH-XMC-08", subcat: "Cushion Covers", category: 'Christmas Cushion (16"×16")', title: "Snowy Red Christmas Church & Stars", spec: '16"×16" Tufted Slub Cotton • Green Tassels', variants: ['16"×16" (1 Pc)', '16"×16" (Set of 5)', 'Wholesale Bulk'], img: IMG_ASSETS["REAL_XMC_08"] },
-
-      // 4 Real Christmas Stockings
-      { id: "xms-01", code: "TRH-XMS-01", subcat: "Stockings", category: "Christmas Stocking", title: "Ivory Velvet Red Poinsettia & Berries", spec: "Handcrafted Embroidered Stocking", variants: ["Single Piece", "Set of 3", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMS_01"] },
-      { id: "xms-02", code: "TRH-XMS-02", subcat: "Stockings", category: "Christmas Stocking", title: "Mint Green Santa & Pom-Pom Tree", spec: "3D Pom-Pom & Printed Festive Stocking", variants: ["Single Piece", "Set of 3", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMS_02"] },
-      { id: "xms-03", code: "TRH-XMS-03", subcat: "Stockings", category: "Christmas Stocking", title: "Ivory Beaded Silver Pine Trees", spec: "Hand-Beaded Festive Stocking", variants: ["Single Piece", "Set of 3", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMS_03"] },
-      { id: "xms-04", code: "TRH-XMS-04", subcat: "Stockings", category: "Christmas Stocking", title: "Emerald Velvet Cuff & Tufted Tree", spec: "Velvet Cuff & Textured Wool Tree Stocking", variants: ["Single Piece", "Set of 3", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMS_04"] },
-
-      // 14 Real Christmas Braided Round Placemats
-      { id: "xmp-01", code: "TRH-XMP-01", subcat: "Christmas Placemats", category: "Christmas Placemat", title: "Snowy Blue & Green Pine Forest", spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_01"] },
-      { id: "xmp-02", code: "TRH-XMP-02", subcat: "Christmas Placemats", category: "Christmas Placemat", title: "Santa Reading List by Christmas Tree", spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_02"] },
-      { id: "xmp-03", code: "TRH-XMP-03", subcat: "Christmas Placemats", category: "Christmas Placemat", title: "Cream & Red Poinsettia Wreath", spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_03"] },
-      { id: "xmp-04", code: "TRH-XMP-04", subcat: "Christmas Placemats", category: "Christmas Placemat", title: 'Smiling Santa "Merry Christmas" Sign', spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_04"] },
-      { id: "xmp-05", code: "TRH-XMP-05", subcat: "Christmas Placemats", category: "Christmas Placemat", title: 'Red Buffalo Plaid "JOY" Snowflake', spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_05"] },
-      { id: "xmp-06", code: "TRH-XMP-06", subcat: "Christmas Placemats", category: "Christmas Placemat", title: "Santa & Snowman Winter Cabin", spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_06"] },
-      { id: "xmp-07", code: "TRH-XMP-07", subcat: "Christmas Placemats", category: "Christmas Placemat", title: "Cream Snowman & Golden Pine Trees", spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_07"] },
-      { id: "xmp-08", code: "TRH-XMP-08", subcat: "Christmas Placemats", category: "Christmas Placemat", title: "Vintage Santa with Holly Berry Basket", spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_08"] },
-      { id: "xmp-09", code: "TRH-XMP-09", subcat: "Christmas Placemats", category: "Christmas Placemat", title: 'Festive Red "Merry Christmas" Friends', spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_09"] },
-      { id: "xmp-10", code: "TRH-XMP-10", subcat: "Christmas Placemats", category: "Christmas Placemat", title: "Ivory Poinsettia & Gold Star Border", spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_10"] },
-      { id: "xmp-11", code: "TRH-XMP-11", subcat: "Christmas Placemats", category: "Christmas Placemat", title: "Santa in Festive Gift Wreath", spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_11"] },
-      { id: "xmp-12", code: "TRH-XMP-12", subcat: "Christmas Placemats", category: "Christmas Placemat", title: "Forest Green Trees & Snowflakes", spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_12"] },
-      { id: "xmp-13", code: "TRH-XMP-13", subcat: "Christmas Placemats", category: "Christmas Placemat", title: 'Script "Merry Christmas" Poinsettia', spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_13"] },
-      { id: "xmp-14", code: "TRH-XMP-14", subcat: "Christmas Placemats", category: "Christmas Placemat", title: "Burgundy Red & Ivory Poinsettia Bouquet", spec: "Braided Round Placemat • Set of 6 Pcs", variants: ["1 Set (6 Pcs)", "2 Sets (12 Pcs)", "Wholesale Bulk"], img: IMG_ASSETS["REAL_XMP_14"] },
-
-      // Christmas Tree Skirts
-      { id: "xmt-01", code: "TRH-XMT-01", subcat: "Tree Skirts", category: "Christmas Tree Skirt", title: "Embroidered Pine & Gold Star Tree Skirt", spec: "Round Slub Cotton • Crimson Border", variants: ['36" Standard Tree', '48" Large Tree', 'Wholesale Pack'], img: IMG_ASSETS["XMAS_SKIRT"] }
+      { id: "pm-01", code: "TRH-PM-01", style: "Geometric", title: "Blue & Terracotta Mandala Round Mat", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_01"] },
+      { id: "pm-02", code: "TRH-PM-02", style: "Birds & Nature", title: "Vintage Wood & Red Cardinal Birds", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_02"] },
+      { id: "pm-03", code: "TRH-PM-03", style: "Tropical", title: "Tropical Monstera & Pink Hibiscus", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_03"] },
+      { id: "pm-04", code: "TRH-PM-04", style: "Birds & Nature", title: "Royal Peacocks & Hibiscus Garden", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_04"] },
+      { id: "pm-05", code: "TRH-PM-05", style: "Floral", title: "Pink Lilies & Tropical Palm Foliage", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_05"] },
+      { id: "pm-06", code: "TRH-PM-06", style: "Birds & Nature", title: "Mustard Yellow Songbirds & Roses", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_06"] },
+      { id: "pm-07", code: "TRH-PM-07", style: "Tropical", title: "Fresh Sicilian Lemons & Leaves", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_07"] },
+      { id: "pm-08", code: "TRH-PM-08", style: "Tropical", title: "Lush Monstera & Palm Leaves", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_08"] },
+      { id: "pm-09", code: "TRH-PM-09", style: "Festive", title: "Festive Red & Ivory Poinsettia", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_09"] },
+      { id: "pm-10", code: "TRH-PM-10", style: "Geometric", title: "Modern Boho Black & Rust Botanicals", spec: "Print Round Mat • Set of 6 Pcs", img: IMG_ASSETS["REAL_PM_10"] }
     ];
 
     // App State
     let orderMode = "retail"; // "retail" | "wholesale"
+    try { if (localStorage.getItem("trh_mode") === "wholesale") orderMode = "wholesale"; } catch (e) {}
     let activeViewCategory = null; // null = Home, or category.id
     let runnerTypeFilter = "Embroidered"; // "Embroidered" | "Printed" | "All"
     let runnerSearch = "";
@@ -1194,7 +1040,7 @@
     function findItemIdByCodeOrId(raw) {
       const val = String(raw || "").trim().toLowerCase();
       if (!val) return null;
-      const allItems = [...SOFA_RUNNER_DESIGNS, ...CUSHION_16_DESIGNS, ...LUMBAR_DESIGNS, ...TABLE_RUNNER_DESIGNS, ...STOOL_DESIGNS, ...PLACEMAT_DESIGNS, ...CHRISTMAS_ITEMS];
+      const allItems = [...SOFA_RUNNER_DESIGNS, ...CUSHION_16_DESIGNS, ...LUMBAR_DESIGNS, ...TABLE_RUNNER_DESIGNS, ...STOOL_DESIGNS, ...PLACEMAT_DESIGNS];
       const match = allItems.find(it => it.id.toLowerCase() === val || (it.code && it.code.toLowerCase() === val));
       return match ? match.id : null;
     }
@@ -1219,7 +1065,6 @@
           }
         });
         outOfStockMap = { ...DEFAULT_OUT_OF_STOCK, ...remoteOos };
-        renderFestivalHomeSection();
         if (activeViewCategory) renderCategoryDetail(activeViewCategory);
       } catch (err) {
         // Silent fail-open if offline
@@ -1241,31 +1086,10 @@
 
     let cushionSizeTab = "16x16"; // "16x16" | "12x12" | "20x20" | "24x24"
     let cushionStyleFilter = "All";
-    let cushionTypeFilter = "All";
     let cushionSearch = "";
     let cushionQty = {};
     CUSHION_16_DESIGNS.forEach(c => { cushionQty[c.id] = 1; });
 
-    let simulateFestivalExpired = false;
-    let xmasSubcatFilter = "All";
-    let xmasVariant = {};
-    CHRISTMAS_ITEMS.forEach(x => { xmasVariant[x.id] = x.variants[0]; });
-
-    function isFestivalActive() {
-      if (!FESTIVAL_CONFIG.enabled || simulateFestivalExpired) return false;
-      const now = new Date();
-      const end = new Date(FESTIVAL_CONFIG.endDateISO);
-      return now <= end;
-    }
-
-    function getFestivalCountdownText() {
-      const now = new Date();
-      const end = new Date(FESTIVAL_CONFIG.endDateISO);
-      const diffMs = end - now;
-      if (diffMs <= 0) return "Offer Ended";
-      const days = Math.ceil(diffMs / (1000 * 60 * 60 * 24));
-      return `${days} Day${days > 1 ? 's' : ''} Left • Ends ${FESTIVAL_CONFIG.endDateLabel}`;
-    }
     // Per-card selection state for Sofa Runners:
     // retailUnit: "seat" | "meter", seats: 1|2|3|4, retailMeters: number, wholesaleMeters: number
     let runnerSelections = {};
@@ -1273,17 +1097,46 @@
       runnerSelections[d.id] = { retailUnit: "seat", seats: 3, retailMeters: 2, wholesaleMeters: 10 };
     });
 
-    // Per-category simple selection for other 6 categories
-    let otherCatVariant = {};
-    CATEGORIES.forEach(c => {
-      if (c.variants) otherCatVariant[c.id] = c.variants[0];
-    });
-
     // Bag items array: { key, title, subtitle, qtyLabel, amount (number or null), img }
-    let bag = [];
+    // Retail and wholesale keep separate bags, so retail prices never show in wholesale
+    let bags = { retail: [], wholesale: [] };
+    let bag = bags.retail;
 
     function formatINR(n) {
       return "\u20B9" + Number(n).toLocaleString("en-IN");
+    }
+
+    // ===== WHOLESALE: no minimum; change the + / − step here =====
+    const WHOLESALE_STEP = 5;
+    const WHOLESALE_RULES = {
+      runner: { unit: "m" }, cushion: { unit: "pcs" }, lumbar: { unit: "pcs" }, lumbarPair: { unit: "pairs" },
+      table: { unit: "pcs" }, placemat: { unit: "sets" }, stool: { unit: "pairs" }
+    };
+    const wsQty = {};
+    const isWholesale = () => orderMode === "wholesale";
+    const getWs = (id, rule) => wsQty[id + "|" + rule] || 0;
+    const setWs = (id, rule, v) => { wsQty[id + "|" + rule] = Math.min(100000, Math.max(0, Math.round(v) || 0)); };
+    const wsText = (id, rule) => `${getWs(id, rule)} ${WHOLESALE_RULES[rule].unit}`;
+    const wsHref = (label, qty) => `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${encodeURIComponent(`Hi ${SHOP_CONFIG.brandName}, wholesale enquiry for ${label}.${parseInt(qty) ? "\nQuantity: " + qty : ""}\nPlease share wholesale rate & availability.`)}`;
+    const wsAttr = (id, rule, label) => `data-ws-wa="${label.replace(/"/g, "&quot;")}" data-ws-id="${id}" data-ws-rule="${rule}"`;
+
+    function wsBox(id, rule) {
+      const r = WHOLESALE_RULES[rule];
+      const btn = (act, sign) => `<button type="button" class="ws-btn px-3 py-1.5 text-sm font-bold hover:bg-stone-100" data-ws-id="${id}" data-ws-rule="${rule}" data-ws-act="${act}" aria-label="${act === "inc" ? "Increase" : "Decrease"} quantity">${sign}</button>`;
+      return `<div class="mt-3 p-3 rounded-xl bg-amber-50 border border-amber-200">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-xs text-stone-700 font-medium">Bulk qty (${r.unit}):</span>
+          <div class="inline-flex items-center bg-white border border-stone-300 rounded-lg">${btn("dec", "&minus;")}<input type="number" inputmode="numeric" min="0" value="${getWs(id, rule)}" data-ws-input="1" data-ws-id="${id}" data-ws-rule="${rule}" aria-label="Quantity" class="w-20 py-1 text-center text-base font-bold bg-amber-50 border-x border-stone-300" />${btn("inc", "+")}</div>
+        </div>
+        <div class="text-[11px] text-amber-900 mt-1.5">Type a quantity or use + / &minus; &bull; Rate on WhatsApp</div>
+      </div>`;
+    }
+
+    function addWholesaleToBag(code, title, detail, img) {
+      if (/(^|• )0 /.test(detail)) { showToast("Enter a quantity first"); return; }
+      bag.push({ key: Date.now() + "_" + code, title, subtitle: `WHOLESALE • ${detail}`, amount: null, img });
+      renderBag();
+      showToast(`Added ${code} to Bag`);
     }
 
     let toastTimer = null;
@@ -1311,27 +1164,25 @@
     }
 
     function setOrderMode(mode) {
-      orderMode = mode;
-      const rBtn = document.getElementById("modeRetailBtn");
-      const wBtn = document.getElementById("modeWholesaleBtn");
-      const homePill = document.getElementById("homeModePill");
-      const bagLabel = document.getElementById("bagModeLabel");
-
-      if (!rBtn || !wBtn) { renderHomeCategories(); if (activeViewCategory) renderCategoryDetail(activeViewCategory); return; }
-      if (mode === "retail") {
-        rBtn.className = "px-3 py-1.5 rounded-full transition-all bg-stone-900 text-white shadow-sm";
-        wBtn.className = "px-3 py-1.5 rounded-full transition-all text-stone-700 hover:text-stone-950";
-        homePill.textContent = "Retail Mode • Single Piece & Home Orders";
-        bagLabel.textContent = "Mode: Retail Pricing";
-      } else {
-        wBtn.className = "px-3 py-1.5 rounded-full transition-all bg-rose-800 text-white shadow-sm";
-        rBtn.className = "px-3 py-1.5 rounded-full transition-all text-stone-700 hover:text-stone-950";
-        homePill.textContent = "Wholesale Mode • Bulk B2B Meter & Lot Rates";
-        bagLabel.textContent = "Mode: Wholesale Pricing";
-      }
-
+      orderMode = mode === "wholesale" ? "wholesale" : "retail";
+      try { localStorage.setItem("trh_mode", orderMode); } catch (e) {}
+      const w = isWholesale();
+      document.body.classList.toggle("wholesale", w);
+      bag = bags[orderMode];
+      [["modeRetailBtn", !w], ["modeWholesaleBtn", w]].forEach(([id, on]) => {
+        const b = document.getElementById(id);
+        b.className = "flex-1 px-3 py-1.5 rounded-full transition-colors " + (on ? "bg-stone-900 text-white shadow-sm" : "text-stone-700");
+        b.setAttribute("aria-pressed", String(on));
+      });
+      document.getElementById("homeModePill").textContent = w ? "Wholesale Mode • Bulk Orders" : "Retail Mode • Single Piece & Home Orders";
+      document.getElementById("bagModeLabel").textContent = w ? "Mode: Wholesale (Bulk)" : "Mode: Retail Pricing";
+      const type = document.getElementById("inqType");
+      type.selectedIndex = w ? 0 : 1;
+      type.dispatchEvent(new Event("change"));
       renderHomeCategories();
+      renderBag();
       if (activeViewCategory) renderCategoryDetail(activeViewCategory);
+      document.dispatchEvent(new Event("trh:mode"));
     }
 
     function openHomeView() {
@@ -1354,139 +1205,6 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    function renderFestivalHomeSection() {
-      const sec = document.getElementById("festivalSpecialSection");
-      const navBtn = document.getElementById("navFestivalBtn");
-      const active = isFestivalActive();
-      if (sec) sec.classList.toggle("hidden", !active);
-      if (navBtn) navBtn.classList.toggle("hidden", !active);
-      if (!active) return;
-
-      const badge = document.getElementById("festivalCountdownBadge");
-      if (badge) badge.textContent = getFestivalCountdownText();
-
-      const grid = document.getElementById("festivalHomeGrid");
-      if (!grid) return;
-
-      const spotlights = [
-        { subcat: "Cushion Covers", label: 'Christmas Cushions (16"×16")', count: "8 Real Designs Live", title: "Tufted Reindeer, Tree, HO HO HO & Candles", img: IMG_ASSETS["REAL_XMC_01"] },
-        { subcat: "Stockings", label: "Christmas Stockings", count: "4 Real Designs Live", title: "Velvet Poinsettia, Santa Pom-Pom & Beaded Trees", img: IMG_ASSETS["REAL_XMS_01"] },
-        { subcat: "Christmas Placemats", label: "Christmas Placemats", count: "14 Real Designs Live", title: "Santa, Snowman, JOY Plaid & Poinsettia Round Mats", img: IMG_ASSETS["REAL_XMP_04"] },
-        { subcat: "Tree Skirts", label: "Christmas Tree Skirts", count: '36" & 48" Sizes', title: "Embroidered Slub Cotton Festive Tree Skirts", img: IMG_ASSETS["XMAS_SKIRT"] }
-      ];
-
-      grid.innerHTML = spotlights.map(s => `
-        <article data-open-xmas-sub="${s.subcat}" class="xmas-home-card cursor-pointer group bg-white/10 hover:bg-white/15 backdrop-blur-sm rounded-2xl border border-white/15 overflow-hidden flex flex-col transition-all">
-          <div class="relative aspect-square bg-stone-900 overflow-hidden">
-            <img loading="lazy" src="${s.img}" alt="${s.label}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-            <span class="absolute top-2.5 left-2.5 bg-red-800/95 text-amber-200 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">${s.count}</span>
-          </div>
-          <div class="p-4 flex-1 flex flex-col">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-amber-300">${s.label}</div>
-            <h3 class="font-serif-display font-bold text-white text-sm sm:text-base leading-snug mt-0.5 flex-1">${s.title}</h3>
-            <div class="mt-3 pt-2.5 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-amber-200">
-              <span>Explore ${s.subcat}</span>
-              <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
-            </div>
-          </div>
-        </article>
-      `).join("");
-    }
-
-    function renderChristmasCatalog(container) {
-      const isW = orderMode === "wholesale";
-      const subcats = ["All", "Cushion Covers", "Christmas Placemats", "Stockings", "Tree Skirts"];
-      const filtered = CHRISTMAS_ITEMS.filter(item => xmasSubcatFilter === "All" || item.subcat === xmasSubcatFilter);
-
-      const cardsHtml = filtered.map(item => {
-        const oos = isOutOfStock(item.id);
-        const selVar = xmasVariant[item.id] || item.variants[0];
-        const waMsg = encodeURIComponent(
-          oos
-            ? `Hi ${SHOP_CONFIG.brandName}, ${item.code} (${item.title}) is currently Out of Stock. Please notify me if restocked.`
-            : `Hi ${SHOP_CONFIG.brandName}, I want to enquire/order Christmas Special ${item.code} — ${item.category}: ${item.title}.\nMode: ${orderMode.toUpperCase()}\nOption: ${selVar}\nPlease share price & availability.`
-        );
-        const waUrl = `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
-
-        const varBtns = item.variants.map(v => `
-          <button type="button" data-xm-id="${item.id}" data-xm-val="${v.replace(/"/g, '&quot;')}" class="xm-var-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold border transition-colors ${v === selVar ? 'bg-red-900 text-white border-red-900' : 'bg-white text-stone-700 border-stone-300 hover:border-red-400'}">${v}</button>
-        `).join("");
-
-        return `
-          <article class="bg-white rounded-2xl border ${oos ? 'border-stone-300 opacity-85' : 'border-red-200/80'} overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow">
-            <div class="relative aspect-square bg-stone-100 overflow-hidden">
-              <img loading="lazy" src="${item.img}" alt="${item.code} ${item.title}" class="w-full h-full object-cover ${oos ? 'grayscale opacity-70' : ''}" />
-              <span class="absolute top-2.5 left-2.5 bg-stone-950/90 text-amber-300 text-[11px] font-bold px-2.5 py-1 rounded-md">${item.code}</span>
-              <span class="absolute top-2.5 right-2.5 bg-red-800/95 text-white text-[10px] font-semibold px-2.5 py-1 rounded-full">${item.subcat}</span>
-              ${oos ? '<div class="absolute inset-0 bg-stone-950/45 flex items-center justify-center"><span class="bg-rose-700 text-white text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-lg">Out of Stock</span></div>' : ''}
-            </div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="text-[11px] font-bold uppercase tracking-wider text-red-800">${item.category}</div>
-              <h3 class="font-serif-display font-bold text-stone-950 text-base leading-snug mt-0.5">${item.title}</h3>
-              <p class="text-[11px] text-stone-500 mt-0.5">${item.spec}</p>
-
-              <div class="mt-3 p-2.5 rounded-xl bg-red-50/50 border border-red-100">
-                <div class="text-[11px] font-semibold text-stone-600 mb-1.5">Select Option:</div>
-                <div class="flex flex-wrap gap-1.5">${varBtns}</div>
-              </div>
-
-              <div class="mt-auto pt-3 grid grid-cols-2 gap-2">
-                ${oos ? `
-                  <button type="button" disabled class="py-2.5 px-3 rounded-xl bg-stone-200 text-stone-500 text-xs font-semibold cursor-not-allowed">Out of Stock</button>
-                ` : `
-                  <button type="button" data-xm-add="${item.id}" class="xm-add-btn py-2.5 px-3 rounded-xl bg-red-900 hover:bg-red-950 text-white text-xs font-semibold transition-colors">Add to Bag</button>
-                `}
-                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
-                  ${oos ? 'Ask Restock' : 'WhatsApp'}
-                </a>
-              </div>
-            </div>
-          </article>
-        `;
-      }).join("");
-
-      const tabButtons = subcats.map(sc => {
-        const cnt = sc === "All" ? CHRISTMAS_ITEMS.length : CHRISTMAS_ITEMS.filter(i => i.subcat === sc).length;
-        const act = xmasSubcatFilter === sc;
-        return `<button type="button" data-xm-sub="${sc}" class="xm-sub-tab px-3.5 py-2 rounded-full text-xs font-semibold transition-colors ${act ? 'bg-amber-300 text-stone-950' : 'bg-white/15 text-white hover:bg-white/25'}">${sc} (${cnt})</button>`;
-      }).join("");
-
-      container.innerHTML = `
-        <div class="bg-gradient-to-r from-[#2B0A12] via-[#45121D] to-[#12261E] text-white rounded-3xl p-6 sm:p-8 mb-7 shadow-md">
-          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-            <div>
-              <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider bg-amber-300 text-stone-950 px-3 py-1 rounded-full mb-2">
-                &#10052; ${getFestivalCountdownText()}
-              </span>
-              <h1 class="font-serif-display text-2xl sm:text-3xl font-bold">Christmas Special Collection</h1>
-              <p class="text-sm text-stone-200 mt-1">100% real Christmas Cushion Covers (16&quot;&times;16&quot;), Stockings, Christmas Placemats &amp; Tree Skirts (${isW ? 'Wholesale Bulk' : 'Retail & Gifting'}). Auto-closes after 25 Dec 2026.</p>
-            </div>
-          </div>
-          <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-white/15">
-            ${tabButtons}
-          </div>
-        </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          ${cardsHtml}
-        </div>
-      `;
-    }
-
-    function addChristmasToBag(xmId) {
-      const item = CHRISTMAS_ITEMS.find(x => x.id === xmId);
-      if (!item || isOutOfStock(xmId)) return;
-      const selVar = xmasVariant[xmId] || item.variants[0];
-      bag.push({
-        key: Date.now() + "_" + xmId,
-        title: `${item.code} — ${item.category}`,
-        subtitle: `Christmas Special • ${orderMode.toUpperCase()} • ${selVar}`,
-        amount: null,
-        img: item.img
-      });
-      renderBag();
-      showToast(`Added ${item.category} (${selVar}) to Bag`);
-    }
-
     function renderHomeCategories() {
       const grid = document.getElementById("categoryGrid");
       const isW = orderMode === "wholesale";
@@ -1495,14 +1213,14 @@
           <div class="relative aspect-[4/3] bg-stone-100 overflow-hidden">
             <img loading="lazy" src="${c.image}" alt="${c.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
             <span class="absolute top-3 left-3 bg-white/95 text-stone-900 text-[11px] font-semibold px-2.5 py-1 rounded-full shadow-sm">${c.badge}</span>
-            <span class="absolute bottom-3 right-3 bg-stone-950/85 text-amber-300 text-[11px] font-bold px-3 py-1 rounded-lg">
-              ${isW ? c.priceTagWholesale : c.priceTagRetail}
+            <span class="retail-only absolute bottom-3 right-3 bg-stone-950/85 text-amber-300 text-[11px] font-bold px-3 py-1 rounded-lg">
+              ${c.priceTagRetail}
             </span>
           </div>
           <div class="p-5 flex-1 flex flex-col">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-teal-800">${c.subtitle}</div>
+            <div class="text-[11px] font-bold uppercase tracking-wider text-teal-800">${(isW && c.wsSubtitle) || c.subtitle}</div>
             <h3 class="font-serif-display font-bold text-stone-950 text-xl mt-1">${c.name}</h3>
-            <p class="text-xs text-stone-600 mt-1.5 leading-relaxed flex-1">${c.description}</p>
+            <p class="text-xs text-stone-600 mt-1.5 leading-relaxed flex-1">${(isW && c.wsDescription) || c.description}</p>
             <div class="mt-4 pt-3 border-t border-stone-200/80 flex items-center justify-between text-xs font-semibold text-rose-800">
               <span>View Full ${c.name} Catalog</span>
               <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
@@ -1514,10 +1232,7 @@
 
     function renderQuickSwitchPills() {
       const el = document.getElementById("catalogQuickSwitch");
-      const xmasPill = isFestivalActive()
-        ? `<button type="button" data-switch-cat="christmas-special" class="switch-cat-btn px-3 py-1.5 rounded-full text-xs font-bold border transition-colors ${activeViewCategory === 'christmas-special' ? 'bg-red-900 text-amber-200 border-red-900' : 'bg-red-50 text-red-800 border-red-200 hover:border-red-400'}">&#10052; Christmas</button>`
-        : "";
-      el.innerHTML = xmasPill + CATEGORIES.map(c => {
+      el.innerHTML = CATEGORIES.map(c => {
         const act = c.id === activeViewCategory;
         return `<button type="button" data-switch-cat="${c.id}" class="switch-cat-btn px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors ${act ? 'bg-stone-950 text-white border-stone-950' : 'bg-white text-stone-700 border-stone-300 hover:border-stone-500'}">${c.name}</button>`;
       }).join("");
@@ -1544,11 +1259,6 @@
 
     function renderCategoryDetail(catId) {
       const container = document.getElementById("catalogDetailContent");
-      if (catId === "christmas-special") {
-        if (!isFestivalActive()) { openHomeView(); return; }
-        renderChristmasCatalog(container);
-        return;
-      }
       const cat = CATEGORIES.find(c => c.id === catId);
       if (!cat) return;
 
@@ -1564,8 +1274,6 @@
         renderPlacematsCatalog(container);
       } else if (catId === "stools") {
         renderStoolsCatalog(container);
-      } else {
-        renderGenericCategoryDetail(container, cat);
       }
     }
 
@@ -1589,7 +1297,8 @@
             ? `Hi ${SHOP_CONFIG.brandName}, Sofa Runner ${d.code} (${d.title}) is currently Out of Stock. Please notify me when it is restocked.`
             : `Hi ${SHOP_CONFIG.brandName}, I want to order Sofa Runner ${d.code} (${d.title} - ${d.type}).\nOption: ${calc.unitText}\nEstimated Price: ${formatINR(calc.total)}\nPlease confirm availability.`
         );
-        const waUrl = `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
+        const wsOn = isWholesale() && !oos;
+        const waUrl = wsOn ? wsHref(`Sofa Runner ${d.code} (${d.title})`, wsText(d.id, "runner")) : `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
 
         let selectorHtml = "";
         if (d.type === "Printed") {
@@ -1637,6 +1346,8 @@
           `;
         }
 
+        if (isWholesale()) selectorHtml = wsBox(d.id, "runner");
+
         return `
           <article class="bg-white rounded-2xl border ${oos ? 'border-stone-300 opacity-85' : 'border-stone-200'} overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow">
             <div class="relative aspect-[4/3] bg-stone-100 overflow-hidden">
@@ -1652,7 +1363,7 @@
 
               ${selectorHtml}
 
-              <div class="mt-auto pt-3.5 flex items-baseline justify-between">
+              <div class="retail-only mt-auto pt-3.5 flex items-baseline justify-between">
                 <div>
                   <div class="text-lg font-bold text-stone-950">${formatINR(calc.total)}</div>
                   <div class="text-[11px] text-stone-500">${calc.unitText}</div>
@@ -1665,7 +1376,7 @@
                 ` : `
                   <button type="button" data-sr-add="${d.id}" class="sr-add-btn py-2.5 px-3 rounded-xl bg-stone-950 hover:bg-stone-800 text-white text-xs font-semibold transition-colors">Add to Bag</button>
                 `}
-                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
+                <a href="${waUrl}" ${wsOn ? wsAttr(d.id, "runner", `Sofa Runner ${d.code} (${d.title})`) : ""} target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
                   ${oos ? 'Ask Restock' : 'WhatsApp'}
                 </a>
               </div>
@@ -1679,13 +1390,13 @@
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div>
               <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-rose-800 bg-rose-50 border border-rose-200 px-3 py-1 rounded-full mb-2">
-                Retail Catalog &bull; Embroidered &amp; Printed Collections
+                ${isWholesale() ? "Wholesale" : "Retail"} Catalog &bull; Embroidered &amp; Printed Collections
               </span>
               <h1 class="font-serif-display text-2xl sm:text-3xl font-bold text-stone-950">Sofa Runners Catalog</h1>
               <p class="text-sm text-stone-600 mt-1">Switch between our 19 Embroidered Slub Cotton Runners and 11 Printed Macramé-Tassel Runners below. Bulk / wholesale enquiries welcome on WhatsApp.</p>
             </div>
 
-            <div class="grid grid-cols-3 gap-2.5 shrink-0 text-center">
+            <div class="retail-only grid grid-cols-3 gap-2.5 shrink-0 text-center">
               <div class="p-3 rounded-2xl bg-stone-950 text-white">
                 <div class="text-[10px] uppercase tracking-wider opacity-80">Emb. Seat</div>
                 <div class="font-bold text-base sm:text-lg">&#8377;350</div>
@@ -1735,14 +1446,15 @@
 
       const cardsHtml = filtered.map(p => {
         const oos = isOutOfStock(p.id);
-        const sets = isW ? Math.max(5, placematQty[p.id] * 5) : placematQty[p.id];
+        const sets = placematQty[p.id];
         const qtyLabel = `${sets} Set${sets > 1 ? 's' : ''} (${sets * 6} Pcs)`;
         const waMsg = encodeURIComponent(
           oos
             ? `Hi ${SHOP_CONFIG.brandName}, Placemat ${p.code} (${p.title}) is Out of Stock. Please notify me when restocked.`
             : `Hi ${SHOP_CONFIG.brandName}, I want to enquire/order Placemat ${p.code} (${p.title} - Set of 6 Pcs).\nMode: ${orderMode.toUpperCase()}\nQuantity: ${qtyLabel}\nPlease share rate & availability.`
         );
-        const waUrl = `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
+        const wsOn = isWholesale() && !oos;
+        const waUrl = wsOn ? wsHref(`Placemat ${p.code} (${p.title}, set of 6)`, wsText(p.id, "placemat")) : `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
 
         return `
           <article class="bg-white rounded-2xl border ${oos ? 'border-stone-300 opacity-85' : 'border-stone-200'} overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow">
@@ -1758,8 +1470,8 @@
               <h3 class="font-serif-display font-bold text-stone-950 text-base leading-snug mt-0.5">${p.title}</h3>
               <p class="text-[11px] text-stone-500 mt-0.5">${p.spec}</p>
 
-              <div class="mt-3 p-2.5 rounded-xl bg-stone-50 border border-stone-200 flex items-center justify-between gap-2">
-                <span class="text-xs text-stone-700 font-medium">${isW ? 'Wholesale Sets:' : 'Sets (6 pcs/set):'}</span>
+              ${isWholesale() ? wsBox(p.id, "placemat") : `<div class="mt-3 p-2.5 rounded-xl bg-stone-50 border border-stone-200 flex items-center justify-between gap-2">
+                <span class="text-xs text-stone-700 font-medium">Sets (6 pcs/set):</span>
                 <div class="inline-flex items-center bg-white border border-stone-300 rounded-lg">
                   <button type="button" data-pm-id="${p.id}" data-pm-act="dec" class="pm-ctrl px-2.5 py-1 text-xs font-bold hover:bg-stone-100">&minus;</button>
                   <span class="px-2.5 text-xs font-bold text-stone-950">${sets} Set${sets > 1 ? 's' : ''}</span>
@@ -1767,7 +1479,7 @@
                 </div>
               </div>
 
-              <div class="mt-auto pt-3 grid grid-cols-2 gap-2">
+              `}<div class="mt-auto pt-3 grid grid-cols-2 gap-2">
                 ${oos ? `
                   <button type="button" disabled class="py-2.5 px-3 rounded-xl bg-stone-200 text-stone-500 text-xs font-semibold cursor-not-allowed">
                     Out of Stock
@@ -1777,7 +1489,7 @@
                     Add to Bag
                   </button>
                 `}
-                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
+                <a href="${waUrl}" ${wsOn ? wsAttr(p.id, "placemat", `Placemat ${p.code} (${p.title}, set of 6)`) : ""} target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
                   ${oos ? 'Ask Restock' : 'WhatsApp'}
                 </a>
               </div>
@@ -1794,7 +1506,7 @@
                 ${isW ? 'Wholesale Mode • Bulk Sets (6 Pcs / Set)' : 'Retail Mode • Print Round Mats (6 Pcs / Set)'}
               </span>
               <h1 class="font-serif-display text-2xl sm:text-3xl font-bold text-stone-950">Placemats Catalog</h1>
-              <p class="text-sm text-stone-600 mt-1">21 authentic real-photo braided printed round placemats (6 Pcs per set). Select your sets and add to Order Bag or enquire directly on WhatsApp.</p>
+              <p class="text-sm text-stone-600 mt-1">10 authentic real-photo braided printed round placemats (6 Pcs per set). Select your sets and add to Order Bag or enquire directly on WhatsApp.</p>
             </div>
             <div class="shrink-0 bg-[#FBF9F6] border border-stone-200 rounded-2xl px-4 py-3 text-xs text-stone-700">
               <div class="font-bold text-stone-950">Pack Format</div>
@@ -1825,8 +1537,8 @@
     function addPlacematToBag(pmId) {
       const p = PLACEMAT_DESIGNS.find(x => x.id === pmId);
       if (!p || isOutOfStock(pmId)) return;
-      const isW = orderMode === "wholesale";
-      const sets = isW ? Math.max(5, placematQty[pmId] * 5) : placematQty[pmId];
+      if (isWholesale()) return addWholesaleToBag(p.code, `${p.code} — ${p.title}`, `Placemats • ${wsText(p.id, "placemat")} of 6`, p.img);
+      const sets = placematQty[pmId];
       bag.push({
         key: Date.now() + "_" + pmId,
         title: `${p.code} — ${p.title}`,
@@ -1840,7 +1552,7 @@
 
     function renderCushionCoversCatalog(container) {
       const sizeTabs = [
-        { id: "16x16", label: '16" × 16"', sub: `${CUSHION_16_DESIGNS.length} Designs • Embroidered & Printed`, hasCatalog: true },
+        { id: "16x16", label: '16" × 16"', sub: `${CUSHION_16_DESIGNS.length} Designs${isWholesale() ? "" : " • ₹250 each"}`, hasCatalog: true },
         { id: "12x12", label: '12" × 12"', sub: "WhatsApp Enquiry", hasCatalog: false },
         { id: "20x20", label: '20" × 20"', sub: "WhatsApp Enquiry", hasCatalog: false },
         { id: "24x24", label: '24" × 24"', sub: "WhatsApp Enquiry", hasCatalog: false }
@@ -1853,28 +1565,28 @@
         const styles = ["All", "Floral", "Birds & Butterflies", "Boho & Abstract", "Special"];
         const filtered = CUSHION_16_DESIGNS.filter(c => {
           const matchStyle = cushionStyleFilter === "All" || c.style === cushionStyleFilter;
-          const matchType = cushionTypeFilter === "All" || c.type === cushionTypeFilter;
-          const matchQ = !q || c.title.toLowerCase().includes(q) || c.code.toLowerCase().includes(q) || c.style.toLowerCase().includes(q) || c.type.toLowerCase().includes(q); return matchStyle && matchQ && matchType;
+          const matchQ = !q || c.title.toLowerCase().includes(q) || c.code.toLowerCase().includes(q) || c.style.toLowerCase().includes(q);
+          return matchStyle && matchQ;
         });
 
         const cardsHtml = filtered.map(c => {
           const qty = cushionQty[c.id] || 1;
-          const price = c.type === "Printed" ? CUSHION_16_PRINTED_PRICE : CUSHION_16_PRICE;
-          const total = price == null ? null : qty * price;
+          const total = qty * CUSHION_16_PRICE;
           const oos = isOutOfStock(c.id);
           const waMsg = encodeURIComponent(
             oos
               ? `Hi ${SHOP_CONFIG.brandName}, 16"×16" Cushion Cover ${c.code} (${c.title}) is Out of Stock. Please notify me when restocked.`
-              : `Hi ${SHOP_CONFIG.brandName}, I want to order 16"×16" ${c.type} Cushion Cover ${c.code} (${c.title}).\nQuantity: ${qty} Pc${qty > 1 ? 's' : ''} ${price == null ? '' : ` @ ${formatINR(price)} each\nEstimated Price: ${formatINR(total)}`}\nPlease confirm availability${price == null ? ' and share the rate' : ''}.`
+              : `Hi ${SHOP_CONFIG.brandName}, I want to order 16"×16" Cushion Cover ${c.code} (${c.title}).\nQuantity: ${qty} Pc${qty > 1 ? 's' : ''} @ ${formatINR(CUSHION_16_PRICE)} each\nEstimated Price: ${formatINR(total)}\nPlease confirm availability.`
           );
-          const waUrl = `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
+          const wsOn = isWholesale() && !oos;
+        const waUrl = wsOn ? wsHref(`16x16 Cushion Cover ${c.code} (${c.title})`, wsText(c.id, "cushion")) : `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
 
           return `
             <article class="bg-white rounded-2xl border ${oos ? 'border-stone-300 opacity-85' : 'border-stone-200'} overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow">
               <div class="relative aspect-square bg-stone-100 overflow-hidden">
                 <img loading="lazy" src="${c.img}" alt="${c.code} ${c.title}" class="w-full h-full object-cover ${oos ? 'grayscale opacity-70' : ''}" />
                 <span class="absolute top-2.5 left-2.5 bg-stone-950/90 text-amber-300 text-[11px] font-bold px-2.5 py-1 rounded-md">${c.code}</span>
-                <span class="absolute top-2.5 right-2.5 ${c.type === 'Printed' ? 'bg-teal-800/95' : 'bg-amber-800/95'} text-white text-[11px] font-semibold px-2.5 py-1 rounded-full">${c.type}</span>
+                <span class="absolute top-2.5 right-2.5 bg-amber-800/95 text-white text-[11px] font-semibold px-2.5 py-1 rounded-full">16&quot;&times;16&quot;</span>
                 ${oos ? '<div class="absolute inset-0 bg-stone-950/45 flex items-center justify-center"><span class="bg-rose-700 text-white text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-lg">Out of Stock</span></div>' : ''}
               </div>
 
@@ -1883,9 +1595,10 @@
                 <h3 class="font-serif-display font-bold text-stone-950 text-base leading-snug mt-0.5">${c.title}</h3>
                 <p class="text-[11px] text-stone-500 mt-0.5">${c.spec}</p>
 
-                <div class="mt-3 p-2.5 rounded-xl bg-stone-50 border border-stone-200 space-y-2">
+                ${isWholesale() ? wsBox(c.id, "cushion") : `<div class="mt-3 p-2.5 rounded-xl bg-stone-50 border border-stone-200 space-y-2">
                   <div class="flex items-center justify-between text-[11px] font-bold text-amber-900">
-                    <span>16&quot;&times;16&quot; ${c.type} Cover</span> <span>${price == null ? 'Price on enquiry' : formatINR(price) + ' / piece'}</span>
+                    <span>16&quot;&times;16&quot; Cover</span>
+                    <span>&#8377;250 / piece</span>
                   </div>
                   <div class="flex items-center justify-between gap-2">
                     <span class="text-xs text-stone-700 font-medium">Quantity:</span>
@@ -1897,9 +1610,10 @@
                   </div>
                 </div>
 
-                <div class="mt-auto pt-3 flex items-baseline justify-between">
+                `}<div class="retail-only mt-auto pt-3 flex items-baseline justify-between">
                   <div>
-                    <div class="text-lg font-bold text-stone-950">${total == null ? 'Enquire for rate' : formatINR(total)}</div> <div class="text-[11px] text-stone-500">${qty} Pc${qty > 1 ? 's' : ''}${price == null ? ' • rate on WhatsApp' : ' &times; ' + formatINR(price)}</div>
+                    <div class="text-lg font-bold text-stone-950">${formatINR(total)}</div>
+                    <div class="text-[11px] text-stone-500">${qty} Pc${qty > 1 ? 's' : ''} &times; &#8377;250</div>
                   </div>
                 </div>
 
@@ -1909,7 +1623,7 @@
                   ` : `
                     <button type="button" data-cc-add="${c.id}" class="cc-add-btn py-2.5 px-3 rounded-xl bg-stone-950 hover:bg-stone-800 text-white text-xs font-semibold transition-colors">Add to Bag</button>
                   `}
-                  <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
+                  <a href="${waUrl}" ${wsOn ? wsAttr(c.id, "cushion", `16x16 Cushion Cover ${c.code} (${c.title})`) : ""} target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
                     ${oos ? 'Ask Restock' : 'WhatsApp'}
                   </a>
                 </div>
@@ -1920,19 +1634,11 @@
 
         bodyHtml = `
           <div class="bg-white rounded-2xl border border-stone-200 p-4 sm:p-5 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div class="flex flex-col gap-2.5">
-              <div class="flex flex-wrap gap-2">
-                ${["All", "Embroidered", "Printed"].map(t => {
-                  const tc = t === "All" ? CUSHION_16_DESIGNS.length : CUSHION_16_DESIGNS.filter(x => x.type === t).length;
-                  return `<button type="button" data-cc-type="${t}" class="cc-type-tab px-3.5 py-1.5 rounded-full text-xs font-bold border transition-colors ${cushionTypeFilter === t ? 'bg-amber-800 border-amber-800 text-white' : 'bg-white border-stone-300 text-stone-700 hover:bg-stone-100'}">${t === "All" ? "All Types" : t} (${tc})</button>`;
-                }).join("")}
-              </div>
-              <div class="flex flex-wrap gap-2">
+            <div class="flex flex-wrap gap-2">
               ${styles.map(s => {
                 const cnt = s === "All" ? CUSHION_16_DESIGNS.length : CUSHION_16_DESIGNS.filter(x => x.style === s).length;
                 return `<button type="button" data-cc-style="${s}" class="cc-style-tab px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors ${cushionStyleFilter === s ? 'bg-stone-950 text-white' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'}">${s} (${cnt})</button>`;
               }).join("")}
-              </div>
             </div>
             <div class="relative w-full sm:w-64">
               <i data-lucide="search" class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
@@ -1947,7 +1653,7 @@
       } else {
         const activeTabObj = sizeTabs.find(t => t.id === cushionSizeTab) || sizeTabs[1];
         const waMsg = encodeURIComponent(
-          `Hi ${SHOP_CONFIG.brandName}, please share available designs and retail prices for ${activeTabObj.label} Cushion Covers.`
+          `Hi ${SHOP_CONFIG.brandName}, please share available designs and ${isWholesale() ? "wholesale" : "retail"} prices for ${activeTabObj.label} Cushion Covers.`
         );
         bodyHtml = `
           <div class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm">
@@ -1961,10 +1667,11 @@
                 </span>
                 <h2 class="font-serif-display text-2xl font-bold text-stone-950">${activeTabObj.label} Cushion Covers</h2>
                 <p class="text-sm text-stone-600 mt-2 leading-relaxed">
-                  Online PDF catalog for <strong>${activeTabObj.label}</strong> is not uploaded yet, but we have ready &amp; custom handcrafted designs available at our Rohini store. Message us on WhatsApp for live photos and retail pricing.
+                  Online PDF catalog for <strong>${activeTabObj.label}</strong> is not uploaded yet, but we have ready &amp; custom handcrafted designs available at our Rohini store. Message us on WhatsApp for live photos and ${isWholesale() ? "wholesale" : "retail"} pricing.
                 </p>
+                ${isWholesale() ? `<div class="max-w-xs mt-2">${wsBox("size-" + cushionSizeTab, "cushion")}</div>` : ""}
                 <div class="mt-6 flex flex-wrap gap-3">
-                  <a href="https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold px-6 py-3 rounded-full transition-colors">
+                  <a href="https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}" ${isWholesale() ? wsAttr("size-" + cushionSizeTab, "cushion", `${activeTabObj.label} Cushion Covers`) : ""} target="_blank" rel="noopener noreferrer" class="bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold px-6 py-3 rounded-full transition-colors">
                     Ask on WhatsApp for ${activeTabObj.label}
                   </a>
                   <button type="button" data-cc-size-add="${activeTabObj.label.replace(/"/g, '&quot;')}" class="cc-size-add-btn bg-stone-950 hover:bg-stone-800 text-white text-sm font-semibold px-6 py-3 rounded-full transition-colors">
@@ -1982,10 +1689,10 @@
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
             <div>
               <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full mb-2">
-                Retail Catalog &bull; Cushion Covers Collection
+                ${isWholesale() ? "Wholesale" : "Retail"} Catalog &bull; Cushion Covers Collection
               </span>
               <h1 class="font-serif-display text-2xl sm:text-3xl font-bold text-stone-950">Cushion Covers Catalog</h1>
-              <p class="text-sm text-stone-600 mt-1">Browse all <strong>62 real 16&quot;&times;16&quot;</strong> cushion covers below: <strong>54 Embroidered (&#8377;250 each)</strong> and <strong>8 Printed</strong>. Looking for Lumbar Cushions (12&quot;&times;20&quot; / 14&quot;&times;36&quot;)? Switch to the separate Lumbar Cushions section anytime.</p>
+              <p class="text-sm text-stone-600 mt-1">Browse all <strong>59 real handcrafted 16&quot;&times;16&quot;</strong> cushion covers<span class="retail-only"> at <strong>&#8377;250 each</strong></span> below. Looking for Lumbar Cushions (12&quot;&times;20&quot; / 14&quot;&times;36&quot;)? Switch to the separate Lumbar Cushions section anytime.</p>
             </div>
             <button type="button" data-switch-cat="lumbar-cushions" class="switch-cat-btn shrink-0 self-start lg:self-center inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-stone-100 hover:bg-stone-200 text-stone-900 text-xs font-bold border border-stone-300 transition-colors">
               Open Lumbar Cushions &rarr;
@@ -2012,13 +1719,13 @@
     function addCushionToBag(ccId) {
       const c = CUSHION_16_DESIGNS.find(x => x.id === ccId);
       if (!c || isOutOfStock(ccId)) return;
+      if (isWholesale()) return addWholesaleToBag(c.code, `${c.code} — ${c.title}`, `16"×16" Cushion Cover • ${wsText(c.id, "cushion")}`, c.img);
       const qty = cushionQty[ccId] || 1;
-      const price = c.type === "Printed" ? CUSHION_16_PRINTED_PRICE : CUSHION_16_PRICE;
-      const total = price == null ? null : qty * price;
+      const total = qty * CUSHION_16_PRICE;
       bag.push({
         key: Date.now() + "_" + ccId,
         title: `${c.code} — ${c.title}`,
-        subtitle: `16"×16" ${c.type} Cushion Cover • ${qty} Pc${qty > 1 ? 's' : ''}${price == null ? ' • Rate on enquiry' : ' @ ' + formatINR(price)}`,
+        subtitle: `16"×16" Cushion Cover • ${qty} Pc${qty > 1 ? 's' : ''} @ ${formatINR(CUSHION_16_PRICE)}`,
         amount: total,
         img: c.img
       });
@@ -2027,6 +1734,7 @@
     }
 
     function addCushionSizeEnquiryToBag(sizeLabel) {
+      if (isWholesale()) return addWholesaleToBag(sizeLabel, `Cushion Covers (${sizeLabel})`, wsText("size-" + cushionSizeTab, "cushion"), IMG_ASSETS["CAT_CUSHION"]);
       bag.push({
         key: Date.now() + "_ccsize_" + sizeLabel,
         title: `Cushion Covers (${sizeLabel})`,
@@ -2081,15 +1789,17 @@
         const calc = calcLumbarPrice(d, sel);
         const oos = isOutOfStock(d.id);
         const isSmall = d.size === "12x20";
+        const rule = isSmall && sel.opt === "filler" ? "lumbarPair" : "lumbar";
         const waMsg = encodeURIComponent(
           oos
             ? `Hi ${SHOP_CONFIG.brandName}, Lumbar Cushion ${d.code} (${d.sizeLabel} - ${d.title}) is currently Out of Stock. Please notify me when restocked.`
             : `Hi ${SHOP_CONFIG.brandName}, I want to order Lumbar Cushion ${d.code} (${d.title}).\nOption: ${calc.unitText}\nEstimated Price: ${formatINR(calc.total)}\nPlease confirm availability.`
         );
-        const waUrl = `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
+        const wsOn = isWholesale() && !oos;
+        const waUrl = wsOn ? wsHref(`Lumbar Cushion ${d.code} (${d.sizeLabel}, ${sel.opt === "filler" ? "with filler" : "cover only"})`, wsText(d.id, rule)) : `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
 
-        const coverLabel = isSmall ? "Cover (&#8377;250)" : "Cover (&#8377;600)";
-        const fillerLabel = isSmall ? "With Filler Pair (&#8377;800)" : "With Filler (&#8377;800)";
+        const coverLabel = isWholesale() ? "Cover Only" : isSmall ? "Cover (&#8377;250)" : "Cover (&#8377;600)";
+        const fillerLabel = isWholesale() ? "With Filler" : isSmall ? "With Filler Pair (&#8377;800)" : "With Filler (&#8377;800)";
         const qtyUnitLabel = isSmall && sel.opt === "filler" ? (sel.qty > 1 ? "Pairs" : "Pair") : (sel.qty > 1 ? "Pcs" : "Pc");
 
         return `
@@ -2110,17 +1820,17 @@
                   <button type="button" data-lum-id="${d.id}" data-lum-act="opt-cover" class="lum-ctrl py-1 px-1.5 rounded-md transition-colors ${sel.opt === 'cover' ? 'bg-white text-stone-950 shadow-sm' : 'text-stone-600'}">${coverLabel}</button>
                   <button type="button" data-lum-id="${d.id}" data-lum-act="opt-filler" class="lum-ctrl py-1 px-1.5 rounded-md transition-colors ${sel.opt === 'filler' ? 'bg-white text-stone-950 shadow-sm' : 'text-stone-600'}">${fillerLabel}</button>
                 </div>
-                <div class="flex items-center justify-between gap-2">
+                ${isWholesale() ? wsBox(d.id, rule) : `<div class="flex items-center justify-between gap-2">
                   <span class="text-xs text-stone-700 font-medium">Quantity:</span>
                   <div class="inline-flex items-center bg-white border border-stone-300 rounded-lg">
                     <button type="button" data-lum-id="${d.id}" data-lum-act="dec" class="lum-ctrl px-2.5 py-1 text-xs font-bold hover:bg-stone-100">&minus;</button>
                     <span class="px-3 text-xs font-bold text-stone-950">${sel.qty} ${qtyUnitLabel}</span>
                     <button type="button" data-lum-id="${d.id}" data-lum-act="inc" class="lum-ctrl px-2.5 py-1 text-xs font-bold hover:bg-stone-100">+</button>
                   </div>
-                </div>
+                </div>`}
               </div>
 
-              <div class="mt-auto pt-3.5 flex items-baseline justify-between">
+              <div class="retail-only mt-auto pt-3.5 flex items-baseline justify-between">
                 <div>
                   <div class="text-lg font-bold text-stone-950">${formatINR(calc.total)}</div>
                   <div class="text-[11px] text-stone-500">${calc.unitText}</div>
@@ -2133,7 +1843,7 @@
                 ` : `
                   <button type="button" data-lum-add="${d.id}" class="lum-add-btn py-2.5 px-3 rounded-xl bg-stone-950 hover:bg-stone-800 text-white text-xs font-semibold transition-colors">Add to Bag</button>
                 `}
-                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
+                <a href="${waUrl}" ${wsOn ? wsAttr(d.id, rule, `Lumbar Cushion ${d.code} (${d.sizeLabel}, ${sel.opt === "filler" ? "with filler" : "cover only"})`) : ""} target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
                   ${oos ? 'Ask Restock' : 'WhatsApp'}
                 </a>
               </div>
@@ -2147,13 +1857,13 @@
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div>
               <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-rose-800 bg-rose-50 border border-rose-200 px-3 py-1 rounded-full mb-2">
-                Retail Catalog &bull; 12&quot;&times;20&quot; &amp; 14&quot;&times;36&quot; Embroidered Lumbars
+                ${isWholesale() ? "Wholesale" : "Retail"} Catalog &bull; 12&quot;&times;20&quot; &amp; 14&quot;&times;36&quot; Embroidered Lumbars
               </span>
               <h1 class="font-serif-display text-2xl sm:text-3xl font-bold text-stone-950">Lumbar Cushions Catalog</h1>
               <p class="text-sm text-stone-600 mt-1">Switch between 30 Small (12&quot;&times;20&quot;) and 41 Large (14&quot;&times;36&quot;) handcrafted embroidered lumbar cushions with or without filler.</p>
             </div>
 
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 shrink-0 text-center">
+            <div class="retail-only grid grid-cols-2 sm:grid-cols-4 gap-2 shrink-0 text-center">
               <div class="p-2.5 rounded-2xl bg-teal-800 text-white">
                 <div class="text-[10px] uppercase tracking-wider opacity-90">12&times;20 Cover</div>
                 <div class="font-bold text-base">&#8377;250</div>
@@ -2201,6 +1911,7 @@
       const d = LUMBAR_DESIGNS.find(x => x.id === lumId);
       if (!d || isOutOfStock(lumId)) return;
       const sel = lumbarSelections[lumId];
+      if (isWholesale()) return addWholesaleToBag(d.code, `${d.code} — ${d.title}`, `${d.sizeLabel} ${sel.opt === "filler" ? "With Filler" : "Cover Only"} • ${wsText(d.id, d.size === "12x20" && sel.opt === "filler" ? "lumbarPair" : "lumbar")}`, d.img);
       const calc = calcLumbarPrice(d, sel);
       bag.push({
         key: Date.now() + "_" + lumId,
@@ -2233,7 +1944,8 @@
             ? `Hi ${SHOP_CONFIG.brandName}, Table Runner ${d.code} (${d.title} - ${d.type}) is currently Out of Stock. Please notify me when restocked.`
             : `Hi ${SHOP_CONFIG.brandName}, I want to order Table Runner ${d.code} (${d.title} - ${d.type}).\nQty: ${qty} Pc${qty > 1 ? "s" : ""} @ ${formatINR(d.price)}\nEstimated Price: ${formatINR(total)}\nPlease confirm availability.`
         );
-        const waUrl = `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
+        const wsOn = isWholesale() && !oos;
+        const waUrl = wsOn ? wsHref(`Table Runner ${d.code} (${d.title})`, wsText(d.id, "table")) : `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
 
         return `
           <article class="bg-white rounded-2xl border ${oos ? 'border-stone-300 opacity-85' : 'border-stone-200'} overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow">
@@ -2248,7 +1960,7 @@
               <h3 class="font-serif-display font-bold text-stone-950 text-base leading-snug">${d.title}</h3>
               <p class="text-[11px] text-stone-500 mt-0.5">${d.fabric}</p>
 
-              <div class="mt-3 p-3 rounded-xl ${d.type === 'Printed' ? 'bg-teal-50/70 border border-teal-200/80' : 'bg-stone-50 border border-stone-200'} space-y-2">
+              ${isWholesale() ? wsBox(d.id, "table") : `<div class="mt-3 p-3 rounded-xl ${d.type === 'Printed' ? 'bg-teal-50/70 border border-teal-200/80' : 'bg-stone-50 border border-stone-200'} space-y-2">
                 <div class="flex items-center justify-between text-[11px] font-bold ${d.type === 'Printed' ? 'text-teal-900' : 'text-rose-900'}">
                   <span>${d.type} Table Runner</span>
                   <span>${formatINR(d.price)} / pc</span>
@@ -2263,7 +1975,7 @@
                 </div>
               </div>
 
-              <div class="mt-auto pt-3.5 flex items-baseline justify-between">
+              `}<div class="retail-only mt-auto pt-3.5 flex items-baseline justify-between">
                 <div>
                   <div class="text-lg font-bold text-stone-950">${formatINR(total)}</div>
                   <div class="text-[11px] text-stone-500">${qty} Pc${qty > 1 ? 's' : ''} &times; ${formatINR(d.price)}</div>
@@ -2276,7 +1988,7 @@
                 ` : `
                   <button type="button" data-tr-add="${d.id}" class="tr-add-btn py-2.5 px-3 rounded-xl bg-stone-950 hover:bg-stone-800 text-white text-xs font-semibold transition-colors">Add to Bag</button>
                 `}
-                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
+                <a href="${waUrl}" ${wsOn ? wsAttr(d.id, "table", `Table Runner ${d.code} (${d.title})`) : ""} target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
                   ${oos ? 'Ask Restock' : 'WhatsApp'}
                 </a>
               </div>
@@ -2290,13 +2002,13 @@
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div>
               <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-rose-800 bg-rose-50 border border-rose-200 px-3 py-1 rounded-full mb-2">
-                Retail Catalog &bull; Embroidered &amp; Printed Table Runners
+                ${isWholesale() ? "Wholesale" : "Retail"} Catalog &bull; Embroidered &amp; Printed Table Runners
               </span>
               <h1 class="font-serif-display text-2xl sm:text-3xl font-bold text-stone-950">Table Runners Catalog</h1>
-              <p class="text-sm text-stone-600 mt-1">Switch between 8 Hand-Embroidered Table Runners (&#8377;800) and 5 Printed Tassel Table Runners (&#8377;600) below.</p>
+              <p class="text-sm text-stone-600 mt-1">Switch between 8 Hand-Embroidered Table Runners<span class="retail-only"> (&#8377;800)</span> and 5 Printed Tassel Table Runners<span class="retail-only"> (&#8377;600)</span> below.</p>
             </div>
 
-            <div class="grid grid-cols-2 gap-2.5 shrink-0 text-center">
+            <div class="retail-only grid grid-cols-2 gap-2.5 shrink-0 text-center">
               <div class="p-3.5 rounded-2xl bg-stone-950 text-white min-w-[120px]">
                 <div class="text-[10px] uppercase tracking-wider opacity-80">Embroidered</div>
                 <div class="font-bold text-lg">&#8377;800</div>
@@ -2312,8 +2024,8 @@
 
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mt-6 pt-5 border-t border-stone-200">
             <div class="flex flex-wrap gap-2">
-              <button type="button" data-tr-type="Embroidered" class="tr-type-tab px-4 py-2 rounded-full text-xs font-semibold transition-colors ${tableRunnerTypeFilter === 'Embroidered' ? 'bg-rose-800 text-white shadow-sm' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'}">Embroidered (${embCount}) &bull; &#8377;800</button>
-              <button type="button" data-tr-type="Printed" class="tr-type-tab px-4 py-2 rounded-full text-xs font-semibold transition-colors ${tableRunnerTypeFilter === 'Printed' ? 'bg-teal-800 text-white shadow-sm' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'}">Printed (${prtCount}) &bull; &#8377;600</button>
+              <button type="button" data-tr-type="Embroidered" class="tr-type-tab px-4 py-2 rounded-full text-xs font-semibold transition-colors ${tableRunnerTypeFilter === 'Embroidered' ? 'bg-rose-800 text-white shadow-sm' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'}">Embroidered (${embCount})<span class="retail-only"> &bull; &#8377;800</span></button>
+              <button type="button" data-tr-type="Printed" class="tr-type-tab px-4 py-2 rounded-full text-xs font-semibold transition-colors ${tableRunnerTypeFilter === 'Printed' ? 'bg-teal-800 text-white shadow-sm' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'}">Printed (${prtCount})<span class="retail-only"> &bull; &#8377;600</span></button>
               <button type="button" data-tr-type="All" class="tr-type-tab px-4 py-2 rounded-full text-xs font-semibold transition-colors ${tableRunnerTypeFilter === 'All' ? 'bg-stone-950 text-white shadow-sm' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'}">All (${embCount + prtCount})</button>
             </div>
             <div class="relative w-full sm:w-64">
@@ -2333,6 +2045,7 @@
     function addTableRunnerToBag(trId) {
       const d = TABLE_RUNNER_DESIGNS.find(x => x.id === trId);
       if (!d) return;
+      if (isWholesale()) return addWholesaleToBag(d.code, `${d.code} — ${d.title}`, `Table Runner (${d.type}) • ${wsText(d.id, "table")}`, d.img);
       const qty = tableRunnerQty[trId] || 1;
       const total = qty * d.price;
       bag.push({
@@ -2368,7 +2081,8 @@
             ? `Hi ${SHOP_CONFIG.brandName}, Stools ${d.code} (${d.title} - ${d.type}) is currently Out of Stock. Please notify me when restocked.`
             : `Hi ${SHOP_CONFIG.brandName}, I want to order Stools ${d.code} (${d.title} - ${d.type}).\nQty: ${pairs} Pair${pairs > 1 ? "s" : ""} (${pairs * 2} Stools) @ ${formatINR(d.price)}/pair\nEstimated Price: ${formatINR(total)}\nPlease confirm availability.`
         );
-        const waUrl = `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
+        const wsOn = isWholesale() && !oos;
+        const waUrl = wsOn ? wsHref(`Stool Pair ${d.code} (${d.title})`, wsText(d.id, "stool")) : `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
 
         return `
           <article class="bg-white rounded-2xl border ${oos ? 'border-stone-300 opacity-85' : 'border-stone-200'} overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition-shadow">
@@ -2383,7 +2097,7 @@
               <h3 class="font-serif-display font-bold text-stone-950 text-base leading-snug">${d.title}</h3>
               <p class="text-[11px] text-stone-500 mt-0.5">${d.fabric}</p>
 
-              <div class="mt-3 p-3 rounded-xl ${isBoho ? 'bg-teal-50/70 border border-teal-200/80' : 'bg-stone-50 border border-stone-200'} space-y-2">
+              ${isWholesale() ? wsBox(d.id, "stool") : `<div class="mt-3 p-3 rounded-xl ${isBoho ? 'bg-teal-50/70 border border-teal-200/80' : 'bg-stone-50 border border-stone-200'} space-y-2">
                 <div class="flex items-center justify-between text-[11px] font-bold ${isBoho ? 'text-teal-900' : 'text-rose-900'}">
                   <span>${d.type} Stools</span>
                   <span>${formatINR(d.price)} / pair</span>
@@ -2398,7 +2112,7 @@
                 </div>
               </div>
 
-              <div class="mt-auto pt-3.5 flex items-baseline justify-between">
+              `}<div class="retail-only mt-auto pt-3.5 flex items-baseline justify-between">
                 <div>
                   <div class="text-lg font-bold text-stone-950">${formatINR(total)}</div>
                   <div class="text-[11px] text-stone-500">${pairs} Pair${pairs > 1 ? 's' : ''} (${pairs * 2} Stools) &times; ${formatINR(d.price)}</div>
@@ -2411,7 +2125,7 @@
                 ` : `
                   <button type="button" data-stl-add="${d.id}" class="stl-add-btn py-2.5 px-3 rounded-xl bg-stone-950 hover:bg-stone-800 text-white text-xs font-semibold transition-colors">Add to Bag</button>
                 `}
-                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
+                <a href="${waUrl}" ${wsOn ? wsAttr(d.id, "stool", `Stool Pair ${d.code} (${d.title})`) : ""} target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold text-center transition-colors">
                   ${oos ? 'Ask Restock' : 'WhatsApp'}
                 </a>
               </div>
@@ -2425,13 +2139,13 @@
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div>
               <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-rose-800 bg-rose-50 border border-rose-200 px-3 py-1 rounded-full mb-2">
-                Retail Catalog &bull; Sold as Matching Pair (2 Stools)
+                ${isWholesale() ? "Wholesale" : "Retail"} Catalog &bull; Sold as Matching Pair (2 Stools)
               </span>
               <h1 class="font-serif-display text-2xl sm:text-3xl font-bold text-stone-950">Stools (Pair) Catalog</h1>
-              <p class="text-sm text-stone-600 mt-1">Browse 8 Hand-Embroidered Pouffe Stools (&#8377;3,000/pair) and 4 Boho &amp; Macramé Stools (&#8377;2,500/pair) crafted on sturdy solid-wood legs.</p>
+              <p class="text-sm text-stone-600 mt-1">Browse 8 Hand-Embroidered Pouffe Stools<span class="retail-only"> (&#8377;3,000/pair)</span> and 4 Boho &amp; Macramé Stools<span class="retail-only"> (&#8377;2,500/pair)</span> crafted on sturdy solid-wood legs.</p>
             </div>
 
-            <div class="grid grid-cols-2 gap-2.5 shrink-0 text-center">
+            <div class="retail-only grid grid-cols-2 gap-2.5 shrink-0 text-center">
               <div class="p-3.5 rounded-2xl bg-stone-950 text-white min-w-[130px]">
                 <div class="text-[10px] uppercase tracking-wider opacity-80">Embroidered</div>
                 <div class="font-bold text-lg">&#8377;3,000</div>
@@ -2448,8 +2162,8 @@
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mt-6 pt-5 border-t border-stone-200">
             <div class="flex flex-wrap gap-2">
               <button type="button" data-stl-type="All" class="stl-type-tab px-4 py-2 rounded-full text-xs font-semibold transition-colors ${stoolTypeFilter === 'All' ? 'bg-stone-950 text-white shadow-sm' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'}">All (${embCount + bohoCount})</button>
-              <button type="button" data-stl-type="Embroidered" class="stl-type-tab px-4 py-2 rounded-full text-xs font-semibold transition-colors ${stoolTypeFilter === 'Embroidered' ? 'bg-rose-800 text-white shadow-sm' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'}">Embroidered (${embCount}) &bull; &#8377;3,000</button>
-              <button type="button" data-stl-type="Boho & Macramé" class="stl-type-tab px-4 py-2 rounded-full text-xs font-semibold transition-colors ${stoolTypeFilter === 'Boho & Macramé' ? 'bg-teal-800 text-white shadow-sm' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'}">Boho &amp; Macramé (${bohoCount}) &bull; &#8377;2,500</button>
+              <button type="button" data-stl-type="Embroidered" class="stl-type-tab px-4 py-2 rounded-full text-xs font-semibold transition-colors ${stoolTypeFilter === 'Embroidered' ? 'bg-rose-800 text-white shadow-sm' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'}">Embroidered (${embCount})<span class="retail-only"> &bull; &#8377;3,000</span></button>
+              <button type="button" data-stl-type="Boho & Macramé" class="stl-type-tab px-4 py-2 rounded-full text-xs font-semibold transition-colors ${stoolTypeFilter === 'Boho & Macramé' ? 'bg-teal-800 text-white shadow-sm' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'}">Boho &amp; Macramé (${bohoCount})<span class="retail-only"> &bull; &#8377;2,500</span></button>
             </div>
             <div class="relative w-full sm:w-64">
               <i data-lucide="search" class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
@@ -2468,6 +2182,7 @@
     function addStoolToBag(stlId) {
       const d = STOOL_DESIGNS.find(x => x.id === stlId);
       if (!d || isOutOfStock(stlId)) return;
+      if (isWholesale()) return addWholesaleToBag(d.code, `${d.code} — ${d.title}`, `Stools (${d.type}) • ${wsText(d.id, "stool")}`, d.img);
       const pairs = stoolQty[stlId] || 1;
       const total = pairs * d.price;
       bag.push({
@@ -2481,57 +2196,10 @@
       showToast(`Added ${d.code} (${pairs} Pair${pairs > 1 ? "s" : ""}) to Bag`);
     }
 
-    function renderGenericCategoryDetail(container, cat) {
-      const activeVar = otherCatVariant[cat.id] || "Standard";
-      const waMsg = encodeURIComponent(
-        `Hi ${SHOP_CONFIG.brandName}, please share latest real design photos & ${orderMode.toUpperCase()} price list for ${cat.name} (${activeVar}).`
-      );
-      const waUrl = `https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${waMsg}`;
-
-      const varPills = (cat.variants || []).map(v => `
-        <button type="button" data-other-cat="${cat.id}" data-other-val="${v.replace(/"/g, '&quot;')}" class="other-var-btn px-3.5 py-2 rounded-xl text-xs font-semibold border transition-colors ${v === activeVar ? 'bg-stone-950 text-white border-stone-950' : 'bg-white text-stone-700 border-stone-300 hover:border-stone-500'}">${v}</button>
-      `).join("");
-
-      container.innerHTML = `
-        <div class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm">
-          <div class="grid lg:grid-cols-12">
-            <div class="lg:col-span-6 bg-stone-100">
-              <img loading="lazy" src="${cat.image}" alt="${cat.name}" class="w-full h-72 lg:h-full object-cover" />
-            </div>
-            <div class="lg:col-span-6 p-6 sm:p-8 flex flex-col justify-center space-y-5">
-              <div>
-                <span class="inline-block text-xs font-bold uppercase tracking-wider text-teal-800 bg-teal-50 border border-teal-200 px-3 py-1 rounded-full mb-2">${cat.subtitle}</span>
-                <h1 class="font-serif-display text-2xl sm:text-3xl font-bold text-stone-950">${cat.name}</h1>
-                <p class="text-sm text-stone-600 mt-2 leading-relaxed">${cat.description}</p>
-              </div>
-
-              <div>
-                <div class="text-xs font-semibold text-stone-500 mb-2">Select Size / Variant:</div>
-                <div class="flex flex-wrap gap-2">${varPills}</div>
-              </div>
-
-              <div class="p-4 rounded-2xl bg-[#FBF9F6] border border-stone-200 text-xs text-stone-600">
-                <strong class="text-stone-900">Full Design Catalog Coming Live:</strong> Add this item to your Order Bag or tap WhatsApp to receive all latest design photos &amp; ${orderMode === 'wholesale' ? 'wholesale' : 'retail'} rates instantly.
-              </div>
-
-              <div class="flex flex-wrap gap-3">
-                <button type="button" data-other-add="${cat.id}" class="other-add-btn bg-stone-950 hover:bg-stone-800 text-white text-sm font-semibold px-6 py-3 rounded-xl transition-colors">
-                  Add to Order Bag
-                </button>
-                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold px-6 py-3 rounded-xl transition-colors">
-                  <i data-lucide="message-circle" class="w-4 h-4"></i>
-                  <span>Ask Designs on WhatsApp</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
     function addRunnerToBag(designId) {
       const d = SOFA_RUNNER_DESIGNS.find(x => x.id === designId);
       if (!d) return;
+      if (isWholesale()) return addWholesaleToBag(d.code, `${d.code} — ${d.title}`, `${d.type} Sofa Runner • ${wsText(d.id, "runner")}`, d.img);
       const sel = runnerSelections[designId];
       const calc = calcRunnerPrice(d, sel);
       bag.push({
@@ -2543,21 +2211,6 @@
       });
       renderBag();
       showToast(`Added ${d.code} (${formatINR(calc.total)})`);
-    }
-
-    function addOtherCatToBag(catId) {
-      const cat = CATEGORIES.find(c => c.id === catId);
-      if (!cat) return;
-      const v = otherCatVariant[catId] || "Standard";
-      bag.push({
-        key: Date.now() + "_" + catId,
-        title: cat.name,
-        subtitle: `${orderMode.toUpperCase()} • ${v}`,
-        amount: null,
-        img: cat.image
-      });
-      renderBag();
-      showToast(`Added ${cat.name} (${v}) to Bag`);
     }
 
     function renderBag() {
@@ -2604,12 +2257,8 @@
     function handleGlobalSearch() {
       const q = document.getElementById("globalSearchInput").value.trim().toLowerCase();
       if (!q) { openCategoryView("sofa-runners"); return; }
-      if (isFestivalActive() && (q.includes("christmas") || q.includes("xmas") || q.includes("stocking") || q.includes("stalking") || q.includes("skirt") || q.includes("skalt") || q.includes("tree") || q.includes("festival") || q.includes("santa"))) {
-        openCategoryView("christmas-special");
-        return;
-      }
       if (q.includes("stool") || q.includes("pair") || q.includes("pouf")) {
-        openCategoryView("embroidered-stools");
+        openCategoryView("stools");
         return;
       }
       if (q.includes("lumbar") || q.includes("12/20") || q.includes("12x20") || q.includes("14/36") || q.includes("14x36")) {
@@ -2652,16 +2301,14 @@
       document.getElementById("brandLogoHero").src = IMG_ASSETS["LOGO"];
       document.getElementById("brandLogoContact").src = IMG_ASSETS["LOGO"];
       const heroVid = document.getElementById("heroBgVideo");
-      renderFestivalHomeSection();
-      renderHomeCategories();
-      renderBag();
+      if (heroVid) heroVid.poster = IMG_ASSETS["CAT_HERO"];
+      setOrderMode(orderMode);
       syncLiveStockFromSheet();
       if (window.lucide) lucide.createIcons();
 
       document.getElementById("brandHomeBtn").addEventListener("click", openHomeView);
       document.getElementById("backToHomeBtn").addEventListener("click", openHomeView);
       document.getElementById("openSofaRunnerHeroBtn").addEventListener("click", () => openCategoryView("sofa-runners"));
-      document.getElementById("heroCardOpenRunners").addEventListener("click", () => openCategoryView("sofa-runners"));
 
       document.querySelectorAll(".nav-jump").forEach(btn => {
         btn.addEventListener("click", () => {
@@ -2689,29 +2336,24 @@
         if (btn) openCategoryView(btn.getAttribute("data-switch-cat"));
       });
 
-      document.getElementById("openFestivalCatalogBtn").addEventListener("click", () => {
-        xmasSubcatFilter = "All";
-        openCategoryView("christmas-special");
-      });
-      document.getElementById("festivalHomeGrid").addEventListener("click", (e) => {
-        const card = e.target.closest(".xmas-home-card");
-        if (card) {
-          xmasSubcatFilter = card.getAttribute("data-open-xmas-sub") || "All";
-          openCategoryView("christmas-special");
-        }
-      });
-
       // Delegated events inside Category Detail Content
       document.getElementById("catalogDetailContent").addEventListener("click", (e) => {
+        const wsBtn = e.target.closest(".ws-btn");
+        if (wsBtn) {
+          const { wsId, wsRule, wsAct } = wsBtn.dataset;
+          setWs(wsId, wsRule, getWs(wsId, wsRule) + (wsAct === "inc" ? 1 : -1) * WHOLESALE_STEP);
+          wsBtn.parentElement.querySelector("input").value = getWs(wsId, wsRule);
+          return;
+        }
+        const wsLink = e.target.closest("a[data-ws-wa]");
+        if (wsLink) {
+          const { wsWa, wsId, wsRule } = wsLink.dataset;
+          wsLink.href = wsHref(wsWa, wsText(wsId, wsRule));
+          return;
+        }
         const ccSize = e.target.closest(".cc-size-tab");
         if (ccSize) {
           cushionSizeTab = ccSize.getAttribute("data-cc-size");
-          renderCategoryDetail("cushion-covers");
-          return;
-        }
-        const ccType = e.target.closest(".cc-type-tab");
-        if (ccType) {
-          cushionTypeFilter = ccType.getAttribute("data-cc-type");
           renderCategoryDetail("cushion-covers");
           return;
         }
@@ -2829,23 +2471,6 @@
           addPlacematToBag(pmAdd.getAttribute("data-pm-add"));
           return;
         }
-        const xmSub = e.target.closest(".xm-sub-tab");
-        if (xmSub) {
-          xmasSubcatFilter = xmSub.getAttribute("data-xm-sub");
-          renderCategoryDetail("christmas-special");
-          return;
-        }
-        const xmVar = e.target.closest(".xm-var-btn");
-        if (xmVar) {
-          xmasVariant[xmVar.getAttribute("data-xm-id")] = xmVar.getAttribute("data-xm-val");
-          renderCategoryDetail("christmas-special");
-          return;
-        }
-        const xmAdd = e.target.closest(".xm-add-btn");
-        if (xmAdd) {
-          addChristmasToBag(xmAdd.getAttribute("data-xm-add"));
-          return;
-        }
         const typeBtn = e.target.closest(".sr-type-tab");
         if (typeBtn) {
           runnerTypeFilter = typeBtn.getAttribute("data-sr-type");
@@ -2863,8 +2488,6 @@
           else if (act === "set-seat") sel.seats = Number(ctrl.getAttribute("data-val"));
           else if (act === "r-inc") sel.retailMeters = Math.min(50, sel.retailMeters + 1);
           else if (act === "r-dec") sel.retailMeters = Math.max(1, sel.retailMeters - 1);
-          else if (act === "w-inc") sel.wholesaleMeters = Math.min(500, sel.wholesaleMeters + 5);
-          else if (act === "w-dec") sel.wholesaleMeters = Math.max(5, sel.wholesaleMeters - 5);
           renderCategoryDetail("sofa-runners");
           return;
         }
@@ -2873,18 +2496,16 @@
           addRunnerToBag(addSr.getAttribute("data-sr-add"));
           return;
         }
-        const otherVar = e.target.closest(".other-var-btn");
-        if (otherVar) {
-          const cid = otherVar.getAttribute("data-other-cat");
-          otherCatVariant[cid] = otherVar.getAttribute("data-other-val");
-          renderCategoryDetail(cid);
-          return;
-        }
-        const otherAdd = e.target.closest(".other-add-btn");
-        if (otherAdd) {
-          addOtherCatToBag(otherAdd.getAttribute("data-other-add"));
-        }
       });
+
+      ["input", "change"].forEach(type => document.getElementById("catalogDetailContent").addEventListener(type, (e) => {
+        const d = e.target.dataset;
+        if (!d.wsInput) return;
+        setWs(d.wsId, d.wsRule, Number(e.target.value));
+        if (type === "change") e.target.value = getWs(d.wsId, d.wsRule);
+      }));
+
+      document.getElementById("catalogDetailContent").addEventListener("focusin", (e) => { if (e.target.dataset.wsInput) e.target.select(); });
 
       document.getElementById("catalogDetailContent").addEventListener("input", (e) => {
         if (e.target && e.target.id === "runnerSearchInput") {
@@ -2934,7 +2555,7 @@
       });
 
       document.getElementById("clearBagBtn").addEventListener("click", () => {
-        bag = [];
+        bag = bags[orderMode] = [];
         renderBag();
         showToast("Order bag cleared");
       });
@@ -2946,7 +2567,9 @@
           if (typeof item.amount === "number") total += item.amount;
           return `- ${item.title} (${item.subtitle}) — ${typeof item.amount === "number" ? formatINR(item.amount) : "Price on Request"}`;
         });
-        const msg = `Hi ${SHOP_CONFIG.brandName},\nNew *${orderMode.toUpperCase()}* Order from Website:\n${lines.join("\n")}\n\nEstimated Subtotal: ${formatINR(total)}\nPlease confirm availability & All-India shipping.`;
+        const msg = isWholesale()
+          ? `Hi ${SHOP_CONFIG.brandName},\nNew *WHOLESALE* Enquiry from Website:\n${bag.map(i => `- ${i.title} (${i.subtitle})`).join("\n")}\n\nPlease share wholesale rates, availability & All-India shipping.`
+          : `Hi ${SHOP_CONFIG.brandName},\nNew *${orderMode.toUpperCase()}* Order from Website:\n${lines.join("\n")}\n\nEstimated Subtotal: ${formatINR(total)}\nPlease confirm availability & All-India shipping.`;
         window.open(`https://wa.me/${SHOP_CONFIG.whatsappPrimary}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
         showToast("Opening WhatsApp with your order!");
       });
@@ -3038,13 +2661,18 @@
     mm.addEventListener("click", (e) => { if (e.target.closest("button, a")) setMenu(false); });
   }
 
-  // Order bag: keep it after refresh, animate when an item is added
-  try { const s = JSON.parse(localStorage.getItem("trh_bag_v1") || "[]"); if (Array.isArray(s)) bag = s; } catch (e) {}
+  // Order bags: keep them after refresh, animate when an item is added
+  try {
+    const saved = JSON.parse(localStorage.getItem("trh_bags_v2") || "null");
+    if (saved && Array.isArray(saved.retail) && Array.isArray(saved.wholesale)) bags = saved;
+    else bags.retail = JSON.parse(localStorage.getItem("trh_bag_v1") || "[]").filter(i => !String(i.subtitle).startsWith("Christmas"));
+  } catch (e) {}
+  bag = bags[orderMode];
   let prevLen = bag.length;
   const _renderBag = renderBag;
   renderBag = function () {
     _renderBag();
-    try { localStorage.setItem("trh_bag_v1", JSON.stringify(bag)); } catch (e) {}
+    try { localStorage.setItem("trh_bags_v2", JSON.stringify(bags)); } catch (e) {}
     if (!reduce && bag.length > prevLen) { pulse($("bagCountBadge"), "bump"); pulse($("openBagBtn"), "wiggle"); }
     prevLen = bag.length;
   };
@@ -3072,11 +2700,6 @@
 
   if (reduce) { const v = $("heroBgVideo"); if (v) { v.removeAttribute("autoplay"); v.pause(); } return; }
 
-  // Scroll progress bar
-  const bar = document.createElement("div"); bar.id = "scrollBar"; document.body.appendChild(bar);
-  const upd = () => { const h = document.documentElement.scrollHeight - innerHeight; bar.style.transform = "scaleX(" + (h > 0 ? Math.min(1, scrollY / h) : 0) + ")"; };
-  addEventListener("scroll", upd, { passive: true }); addEventListener("resize", upd); upd();
-
   // Hero: one staggered entrance, then the rate card floats
   const left = document.querySelector(".hero-overlay .lg\\:col-span-7");
   const right = document.querySelector(".hero-overlay .lg\\:col-span-5 > div");
@@ -3084,17 +2707,6 @@
   if (left) Array.from(left.children).forEach(c => { c.classList.add("hero-in"); c.style.setProperty("--i", i++); });
   if (right) { right.classList.add("hero-in"); right.style.setProperty("--i", i); setTimeout(() => right.classList.add("hero-float"), 1700 + i * 110); }
 
-  // Christmas section: gentle snowfall (section hides itself after 25 Dec)
-  const fs = $("festivalSpecialSection");
-  if (fs) {
-    const layer = document.createElement("div"); layer.className = "snow"; layer.setAttribute("aria-hidden", "true");
-    for (let k = 0; k < 18; k++) {
-      const s = document.createElement("span"); s.textContent = "\u2744";
-      s.style.cssText = "left:" + (Math.random() * 100) + "%;font-size:" + (10 + Math.random() * 14) + "px;animation-duration:" + (8 + Math.random() * 9) + "s;animation-delay:-" + (Math.random() * 14) + "s;opacity:" + (0.25 + Math.random() * 0.45);
-      layer.appendChild(s);
-    }
-    fs.prepend(layer);
-  }
 })();
 </script>
 <script>
@@ -3148,13 +2760,13 @@
 <script>
 (function () {
   const $ = (id) => document.getElementById(id);
-  const SETS = [[SOFA_RUNNER_DESIGNS,"Sofa Runner"],[CUSHION_16_DESIGNS,'Cushion Cover 16"x16"'],[LUMBAR_DESIGNS,"Lumbar Cushion"],[TABLE_RUNNER_DESIGNS,"Table Runner"],[STOOL_DESIGNS,"Stool"],[PLACEMAT_DESIGNS,"Placemat"],[CHRISTMAS_ITEMS,"Christmas Special"]];
+  const SETS = [[SOFA_RUNNER_DESIGNS,"Sofa Runner"],[CUSHION_16_DESIGNS,'Cushion Cover 16"x16"'],[LUMBAR_DESIGNS,"Lumbar Cushion"],[TABLE_RUNNER_DESIGNS,"Table Runner"],[STOOL_DESIGNS,"Stool"],[PLACEMAT_DESIGNS,"Placemat"]];
   const MAP = {};
   SETS.forEach(([arr, label]) => arr.forEach(it => { MAP[it.id] = { ...it, label }; }));
 
   // Share a design (photo + code) straight to WhatsApp or any app
   const ICON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>';
-  const ATTRS = ["data-sr-add","data-cc-add","data-lum-add","data-pm-add","data-stl-add","data-tr-add","data-xm-add"];
+  const ATTRS = ["data-sr-add","data-cc-add","data-lum-add","data-pm-add","data-stl-add","data-tr-add"];
   const idOf = (a) => { for (const at of ATTRS) { const e = a.querySelector("[" + at + "]"); if (e) return e.getAttribute(at); } return null; };
 
   function decorate() {
@@ -3194,12 +2806,12 @@
 </script>
 
 <script>
-/* Micro-interactions v2: fly-to-bag, Added state, bag drawer polish with undo, live Christmas countdown, form feedback */
+/* Micro-interactions v2: fly-to-bag, Added state, bag drawer polish with undo, form feedback */
 (function () {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = (id) => document.getElementById(id);
   const buzz = (n) => { try { navigator.vibrate && navigator.vibrate(n); } catch (e) {} };
-  const ADD = "[data-sr-add],[data-cc-add],[data-lum-add],[data-pm-add],[data-stl-add],[data-tr-add],[data-xm-add],[data-other-add]";
+  const ADD = "[data-sr-add],[data-cc-add],[data-lum-add],[data-pm-add],[data-stl-add],[data-tr-add]";
 
   // 1. Add to bag: photo flies into the bag button, button says "Added"
   function makeGhost(btn) {
@@ -3281,20 +2893,8 @@
     clearTimeout(snackTimer); snack.classList.add("show"); snackTimer = setTimeout(hideSnack, 5000);
   }, true);
   $("clearBagBtn").addEventListener("click", hideSnack);
+  document.addEventListener("trh:mode", hideSnack);
   $("openBagBtn").addEventListener("click", () => { list.classList.add("stagger"); setTimeout(() => list.classList.remove("stagger"), 900); });
-
-  // 3. Christmas: live countdown (days, hours, minutes, seconds)
-  const badge = $("festivalCountdownBadge"), pad = (n) => String(n).padStart(2, "0");
-  function tick() {
-    try {
-      if (!badge || !isFestivalActive()) return;
-      const ms = new Date(FESTIVAL_CONFIG.endDateISO) - new Date(); if (ms <= 0) return;
-      const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4), s = Math.floor(ms % 6e4 / 1e3);
-      badge.textContent = d + "d " + pad(h) + "h " + pad(m) + "m " + pad(s) + "s left \u2022 Ends " + FESTIVAL_CONFIG.endDateLabel;
-      badge.classList.toggle("urgent", ms < 864e5);
-    } catch (e) {}
-  }
-  tick(); setInterval(tick, 1000);
 
   // 4. Enquiry form: shake on invalid, hint changes with order type, "Copied" feedback
   const form = $("inquiryForm");
@@ -3316,20 +2916,6 @@
     cp.textContent = "Copied \u2713"; cp.classList.add("copied"); clearTimeout(cp._t);
     cp._t = setTimeout(() => { cp.textContent = label; cp.classList.remove("copied"); }, 1600);
   }); }
-})();
-</script>
-
-<script>
-/* Hero video: poster stays visible until the first frame is really painted */
-(function () {
-  var v = document.getElementById("heroBgVideo");
-  if (!v || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var done = false;
-  function show() { if (done) return; done = true; v.classList.add("is-ready"); }
-  if (!v.paused && v.readyState >= 3) { show(); return; }
-  if ("requestVideoFrameCallback" in v) v.requestVideoFrameCallback(show);
-  v.addEventListener("playing", function () { setTimeout(show, 150); }, { once: true });
-  var p = v.play(); if (p && p.catch) p.catch(function () {});
 })();
 </script>
 </body>
